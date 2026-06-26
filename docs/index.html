@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <title>csvmerge — Power-Query-quality CSV merging in your browser</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Merge multiple CSV files in your browser. Power-Query-quality: auto-detect delimiter, fuzzy header reconciliation, per-row error isolation. Nothing leaves your computer.">
+  <meta name="description" content="Merge multiple CSV or XLSX files in your browser. Power-Query-quality: auto-detect delimiter, fuzzy header reconciliation, per-row error isolation. Nothing leaves your computer.">
   <link rel="stylesheet" href="styles.css">
+  <script src="vendor/xlsx.full.min.js"></script>
   <script src="vendor/papaparse.min.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -27,9 +28,9 @@
           Drop CSV files here, or
           <label for="file-input" class="file-picker">browse</label>
         </p>
-        <input type="file" id="file-input" multiple accept=".csv,.tsv,.txt" hidden>
+        <input type="file" id="file-input" multiple accept=".csv,.tsv,.txt,.xlsx,.xlsm" hidden>
         <p class="dz-hint">
-          Files stay on your device. Auto-detects comma, semicolon, tab, pipe delimiters. Strips UTF-8 BOM.
+          Files stay on your device. Supports CSV, TSV, TXT, XLSX. Auto-detects comma, semicolon, tab, pipe delimiters. Strips UTF-8 BOM.
         </p>
       </div>
       <ul id="file-list" class="file-list"></ul>

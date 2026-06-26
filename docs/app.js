@@ -271,16 +271,30 @@
   }
 
   // ============================================================
-  // CSV reading (uses PapaParse)
+  // File reading (CSV via PapaParse, XLSX via SheetJS)
   // ============================================================
 
+  /** True if the file extension suggests XLSX (Excel workbook). */
+  function isXlsxFile(file) {
+    const name = (file.name || '').toLowerCase();
+    return name.endsWith('.xlsx') || name.endsWith('.xlsm');
+  }
+
   /**
-   * Read one file: sniff format, parse with PapaParse.
+   * Read one file: CSV (PapaParse + sniffer) or XLSX (SheetJS first sheet).
    * Returns null if parsing fails badly.
    * @param {File} file
-   * @returns {Promise<{file: File, info: SniffInfo, headers: string[], rows: string[][]} | null>}
+   * @returns {Promise<{file: File, info: object, headers: string[], rows: string[][]} | null>}
    */
   async function readFile(file) {
+    if (isXlsxFile(file)) {
+      return readXlsxFile(file);
+    }
+    return readCsvFile(file);
+  }
+
+  /** Read a CSV/TSV/TXT file using PapaParse + the sniffer. */
+  async function readCsvFile(file) {
     const buf = await file.arrayBuffer();
     const info = sniff(buf);
     const text = new TextDecoder(info.encoding).decode(buf);
@@ -300,6 +314,60 @@
         error: () => resolve(null),
       });
     });
+  }
+
+  /**
+   * Read an XLSX file using SheetJS (loaded via vendor/xlsx.full.min.js).
+   * - Reads only the FIRST sheet (matches Excel's default behavior and the
+   *   Python merger's behavior).
+   * - Stringifies all cells: numbers/booleans/dates become plain text.
+   * - Empty cells become '' (not "null" or "None").
+   * - Short rows are padded to header width with empty cells (Excel behavior).
+   */
+  async function readXlsxFile(file) {
+    const buf = await file.arrayBuffer();
+    // SheetJS global `XLSX` is loaded synchronously by vendor/xlsx.full.min.js
+    if (typeof XLSX === 'undefined') {
+      console.error('SheetJS not loaded — check vendor/xlsx.full.min.js');
+      return null;
+    }
+    let workbook;
+    try {
+      // type:'array' means we're passing an ArrayBuffer; cellDates:true returns
+      // dates as JS Date objects so we can format them consistently with the
+      // Python side (isoformat for date, '' for None).
+      workbook = XLSX.read(buf, { type: 'array', cellDates: true });
+    } catch (e) {
+      console.error('Failed to parse XLSX:', file.name, e);
+      return null;
+    }
+    const firstSheetName = workbook.SheetNames[0];
+    if (!firstSheetName) return null;
+    const sheet = workbook.Sheets[firstSheetName];
+    // sheet_to_json with header:1 returns array-of-arrays (matches CSV shape)
+    const all = XLSX.utils.sheet_to_json(sheet, {
+      header: 1,
+      raw: false,           // format numbers/dates as strings (not raw values)
+      defval: '',           // empty cells -> '' (default is undefined)
+      blankrows: false,     // skip fully-empty rows
+    });
+    if (!all || all.length === 0) return null;
+    const headers = all[0].map(h => h == null ? '' : String(h));
+    // Stringify + pad each row to header width
+    const rows = all.slice(1).map(row => {
+      const out = new Array(headers.length).fill('');
+      for (let i = 0; i < row.length && i < headers.length; i++) {
+        const v = row[i];
+        out[i] = v == null ? '' : String(v);
+      }
+      return out;
+    });
+    return {
+      file,
+      info: { delimiter: '', encoding: 'utf-8', hasBom: false, lineEnding: '\n' },
+      headers,
+      rows,
+    };
   }
 
   // ============================================================
