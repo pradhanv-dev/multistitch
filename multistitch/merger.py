@@ -72,6 +72,7 @@ def merge(
     *,
     source_col: str = DEFAULT_SOURCE_COL,
     threshold: float = 0.34,
+    progress_callback=None,
 ) -> MergeResult:
     """Merge multiple CSV/XLSX files into one.
 
@@ -84,6 +85,9 @@ def merge(
                     Defaults to "Source file" — appears as the FIRST column.
         threshold: Token-Jaccard threshold for fuzzy header reconciliation.
                    See multistitch.reconcile for details.
+        progress_callback: Optional callable(rows_written: int) invoked
+                           periodically during the stream and once at the
+                           end. Useful for CLI progress indicators.
 
     Returns:
         MergeResult with row counts and any errors encountered. Bad rows are
@@ -91,6 +95,8 @@ def merge(
     """
     output = Path(output)
     result = MergeResult()
+    _callback = progress_callback
+    _next_progress_at = 1000 if _callback else None
 
     # --- Phase 1: read each input fully into memory ---
     file_data: List[Tuple[Path, List[str], List[List[str]]]] = []  # (path, headers, rows)
@@ -173,5 +179,11 @@ def merge(
                     out_row.append(value)
                 writer.writerow(out_row)
                 result.rows_written += 1
+                if _callback is not None and result.rows_written >= _next_progress_at:
+                    _callback(result.rows_written)
+                    _next_progress_at = result.rows_written + 1000
+
+    if _callback is not None:
+        _callback(result.rows_written)  # final call so callers see the total
 
     return result

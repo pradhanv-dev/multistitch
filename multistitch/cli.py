@@ -115,15 +115,39 @@ def _cmd_merge(args: argparse.Namespace) -> int:
         return 2
 
     output = Path(args.output)
+
+    # Progress callback: show an in-place counter on stderr if it's a TTY.
+    # For non-TTY (piped output, CI logs), suppress — keeps logs clean.
+    _show_progress = (
+        not args.quiet
+        and sys.stderr.isatty()
+        and not args.errors  # avoid clobbering row-error file path messages
+    )
+    _last_shown_rows = [0]
+
+    def _on_progress(rows_written: int) -> None:
+        if not _show_progress:
+            return
+        # Use backslash-r in the write below to overwrite the same line in-place.
+        sys.stderr.write(f"\r  ... merged {rows_written:,} rows   ")
+        sys.stderr.flush()
+        _last_shown_rows[0] = rows_written
+
     try:
         result = merge(
             inputs, output,
             source_col=args.source_col,
             threshold=args.threshold,
+            progress_callback=_on_progress if _show_progress else None,
         )
     except (OSError, ValueError) as e:
         print(f"multistitch: {e}", file=sys.stderr)
         return 1
+
+    # Finish the progress line cleanly (newline) before any subsequent output
+    if _show_progress and _last_shown_rows[0] > 0:
+        sys.stderr.write("\n")
+        sys.stderr.flush()
 
     # Sidecar error file
     if args.errors and result.row_errors:
