@@ -1,0 +1,5 @@
+theme: jekyll-theme-minimal
+title: csvmerge
+description: >-
+  Power-Query-quality CSV merging in your browser. Auto-detects delimiter,
+  fuzzy-reconciles headers, isolates bad rows. 100% client-side, no upload.

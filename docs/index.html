@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>csvmerge — Power-Query-quality CSV merging in your browser</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Merge multiple CSV files in your browser. Power-Query-quality: auto-detect delimiter, fuzzy header reconciliation, per-row error isolation. Nothing leaves your computer.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="vendor/papaparse.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <h1>csvmerge</h1>
+    <p class="tagline">
+      Power-Query-quality CSV merging.
+      <strong>100% in your browser.</strong> Nothing uploaded.
+    </p>
+  </header>
+
+  <main>
+    <!-- ============ STEP 1: UPLOAD ============ -->
+    <section class="card" id="step-upload">
+      <h2><span class="step-num">1</span> Drop your CSV files</h2>
+      <div id="dropzone" class="dropzone">
+        <p class="dz-instructions">
+          Drop CSV files here, or
+          <label for="file-input" class="file-picker">browse</label>
+        </p>
+        <input type="file" id="file-input" multiple accept=".csv,.tsv,.txt" hidden>
+        <p class="dz-hint">
+          Files stay on your device. Auto-detects comma, semicolon, tab, pipe delimiters. Strips UTF-8 BOM.
+        </p>
+      </div>
+      <ul id="file-list" class="file-list"></ul>
+    </section>
+
+    <!-- ============ STEP 2: CONFIGURE ============ -->
+    <section class="card" id="step-config">
+      <h2><span class="step-num">2</span> Configure</h2>
+      <div class="config-grid">
+        <label>
+          Source-file column name
+          <input type="text" id="source-col" value="Source file">
+        </label>
+        <label>
+          Fuzzy-match threshold: <span id="threshold-value">0.34</span>
+          <input type="range" id="threshold" min="0" max="1" step="0.01" value="0.34">
+          <small>Lower = more aggressive merging. Higher = stricter.</small>
+        </label>
+      </div>
+      <details class="advanced">
+        <summary>What does the threshold mean?</summary>
+        <p>
+          csvmerge uses <strong>token-Jaccard similarity</strong> to match column
+          names across files. Examples (default threshold 0.34):
+        </p>
+        <ul>
+          <li><code>Customer Name</code> ↔ <code>name</code> → <strong>merged</strong> (Jaccard 0.50)</li>
+          <li><code>Email</code> ↔ <code>email</code> → <strong>merged</strong> (1.00)</li>
+          <li><code>Qty</code> vs <code>Quantity</code> → <strong>kept separate</strong> (Jaccard 0.00; raise threshold to ~0.5 if you want them to merge)</li>
+          <li><code>city</code> vs <code>country</code> → <strong>kept separate</strong> (Jaccard 0.00)</li>
+        </ul>
+      </details>
+    </section>
+
+    <!-- ============ STEP 3: MERGE ============ -->
+    <section class="card" id="step-merge">
+      <h2><span class="step-num">3</span> Merge</h2>
+      <button id="merge-btn" class="primary" disabled>Merge files</button>
+      <button id="download-btn" class="secondary" disabled>Download merged CSV</button>
+      <button id="reset-btn" class="tertiary">Reset</button>
+    </section>
+
+    <!-- ============ STEP 4: PREVIEW ============ -->
+    <section class="card" id="step-preview" hidden>
+      <h2><span class="step-num">4</span> Preview</h2>
+      <div id="summary" class="summary"></div>
+      <div id="reconciliation" class="reconciliation"></div>
+      <div class="table-wrapper">
+        <table id="preview-table"></table>
+      </div>
+      <details id="error-details" hidden>
+        <summary>Row errors (<span id="error-count">0</span>)</summary>
+        <div class="table-wrapper">
+          <table id="error-table"></table>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      csvmerge · MIT License ·
+      <a href="https://github.com/your-username/csvmerge">source on GitHub</a>
+    </p>
+  </footer>
+</body>
+</html>
