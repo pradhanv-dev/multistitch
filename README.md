@@ -16,13 +16,14 @@ Merge multiple CSV files into one — the way **Power Query's *Append Queries***
 |---|---|
 | **🔒 100% private** | CLI runs locally. Browser demo runs in your browser. Files never leave your machine. |
 | **📄 Source filename as first column** | Always. Configurable name (default `Source file`). |
+| **📊 XLSX + CSV inputs** | Mix `.xlsx`, `.xlsx` (UTF-8 BOM), and `.csv` (any delimiter) freely. Fuzzy reconciliation works across formats. |
 | **🔍 Auto-detects delimiters** | `,` `;` `\t` `\|` — Excel-India's `;` "feature" handled automatically. |
 | **🌐 Auto-detects encoding** | UTF-8, UTF-8 BOM, cp1252 (Excel-Windows), Latin-1 fallback. |
 | **🧠 Fuzzy header reconciliation** | `Customer Name` ↔ `name` ↔ `customer_name` become **one** column. Token-Jaccard similarity, threshold-tunable. |
 | **📐 Schema union** | Every column from every file is preserved. Missing cells stay blank — never dropped. |
 | **⚠️ Per-row error isolation** | A row with the wrong field count goes to `errors.csv`; the rest of the merge keeps going. (Power Query "Keep Errors" semantics.) |
 | **🇮🇳 Excel-friendly output** | UTF-8 with BOM + CRLF line endings. ₹, Devanagari, accents — all round-trip correctly. |
-| **🐍 Stdlib-only Python CLI** | Zero runtime dependencies. Runs on Python 3.9+ anywhere. |
+| **🐍 Stdlib-only Python CLI** | Zero runtime dependencies for CSV. XLSX needs `pip install csvmerge[xlsx]` (one extra package). |
 | **🌐 Zero-install browser demo** | Drag-drop, instant. Deploys to GitHub Pages from this repo. |
 
 ## Quick start
@@ -38,12 +39,12 @@ Merge multiple CSV files into one — the way **Power Query's *Append Queries***
 git clone https://github.com/your-username/csvmerge.git
 cd csvmerge
 
-# Use it directly — no pip install needed (stdlib-only)
+# CSV-only (stdlib, no install needed)
 python -m csvmerge merge a.csv b.csv -o merged.csv
 
-# Or install (optional)
-pip install -e .
-csvmerge merge a.csv b.csv -o merged.csv
+# With XLSX support (one extra package)
+pip install -e ".[xlsx]"
+csvmerge merge jan.xlsx feb.csv mar.csv -o all.csv
 ```
 
 ### Multiple files via glob
@@ -52,9 +53,21 @@ csvmerge merge a.csv b.csv -o merged.csv
 # On macOS / Linux (shell expands the glob)
 csvmerge merge "data/q1/*.csv" "data/q2/*.csv" -o all.csv
 
-# Cross-platform (Python-side glob expansion)
-csvmerge merge --glob "data/*.csv" -o all.csv
+# Cross-platform (Python-side glob expansion; picks up .csv, .xlsx, .xlsm)
+csvmerge merge --glob "data/*" -o all.csv
 ```
+
+### Format mixing — CSV and XLSX together
+
+Just drop them in. csvmerge dispatches by file extension:
+
+```bash
+csvmerge merge jan-orders.xlsx feb-orders.csv mar-orders.xlsx -o all.csv
+```
+
+Fuzzy reconciliation works across formats — `Customer Name` in an XLSX column will match `name` in a CSV column. Numbers, dates, and empty cells in XLSX are stringified consistently (numbers via `str()`, dates via `isoformat()`).
+
+> **XLSX specifics**: only the first sheet of each workbook is read (matches Excel's default behavior). Short rows in XLSX are padded with empty cells (Excel's behavior, not an error). Strict per-row field count applies to CSV inputs.
 
 ### Real-world flags
 
@@ -122,11 +135,12 @@ python tests/_smoke_browser.py
 
 ```
 csvmerge/
-├── csvmerge/                   # Python package (stdlib-only)
+├── csvmerge/                   # Python package (CSV: stdlib-only; XLSX: needs openpyxl)
 │   ├── __init__.py
 │   ├── __main__.py             # python -m csvmerge entry
 │   ├── cli.py                  # argparse
-│   ├── merger.py               # core merge()
+│   ├── merger.py               # core merge() — dispatches CSV vs XLSX by extension
+│   ├── readers.py              # CSV reader (via sniffer) + XLSX reader (openpyxl)
 │   ├── reconcile.py            # header normalization + token-Jaccard
 │   ├── sniff.py                # delimiter / encoding / BOM detection
 │   └── errors.py               # MergeError, RowError
@@ -136,6 +150,7 @@ csvmerge/
 │   ├── test_reconcile.py
 │   ├── test_merger.py
 │   ├── test_cli.py
+│   ├── test_xlsx.py            # XLSX-specific tests (read, types, dates, sheets)
 │   ├── _smoke_browser.py       # Playwright end-to-end
 │   └── fixtures/               # Real CSV fixtures (customers_q1.csv etc.)
 ├── docs/                       # GitHub Pages site
@@ -146,10 +161,12 @@ csvmerge/
 │   ├── _config.yml             # Jekyll theme
 │   └── screenshot.png
 ├── sample_data/                # demo artifacts for review
-│   ├── orders_jan.csv          # 500 rows
+│   ├── orders_jan.csv          # 500 rows (comma)
+│   ├── orders_jan.xlsx         # same data as XLSX
 │   ├── orders_feb.csv          # 420 rows, semicolon-delimited (Excel-India)
 │   ├── orders_mar.csv          # 380 rows, UTF-8 BOM
-│   ├── merged_orders.csv       # output of merging all 3 (1,300 rows)
+│   ├── merged_orders.csv       # CSV-only merge (1,300 rows)
+│   ├── merged_with_xlsx.csv    # mixed CSV+XLSX merge (1,300 rows)
 │   ├── customers_q1.csv
 │   ├── customers_q2.csv
 │   └── merged_customers_demo.csv
