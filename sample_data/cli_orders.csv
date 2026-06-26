@@ -1,0 +1,1301 @@
+﻿Source file,order_id,name,email,product,qty,unit_price,order_date,discount,quantity,currency,shipping
+orders_feb.csv,ORD-2001,Myra Bose,user2001@example.com,USB-C Cable,8,4815.46,2026-04-03,0.25,,,
+orders_feb.csv,ORD-2002,Saanvi Mehta,user2002@example.com,Mechanical Pencil,8,963.2,2026-03-08,0.08,,,
+orders_feb.csv,ORD-2003,Diya Kapoor,user2003@example.com,Mechanical Pencil,7,4765.1,2026-02-15,0.3,,,
+orders_feb.csv,ORD-2004,Saanvi Mehta,user2004@example.com,Desk Lamp,7,3275.05,2026-04-14,0.16,,,
+orders_feb.csv,ORD-2005,Ishaan Joshi,user2005@example.com,Mechanical Pencil,2,788.81,2026-02-22,0.2,,,
+orders_feb.csv,ORD-2006,Diya Kapoor,user2006@example.com,Mechanical Pencil,1,3443.84,2026-04-22,0.19,,,
+orders_feb.csv,ORD-2007,Ishaan Joshi,user2007@example.com,Phone Case,7,768.78,2026-02-09,0.07,,,
+orders_feb.csv,ORD-2008,Myra Bose,user2008@example.com,Desk Lamp,4,2756.8,2026-03-15,0.23,,,
+orders_feb.csv,ORD-2009,Reyansh Khanna,user2009@example.com,Mechanical Pencil,3,2167.06,2026-02-16,0.03,,,
+orders_feb.csv,ORD-2010,Saanvi Mehta,user2010@example.com,Wireless Mouse,2,5012.21,2026-04-05,0.1,,,
+orders_feb.csv,ORD-2011,Ishaan Joshi,user2011@example.com,Notebook A5,4,3197.52,2026-03-16,0.03,,,
+orders_feb.csv,ORD-2012,Myra Bose,user2012@example.com,Mechanical Pencil,8,2014.62,2026-03-02,0.24,,,
+orders_feb.csv,ORD-2013,Aarav Sharma,user2013@example.com,Wireless Mouse,6,3939.62,2026-04-26,0.05,,,
+orders_feb.csv,ORD-2014,Myra Bose,user2014@example.com,USB-C Cable,3,3377.68,2026-03-18,0.13,,,
+orders_feb.csv,ORD-2015,Saanvi Mehta,user2015@example.com,USB-C Cable,7,3833.1,2026-02-21,0.2,,,
+orders_feb.csv,ORD-2016,Saanvi Mehta,user2016@example.com,Wireless Mouse,4,2779.01,2026-03-13,0.0,,,
+orders_feb.csv,ORD-2017,Diya Kapoor,user2017@example.com,USB-C Cable,5,4550.1,2026-02-19,0.03,,,
+orders_feb.csv,ORD-2018,Reyansh Khanna,user2018@example.com,USB-C Cable,6,2056.01,2026-03-04,0.08,,,
+orders_feb.csv,ORD-2019,Saanvi Mehta,user2019@example.com,Desk Lamp,6,3641.28,2026-04-13,0.18,,,
+orders_feb.csv,ORD-2020,Ishaan Joshi,user2020@example.com,Laptop Stand,8,3760.57,2026-04-23,0.24,,,
+orders_feb.csv,ORD-2021,Reyansh Khanna,user2021@example.com,Desk Lamp,2,4080.84,2026-03-04,0.07,,,
+orders_feb.csv,ORD-2022,Aarav Sharma,user2022@example.com,USB-C Cable,6,4205.6,2026-04-13,0.13,,,
+orders_feb.csv,ORD-2023,Diya Kapoor,user2023@example.com,Desk Lamp,7,2623.78,2026-03-21,0.16,,,
+orders_feb.csv,ORD-2024,Myra Bose,user2024@example.com,USB-C Cable,3,3013.41,2026-02-06,0.09,,,
+orders_feb.csv,ORD-2025,Saanvi Mehta,user2025@example.com,Desk Lamp,1,5212.31,2026-02-16,0.04,,,
+orders_feb.csv,ORD-2026,Saanvi Mehta,user2026@example.com,Desk Lamp,8,2542.44,2026-03-14,0.21,,,
+orders_feb.csv,ORD-2027,Saanvi Mehta,user2027@example.com,Notebook A5,3,632.62,2026-02-26,0.23,,,
+orders_feb.csv,ORD-2028,Ishaan Joshi,user2028@example.com,Wireless Mouse,5,1464.33,2026-03-06,0.23,,,
+orders_feb.csv,ORD-2029,Reyansh Khanna,user2029@example.com,Mechanical Pencil,8,3364.9,2026-02-19,0.03,,,
+orders_feb.csv,ORD-2030,Reyansh Khanna,user2030@example.com,Phone Case,6,3319.95,2026-02-25,0.22,,,
+orders_feb.csv,ORD-2031,Reyansh Khanna,user2031@example.com,USB-C Cable,7,748.14,2026-04-25,0.07,,,
+orders_feb.csv,ORD-2032,Aarav Sharma,user2032@example.com,Notebook A5,5,2188.18,2026-02-15,0.26,,,
+orders_feb.csv,ORD-2033,Aarav Sharma,user2033@example.com,Phone Case,4,1376.79,2026-04-19,0.21,,,
+orders_feb.csv,ORD-2034,Myra Bose,user2034@example.com,Desk Lamp,7,1119.99,2026-02-26,0.06,,,
+orders_feb.csv,ORD-2035,Diya Kapoor,user2035@example.com,Phone Case,1,3483.93,2026-04-09,0.18,,,
+orders_feb.csv,ORD-2036,Diya Kapoor,user2036@example.com,Laptop Stand,5,1841.6,2026-03-28,0.15,,,
+orders_feb.csv,ORD-2037,Myra Bose,user2037@example.com,Phone Case,2,942.2,2026-03-02,0.3,,,
+orders_feb.csv,ORD-2038,Myra Bose,user2038@example.com,USB-C Cable,3,1609.61,2026-04-11,0.25,,,
+orders_feb.csv,ORD-2039,Myra Bose,user2039@example.com,Notebook A5,8,980.7,2026-04-09,0.19,,,
+orders_feb.csv,ORD-2040,Saanvi Mehta,user2040@example.com,Notebook A5,2,3855.72,2026-02-13,0.15,,,
+orders_feb.csv,ORD-2041,Ishaan Joshi,user2041@example.com,Mechanical Pencil,6,2808.97,2026-03-11,0.17,,,
+orders_feb.csv,ORD-2042,Myra Bose,user2042@example.com,Wireless Mouse,8,3862.82,2026-04-12,0.26,,,
+orders_feb.csv,ORD-2043,Reyansh Khanna,user2043@example.com,Notebook A5,4,5812.55,2026-02-16,0.08,,,
+orders_feb.csv,ORD-2044,Ishaan Joshi,user2044@example.com,Laptop Stand,3,3460.93,2026-03-26,0.1,,,
+orders_feb.csv,ORD-2045,Myra Bose,user2045@example.com,Phone Case,1,417.77,2026-04-26,0.25,,,
+orders_feb.csv,ORD-2046,Aarav Sharma,user2046@example.com,Wireless Mouse,3,2730.52,2026-02-14,0.06,,,
+orders_feb.csv,ORD-2047,Myra Bose,user2047@example.com,USB-C Cable,5,1079.02,2026-03-03,0.2,,,
+orders_feb.csv,ORD-2048,Ishaan Joshi,user2048@example.com,Wireless Mouse,6,4036.38,2026-04-06,0.02,,,
+orders_feb.csv,ORD-2049,Myra Bose,user2049@example.com,Laptop Stand,4,2660.0,2026-02-23,0.03,,,
+orders_feb.csv,ORD-2050,Diya Kapoor,user2050@example.com,Notebook A5,2,925.29,2026-02-17,0.2,,,
+orders_feb.csv,ORD-2051,Aarav Sharma,user2051@example.com,Wireless Mouse,6,4929.09,2026-03-23,0.04,,,
+orders_feb.csv,ORD-2052,Aarav Sharma,user2052@example.com,USB-C Cable,7,671.59,2026-02-04,0.09,,,
+orders_feb.csv,ORD-2053,Ishaan Joshi,user2053@example.com,USB-C Cable,7,4673.74,2026-02-21,0.3,,,
+orders_feb.csv,ORD-2054,Diya Kapoor,user2054@example.com,Wireless Mouse,1,3719.37,2026-02-15,0.11,,,
+orders_feb.csv,ORD-2055,Diya Kapoor,user2055@example.com,Mechanical Pencil,3,5530.38,2026-04-22,0.13,,,
+orders_feb.csv,ORD-2056,Diya Kapoor,user2056@example.com,Wireless Mouse,2,968.08,2026-02-19,0.22,,,
+orders_feb.csv,ORD-2057,Ishaan Joshi,user2057@example.com,Notebook A5,6,4776.8,2026-02-09,0.19,,,
+orders_feb.csv,ORD-2058,Diya Kapoor,user2058@example.com,Desk Lamp,5,4705.97,2026-04-01,0.25,,,
+orders_feb.csv,ORD-2059,Myra Bose,user2059@example.com,Laptop Stand,4,3177.83,2026-04-07,0.22,,,
+orders_feb.csv,ORD-2060,Ishaan Joshi,user2060@example.com,Mechanical Pencil,1,4734.24,2026-02-16,0.12,,,
+orders_feb.csv,ORD-2061,Diya Kapoor,user2061@example.com,Notebook A5,2,3239.48,2026-02-12,0.28,,,
+orders_feb.csv,ORD-2062,Diya Kapoor,user2062@example.com,Notebook A5,7,2286.66,2026-04-06,0.23,,,
+orders_feb.csv,ORD-2063,Aarav Sharma,user2063@example.com,Wireless Mouse,2,229.69,2026-02-02,0.28,,,
+orders_feb.csv,ORD-2064,Saanvi Mehta,user2064@example.com,Desk Lamp,5,3826.14,2026-04-25,0.12,,,
+orders_feb.csv,ORD-2065,Myra Bose,user2065@example.com,Notebook A5,2,3896.14,2026-04-20,0.05,,,
+orders_feb.csv,ORD-2066,Aarav Sharma,user2066@example.com,Laptop Stand,2,3140.13,2026-02-26,0.05,,,
+orders_feb.csv,ORD-2067,Ishaan Joshi,user2067@example.com,Notebook A5,2,1963.49,2026-03-24,0.29,,,
+orders_feb.csv,ORD-2068,Diya Kapoor,user2068@example.com,Wireless Mouse,4,653.34,2026-03-04,0.14,,,
+orders_feb.csv,ORD-2069,Reyansh Khanna,user2069@example.com,Wireless Mouse,5,4045.57,2026-04-24,0.05,,,
+orders_feb.csv,ORD-2070,Aarav Sharma,user2070@example.com,Mechanical Pencil,3,4252.77,2026-02-16,0.29,,,
+orders_feb.csv,ORD-2071,Reyansh Khanna,user2071@example.com,Desk Lamp,5,1125.73,2026-02-24,0.23,,,
+orders_feb.csv,ORD-2072,Ishaan Joshi,user2072@example.com,Mechanical Pencil,2,4661.87,2026-02-11,0.24,,,
+orders_feb.csv,ORD-2073,Ishaan Joshi,user2073@example.com,Desk Lamp,2,1687.26,2026-04-21,0.02,,,
+orders_feb.csv,ORD-2074,Saanvi Mehta,user2074@example.com,Desk Lamp,6,473.32,2026-04-06,0.11,,,
+orders_feb.csv,ORD-2075,Ishaan Joshi,user2075@example.com,Phone Case,2,5380.47,2026-04-24,0.03,,,
+orders_feb.csv,ORD-2076,Myra Bose,user2076@example.com,Desk Lamp,1,406.62,2026-02-08,0.01,,,
+orders_feb.csv,ORD-2077,Ishaan Joshi,user2077@example.com,Notebook A5,3,1195.92,2026-02-18,0.24,,,
+orders_feb.csv,ORD-2078,Myra Bose,user2078@example.com,Mechanical Pencil,7,1462.41,2026-02-14,0.27,,,
+orders_feb.csv,ORD-2079,Ishaan Joshi,user2079@example.com,Laptop Stand,2,3492.49,2026-02-17,0.2,,,
+orders_feb.csv,ORD-2080,Aarav Sharma,user2080@example.com,USB-C Cable,4,4854.38,2026-02-13,0.02,,,
+orders_feb.csv,ORD-2081,Saanvi Mehta,user2081@example.com,Phone Case,5,4674.14,2026-03-11,0.03,,,
+orders_feb.csv,ORD-2082,Saanvi Mehta,user2082@example.com,Wireless Mouse,6,1322.93,2026-04-26,0.09,,,
+orders_feb.csv,ORD-2083,Reyansh Khanna,user2083@example.com,USB-C Cable,8,2303.4,2026-03-25,0.23,,,
+orders_feb.csv,ORD-2084,Myra Bose,user2084@example.com,Desk Lamp,4,1029.81,2026-03-01,0.07,,,
+orders_feb.csv,ORD-2085,Ishaan Joshi,user2085@example.com,Mechanical Pencil,1,5712.29,2026-02-25,0.2,,,
+orders_feb.csv,ORD-2086,Myra Bose,user2086@example.com,Mechanical Pencil,5,757.1,2026-04-08,0.13,,,
+orders_feb.csv,ORD-2087,Aarav Sharma,user2087@example.com,USB-C Cable,5,693.21,2026-02-28,0.16,,,
+orders_feb.csv,ORD-2088,Myra Bose,user2088@example.com,Laptop Stand,8,5850.15,2026-02-19,0.03,,,
+orders_feb.csv,ORD-2089,Diya Kapoor,user2089@example.com,Mechanical Pencil,7,586.76,2026-04-02,0.13,,,
+orders_feb.csv,ORD-2090,Diya Kapoor,user2090@example.com,USB-C Cable,5,1675.8,2026-03-26,0.12,,,
+orders_feb.csv,ORD-2091,Myra Bose,user2091@example.com,Laptop Stand,6,2797.63,2026-02-03,0.28,,,
+orders_feb.csv,ORD-2092,Diya Kapoor,user2092@example.com,Phone Case,2,1058.15,2026-02-15,0.14,,,
+orders_feb.csv,ORD-2093,Saanvi Mehta,user2093@example.com,Wireless Mouse,6,5792.11,2026-02-15,0.09,,,
+orders_feb.csv,ORD-2094,Ishaan Joshi,user2094@example.com,Phone Case,2,677.96,2026-04-10,0.25,,,
+orders_feb.csv,ORD-2095,Myra Bose,user2095@example.com,Desk Lamp,1,1406.87,2026-03-05,0.03,,,
+orders_feb.csv,ORD-2096,Diya Kapoor,user2096@example.com,Laptop Stand,7,3152.74,2026-04-10,0.08,,,
+orders_feb.csv,ORD-2097,Diya Kapoor,user2097@example.com,Wireless Mouse,7,5148.42,2026-04-24,0.17,,,
+orders_feb.csv,ORD-2098,Aarav Sharma,user2098@example.com,Notebook A5,2,4851.8,2026-02-04,0.0,,,
+orders_feb.csv,ORD-2099,Diya Kapoor,user2099@example.com,USB-C Cable,4,4967.49,2026-03-22,0.19,,,
+orders_feb.csv,ORD-2100,Myra Bose,user2100@example.com,Wireless Mouse,5,5515.96,2026-02-01,0.3,,,
+orders_feb.csv,ORD-2101,Diya Kapoor,user2101@example.com,Mechanical Pencil,8,4883.4,2026-02-28,0.25,,,
+orders_feb.csv,ORD-2102,Ishaan Joshi,user2102@example.com,Wireless Mouse,1,5661.34,2026-02-06,0.28,,,
+orders_feb.csv,ORD-2103,Saanvi Mehta,user2103@example.com,Phone Case,7,3051.34,2026-03-22,0.13,,,
+orders_feb.csv,ORD-2104,Ishaan Joshi,user2104@example.com,USB-C Cable,3,1757.64,2026-03-05,0.01,,,
+orders_feb.csv,ORD-2105,Reyansh Khanna,user2105@example.com,Desk Lamp,4,3935.58,2026-03-14,0.26,,,
+orders_feb.csv,ORD-2106,Saanvi Mehta,user2106@example.com,Wireless Mouse,2,1785.69,2026-02-14,0.06,,,
+orders_feb.csv,ORD-2107,Reyansh Khanna,user2107@example.com,USB-C Cable,1,5937.01,2026-04-12,0.14,,,
+orders_feb.csv,ORD-2108,Saanvi Mehta,user2108@example.com,Laptop Stand,6,2421.03,2026-02-01,0.1,,,
+orders_feb.csv,ORD-2109,Diya Kapoor,user2109@example.com,Wireless Mouse,5,491.76,2026-03-17,0.11,,,
+orders_feb.csv,ORD-2110,Reyansh Khanna,user2110@example.com,USB-C Cable,3,734.79,2026-04-08,0.08,,,
+orders_feb.csv,ORD-2111,Myra Bose,user2111@example.com,Wireless Mouse,4,3516.8,2026-03-12,0.28,,,
+orders_feb.csv,ORD-2112,Diya Kapoor,user2112@example.com,USB-C Cable,4,3615.24,2026-04-23,0.11,,,
+orders_feb.csv,ORD-2113,Reyansh Khanna,user2113@example.com,Wireless Mouse,6,5692.22,2026-04-05,0.17,,,
+orders_feb.csv,ORD-2114,Diya Kapoor,user2114@example.com,Phone Case,8,3320.43,2026-02-16,0.01,,,
+orders_feb.csv,ORD-2115,Aarav Sharma,user2115@example.com,USB-C Cable,4,265.58,2026-03-01,0.1,,,
+orders_feb.csv,ORD-2116,Reyansh Khanna,user2116@example.com,USB-C Cable,3,2142.44,2026-02-26,0.25,,,
+orders_feb.csv,ORD-2117,Ishaan Joshi,user2117@example.com,Wireless Mouse,1,1013.12,2026-04-05,0.23,,,
+orders_feb.csv,ORD-2118,Reyansh Khanna,user2118@example.com,Phone Case,6,5768.27,2026-03-23,0.28,,,
+orders_feb.csv,ORD-2119,Saanvi Mehta,user2119@example.com,Desk Lamp,2,2117.88,2026-03-05,0.29,,,
+orders_feb.csv,ORD-2120,Myra Bose,user2120@example.com,Notebook A5,8,3946.7,2026-02-23,0.29,,,
+orders_feb.csv,ORD-2121,Myra Bose,user2121@example.com,Desk Lamp,6,1454.94,2026-04-27,0.05,,,
+orders_feb.csv,ORD-2122,Ishaan Joshi,user2122@example.com,Mechanical Pencil,5,893.99,2026-04-01,0.28,,,
+orders_feb.csv,ORD-2123,Reyansh Khanna,user2123@example.com,Notebook A5,1,1214.18,2026-03-26,0.29,,,
+orders_feb.csv,ORD-2124,Diya Kapoor,user2124@example.com,Mechanical Pencil,2,5628.62,2026-02-11,0.22,,,
+orders_feb.csv,ORD-2125,Diya Kapoor,user2125@example.com,Laptop Stand,6,1131.14,2026-02-27,0.21,,,
+orders_feb.csv,ORD-2126,Myra Bose,user2126@example.com,Mechanical Pencil,6,2761.79,2026-03-07,0.07,,,
+orders_feb.csv,ORD-2127,Aarav Sharma,user2127@example.com,Laptop Stand,5,4753.07,2026-04-01,0.01,,,
+orders_feb.csv,ORD-2128,Saanvi Mehta,user2128@example.com,Mechanical Pencil,7,5818.25,2026-03-16,0.26,,,
+orders_feb.csv,ORD-2129,Ishaan Joshi,user2129@example.com,Desk Lamp,7,742.36,2026-03-26,0.26,,,
+orders_feb.csv,ORD-2130,Myra Bose,user2130@example.com,Phone Case,4,1100.54,2026-02-26,0.25,,,
+orders_feb.csv,ORD-2131,Ishaan Joshi,user2131@example.com,Wireless Mouse,6,1676.6,2026-02-03,0.1,,,
+orders_feb.csv,ORD-2132,Saanvi Mehta,user2132@example.com,USB-C Cable,2,3349.22,2026-02-11,0.18,,,
+orders_feb.csv,ORD-2133,Reyansh Khanna,user2133@example.com,Notebook A5,1,2672.24,2026-04-06,0.18,,,
+orders_feb.csv,ORD-2134,Saanvi Mehta,user2134@example.com,USB-C Cable,1,741.36,2026-02-07,0.12,,,
+orders_feb.csv,ORD-2135,Reyansh Khanna,user2135@example.com,Mechanical Pencil,5,4013.5,2026-03-08,0.03,,,
+orders_feb.csv,ORD-2136,Saanvi Mehta,user2136@example.com,Desk Lamp,8,1047.5,2026-03-01,0.13,,,
+orders_feb.csv,ORD-2137,Ishaan Joshi,user2137@example.com,Phone Case,8,1317.1,2026-02-07,0.05,,,
+orders_feb.csv,ORD-2138,Ishaan Joshi,user2138@example.com,Wireless Mouse,8,5085.05,2026-03-26,0.12,,,
+orders_feb.csv,ORD-2139,Saanvi Mehta,user2139@example.com,Mechanical Pencil,5,682.15,2026-04-13,0.06,,,
+orders_feb.csv,ORD-2140,Saanvi Mehta,user2140@example.com,Laptop Stand,3,2756.79,2026-03-15,0.14,,,
+orders_feb.csv,ORD-2141,Diya Kapoor,user2141@example.com,Phone Case,5,3449.84,2026-02-25,0.21,,,
+orders_feb.csv,ORD-2142,Aarav Sharma,user2142@example.com,Wireless Mouse,6,4876.85,2026-03-25,0.18,,,
+orders_feb.csv,ORD-2143,Reyansh Khanna,user2143@example.com,Wireless Mouse,7,4936.67,2026-03-18,0.21,,,
+orders_feb.csv,ORD-2144,Saanvi Mehta,user2144@example.com,Desk Lamp,4,2935.13,2026-02-13,0.27,,,
+orders_feb.csv,ORD-2145,Myra Bose,user2145@example.com,Wireless Mouse,3,852.65,2026-03-06,0.28,,,
+orders_feb.csv,ORD-2146,Diya Kapoor,user2146@example.com,USB-C Cable,4,887.19,2026-03-03,0.3,,,
+orders_feb.csv,ORD-2147,Saanvi Mehta,user2147@example.com,USB-C Cable,3,5028.53,2026-03-11,0.27,,,
+orders_feb.csv,ORD-2148,Aarav Sharma,user2148@example.com,Wireless Mouse,7,3403.73,2026-04-11,0.26,,,
+orders_feb.csv,ORD-2149,Reyansh Khanna,user2149@example.com,Notebook A5,1,4750.32,2026-04-19,0.16,,,
+orders_feb.csv,ORD-2150,Saanvi Mehta,user2150@example.com,Wireless Mouse,7,1024.41,2026-04-19,0.17,,,
+orders_feb.csv,ORD-2151,Aarav Sharma,user2151@example.com,Wireless Mouse,2,4745.61,2026-04-12,0.26,,,
+orders_feb.csv,ORD-2152,Ishaan Joshi,user2152@example.com,Notebook A5,8,3495.34,2026-03-02,0.05,,,
+orders_feb.csv,ORD-2153,Saanvi Mehta,user2153@example.com,USB-C Cable,7,375.88,2026-03-23,0.07,,,
+orders_feb.csv,ORD-2154,Myra Bose,user2154@example.com,Notebook A5,5,5396.63,2026-02-11,0.25,,,
+orders_feb.csv,ORD-2155,Ishaan Joshi,user2155@example.com,Laptop Stand,5,5079.65,2026-04-22,0.03,,,
+orders_feb.csv,ORD-2156,Diya Kapoor,user2156@example.com,USB-C Cable,5,5848.18,2026-03-25,0.25,,,
+orders_feb.csv,ORD-2157,Ishaan Joshi,user2157@example.com,Mechanical Pencil,7,3688.13,2026-02-07,0.13,,,
+orders_feb.csv,ORD-2158,Saanvi Mehta,user2158@example.com,Mechanical Pencil,8,4592.04,2026-03-27,0.02,,,
+orders_feb.csv,ORD-2159,Diya Kapoor,user2159@example.com,Wireless Mouse,5,4299.98,2026-03-05,0.23,,,
+orders_feb.csv,ORD-2160,Reyansh Khanna,user2160@example.com,Desk Lamp,1,1165.36,2026-02-27,0.02,,,
+orders_feb.csv,ORD-2161,Aarav Sharma,user2161@example.com,Notebook A5,1,5519.48,2026-04-07,0.08,,,
+orders_feb.csv,ORD-2162,Saanvi Mehta,user2162@example.com,Desk Lamp,7,3866.15,2026-02-22,0.01,,,
+orders_feb.csv,ORD-2163,Ishaan Joshi,user2163@example.com,Notebook A5,8,1187.86,2026-03-19,0.17,,,
+orders_feb.csv,ORD-2164,Ishaan Joshi,user2164@example.com,USB-C Cable,5,4530.42,2026-04-03,0.09,,,
+orders_feb.csv,ORD-2165,Saanvi Mehta,user2165@example.com,Wireless Mouse,3,5143.85,2026-02-28,0.07,,,
+orders_feb.csv,ORD-2166,Diya Kapoor,user2166@example.com,Mechanical Pencil,4,1723.14,2026-03-17,0.01,,,
+orders_feb.csv,ORD-2167,Myra Bose,user2167@example.com,Wireless Mouse,8,5481.37,2026-04-06,0.18,,,
+orders_feb.csv,ORD-2168,Aarav Sharma,user2168@example.com,USB-C Cable,5,3707.81,2026-03-23,0.29,,,
+orders_feb.csv,ORD-2169,Myra Bose,user2169@example.com,Laptop Stand,7,5387.58,2026-03-15,0.08,,,
+orders_feb.csv,ORD-2170,Saanvi Mehta,user2170@example.com,Laptop Stand,7,3568.25,2026-02-17,0.3,,,
+orders_feb.csv,ORD-2171,Ishaan Joshi,user2171@example.com,Desk Lamp,5,1895.08,2026-02-16,0.02,,,
+orders_feb.csv,ORD-2172,Ishaan Joshi,user2172@example.com,Mechanical Pencil,6,5188.73,2026-03-21,0.21,,,
+orders_feb.csv,ORD-2173,Myra Bose,user2173@example.com,Laptop Stand,4,1026.09,2026-02-02,0.24,,,
+orders_feb.csv,ORD-2174,Reyansh Khanna,user2174@example.com,Notebook A5,6,4131.42,2026-04-01,0.2,,,
+orders_feb.csv,ORD-2175,Ishaan Joshi,user2175@example.com,Laptop Stand,7,2515.9,2026-04-02,0.17,,,
+orders_feb.csv,ORD-2176,Reyansh Khanna,user2176@example.com,Phone Case,4,2156.53,2026-04-08,0.21,,,
+orders_feb.csv,ORD-2177,Myra Bose,user2177@example.com,Phone Case,8,5452.18,2026-04-12,0.15,,,
+orders_feb.csv,ORD-2178,Diya Kapoor,user2178@example.com,Phone Case,3,1867.64,2026-03-05,0.22,,,
+orders_feb.csv,ORD-2179,Myra Bose,user2179@example.com,Phone Case,3,5688.5,2026-03-21,0.03,,,
+orders_feb.csv,ORD-2180,Ishaan Joshi,user2180@example.com,USB-C Cable,5,2608.76,2026-03-12,0.08,,,
+orders_feb.csv,ORD-2181,Ishaan Joshi,user2181@example.com,Notebook A5,2,2901.64,2026-04-19,0.17,,,
+orders_feb.csv,ORD-2182,Reyansh Khanna,user2182@example.com,Wireless Mouse,8,5352.14,2026-04-04,0.26,,,
+orders_feb.csv,ORD-2183,Saanvi Mehta,user2183@example.com,Desk Lamp,5,2565.68,2026-02-05,0.3,,,
+orders_feb.csv,ORD-2184,Ishaan Joshi,user2184@example.com,Notebook A5,8,986.86,2026-04-06,0.23,,,
+orders_feb.csv,ORD-2185,Saanvi Mehta,user2185@example.com,Laptop Stand,3,1982.47,2026-02-01,0.14,,,
+orders_feb.csv,ORD-2186,Diya Kapoor,user2186@example.com,Phone Case,3,3520.23,2026-02-16,0.24,,,
+orders_feb.csv,ORD-2187,Aarav Sharma,user2187@example.com,USB-C Cable,7,3854.9,2026-03-14,0.29,,,
+orders_feb.csv,ORD-2188,Saanvi Mehta,user2188@example.com,Wireless Mouse,1,3271.63,2026-04-12,0.29,,,
+orders_feb.csv,ORD-2189,Ishaan Joshi,user2189@example.com,Phone Case,4,253.81,2026-02-21,0.22,,,
+orders_feb.csv,ORD-2190,Diya Kapoor,user2190@example.com,Mechanical Pencil,6,1974.74,2026-02-13,0.15,,,
+orders_feb.csv,ORD-2191,Ishaan Joshi,user2191@example.com,USB-C Cable,2,4968.49,2026-03-10,0.14,,,
+orders_feb.csv,ORD-2192,Reyansh Khanna,user2192@example.com,Desk Lamp,6,2685.94,2026-04-05,0.1,,,
+orders_feb.csv,ORD-2193,Saanvi Mehta,user2193@example.com,Laptop Stand,4,1113.57,2026-03-01,0.07,,,
+orders_feb.csv,ORD-2194,Myra Bose,user2194@example.com,USB-C Cable,4,4443.35,2026-04-17,0.05,,,
+orders_feb.csv,ORD-2195,Ishaan Joshi,user2195@example.com,Mechanical Pencil,1,2343.88,2026-04-09,0.23,,,
+orders_feb.csv,ORD-2196,Reyansh Khanna,user2196@example.com,Wireless Mouse,1,4021.52,2026-04-27,0.01,,,
+orders_feb.csv,ORD-2197,Myra Bose,user2197@example.com,Wireless Mouse,7,2748.24,2026-02-18,0.08,,,
+orders_feb.csv,ORD-2198,Myra Bose,user2198@example.com,USB-C Cable,4,4215.87,2026-04-01,0.09,,,
+orders_feb.csv,ORD-2199,Myra Bose,user2199@example.com,Wireless Mouse,5,3792.37,2026-04-05,0.13,,,
+orders_feb.csv,ORD-2200,Aarav Sharma,user2200@example.com,Desk Lamp,2,1802.83,2026-02-16,0.06,,,
+orders_feb.csv,ORD-2201,Diya Kapoor,user2201@example.com,Phone Case,5,5013.27,2026-02-12,0.21,,,
+orders_feb.csv,ORD-2202,Ishaan Joshi,user2202@example.com,USB-C Cable,1,3355.61,2026-02-23,0.28,,,
+orders_feb.csv,ORD-2203,Ishaan Joshi,user2203@example.com,USB-C Cable,1,223.58,2026-02-04,0.25,,,
+orders_feb.csv,ORD-2204,Myra Bose,user2204@example.com,Notebook A5,3,5703.26,2026-04-03,0.22,,,
+orders_feb.csv,ORD-2205,Aarav Sharma,user2205@example.com,Laptop Stand,4,2820.99,2026-03-09,0.14,,,
+orders_feb.csv,ORD-2206,Aarav Sharma,user2206@example.com,Phone Case,3,5262.72,2026-03-12,0.24,,,
+orders_feb.csv,ORD-2207,Ishaan Joshi,user2207@example.com,Notebook A5,2,704.74,2026-02-01,0.26,,,
+orders_feb.csv,ORD-2208,Myra Bose,user2208@example.com,Mechanical Pencil,3,2071.67,2026-03-20,0.08,,,
+orders_feb.csv,ORD-2209,Myra Bose,user2209@example.com,Wireless Mouse,6,4916.54,2026-02-04,0.12,,,
+orders_feb.csv,ORD-2210,Saanvi Mehta,user2210@example.com,Laptop Stand,7,4184.93,2026-03-26,0.13,,,
+orders_feb.csv,ORD-2211,Diya Kapoor,user2211@example.com,Wireless Mouse,3,4221.59,2026-02-28,0.05,,,
+orders_feb.csv,ORD-2212,Saanvi Mehta,user2212@example.com,Desk Lamp,8,4842.25,2026-04-15,0.05,,,
+orders_feb.csv,ORD-2213,Saanvi Mehta,user2213@example.com,Phone Case,6,3725.45,2026-04-27,0.22,,,
+orders_feb.csv,ORD-2214,Diya Kapoor,user2214@example.com,Notebook A5,8,809.68,2026-03-15,0.01,,,
+orders_feb.csv,ORD-2215,Ishaan Joshi,user2215@example.com,Mechanical Pencil,6,221.31,2026-04-17,0.23,,,
+orders_feb.csv,ORD-2216,Reyansh Khanna,user2216@example.com,Mechanical Pencil,4,5869.69,2026-04-28,0.1,,,
+orders_feb.csv,ORD-2217,Reyansh Khanna,user2217@example.com,Mechanical Pencil,2,2681.16,2026-04-08,0.14,,,
+orders_feb.csv,ORD-2218,Myra Bose,user2218@example.com,Mechanical Pencil,7,1018.63,2026-04-20,0.02,,,
+orders_feb.csv,ORD-2219,Myra Bose,user2219@example.com,USB-C Cable,8,5132.45,2026-02-03,0.23,,,
+orders_feb.csv,ORD-2220,Ishaan Joshi,user2220@example.com,USB-C Cable,6,5824.35,2026-02-17,0.07,,,
+orders_feb.csv,ORD-2221,Myra Bose,user2221@example.com,Notebook A5,7,4929.05,2026-02-15,0.13,,,
+orders_feb.csv,ORD-2222,Reyansh Khanna,user2222@example.com,Notebook A5,2,5160.05,2026-03-11,0.04,,,
+orders_feb.csv,ORD-2223,Saanvi Mehta,user2223@example.com,Mechanical Pencil,1,749.46,2026-03-02,0.17,,,
+orders_feb.csv,ORD-2224,Aarav Sharma,user2224@example.com,Phone Case,2,4780.93,2026-04-21,0.09,,,
+orders_feb.csv,ORD-2225,Reyansh Khanna,user2225@example.com,Desk Lamp,4,3978.39,2026-03-11,0.11,,,
+orders_feb.csv,ORD-2226,Aarav Sharma,user2226@example.com,Phone Case,4,5088.26,2026-03-18,0.23,,,
+orders_feb.csv,ORD-2227,Reyansh Khanna,user2227@example.com,Notebook A5,6,4337.09,2026-02-04,0.23,,,
+orders_feb.csv,ORD-2228,Diya Kapoor,user2228@example.com,Wireless Mouse,6,2226.56,2026-04-26,0.09,,,
+orders_feb.csv,ORD-2229,Reyansh Khanna,user2229@example.com,Laptop Stand,2,416.8,2026-02-16,0.04,,,
+orders_feb.csv,ORD-2230,Myra Bose,user2230@example.com,Mechanical Pencil,7,774.72,2026-04-07,0.06,,,
+orders_feb.csv,ORD-2231,Saanvi Mehta,user2231@example.com,USB-C Cable,8,4972.64,2026-02-23,0.1,,,
+orders_feb.csv,ORD-2232,Saanvi Mehta,user2232@example.com,Wireless Mouse,2,4666.05,2026-03-15,0.2,,,
+orders_feb.csv,ORD-2233,Reyansh Khanna,user2233@example.com,USB-C Cable,8,174.38,2026-04-02,0.17,,,
+orders_feb.csv,ORD-2234,Saanvi Mehta,user2234@example.com,Phone Case,8,5556.57,2026-02-23,0.17,,,
+orders_feb.csv,ORD-2235,Myra Bose,user2235@example.com,Phone Case,3,754.79,2026-04-20,0.18,,,
+orders_feb.csv,ORD-2236,Ishaan Joshi,user2236@example.com,Desk Lamp,7,2598.19,2026-04-23,0.23,,,
+orders_feb.csv,ORD-2237,Ishaan Joshi,user2237@example.com,Notebook A5,6,5826.38,2026-03-26,0.04,,,
+orders_feb.csv,ORD-2238,Saanvi Mehta,user2238@example.com,Desk Lamp,5,5080.99,2026-04-28,0.09,,,
+orders_feb.csv,ORD-2239,Myra Bose,user2239@example.com,Desk Lamp,4,1324.2,2026-04-23,0.09,,,
+orders_feb.csv,ORD-2240,Ishaan Joshi,user2240@example.com,Mechanical Pencil,3,5889.81,2026-04-06,0.15,,,
+orders_feb.csv,ORD-2241,Myra Bose,user2241@example.com,Mechanical Pencil,6,4304.56,2026-03-18,0.14,,,
+orders_feb.csv,ORD-2242,Reyansh Khanna,user2242@example.com,Mechanical Pencil,7,4093.32,2026-04-10,0.26,,,
+orders_feb.csv,ORD-2243,Saanvi Mehta,user2243@example.com,Phone Case,1,3206.97,2026-02-13,0.04,,,
+orders_feb.csv,ORD-2244,Myra Bose,user2244@example.com,Wireless Mouse,4,1710.82,2026-02-10,0.21,,,
+orders_feb.csv,ORD-2245,Diya Kapoor,user2245@example.com,Phone Case,1,4188.98,2026-03-07,0.23,,,
+orders_feb.csv,ORD-2246,Aarav Sharma,user2246@example.com,Laptop Stand,8,748.51,2026-04-24,0.17,,,
+orders_feb.csv,ORD-2247,Diya Kapoor,user2247@example.com,Mechanical Pencil,7,1538.93,2026-04-10,0.21,,,
+orders_feb.csv,ORD-2248,Aarav Sharma,user2248@example.com,Notebook A5,7,2585.91,2026-04-11,0.29,,,
+orders_feb.csv,ORD-2249,Aarav Sharma,user2249@example.com,Wireless Mouse,5,1337.06,2026-03-27,0.07,,,
+orders_feb.csv,ORD-2250,Myra Bose,user2250@example.com,Mechanical Pencil,6,4566.38,2026-04-24,0.18,,,
+orders_feb.csv,ORD-2251,Myra Bose,user2251@example.com,USB-C Cable,5,2774.57,2026-04-03,0.06,,,
+orders_feb.csv,ORD-2252,Diya Kapoor,user2252@example.com,Mechanical Pencil,2,2355.61,2026-03-09,0.17,,,
+orders_feb.csv,ORD-2253,Diya Kapoor,user2253@example.com,USB-C Cable,5,182.02,2026-03-23,0.28,,,
+orders_feb.csv,ORD-2254,Aarav Sharma,user2254@example.com,USB-C Cable,6,3640.75,2026-04-20,0.25,,,
+orders_feb.csv,ORD-2255,Ishaan Joshi,user2255@example.com,Notebook A5,6,575.35,2026-04-11,0.16,,,
+orders_feb.csv,ORD-2256,Diya Kapoor,user2256@example.com,Desk Lamp,2,4748.61,2026-02-14,0.16,,,
+orders_feb.csv,ORD-2257,Saanvi Mehta,user2257@example.com,Wireless Mouse,6,1443.01,2026-02-22,0.1,,,
+orders_feb.csv,ORD-2258,Ishaan Joshi,user2258@example.com,Laptop Stand,4,5708.3,2026-04-17,0.14,,,
+orders_feb.csv,ORD-2259,Reyansh Khanna,user2259@example.com,Phone Case,1,820.12,2026-03-15,0.07,,,
+orders_feb.csv,ORD-2260,Myra Bose,user2260@example.com,Desk Lamp,4,5758.55,2026-04-11,0.11,,,
+orders_feb.csv,ORD-2261,Aarav Sharma,user2261@example.com,Notebook A5,5,3309.39,2026-03-01,0.27,,,
+orders_feb.csv,ORD-2262,Ishaan Joshi,user2262@example.com,Desk Lamp,8,2996.81,2026-03-21,0.06,,,
+orders_feb.csv,ORD-2263,Reyansh Khanna,user2263@example.com,Wireless Mouse,2,1128.26,2026-04-18,0.0,,,
+orders_feb.csv,ORD-2264,Aarav Sharma,user2264@example.com,USB-C Cable,4,5208.96,2026-03-27,0.03,,,
+orders_feb.csv,ORD-2265,Reyansh Khanna,user2265@example.com,Phone Case,7,3931.38,2026-02-24,0.21,,,
+orders_feb.csv,ORD-2266,Aarav Sharma,user2266@example.com,Notebook A5,6,370.63,2026-02-02,0.05,,,
+orders_feb.csv,ORD-2267,Ishaan Joshi,user2267@example.com,Desk Lamp,2,3512.53,2026-02-09,0.12,,,
+orders_feb.csv,ORD-2268,Saanvi Mehta,user2268@example.com,Mechanical Pencil,7,2682.2,2026-02-13,0.2,,,
+orders_feb.csv,ORD-2269,Reyansh Khanna,user2269@example.com,Wireless Mouse,2,4571.37,2026-04-02,0.21,,,
+orders_feb.csv,ORD-2270,Aarav Sharma,user2270@example.com,Laptop Stand,2,1844.54,2026-04-10,0.18,,,
+orders_feb.csv,ORD-2271,Ishaan Joshi,user2271@example.com,Phone Case,8,2380.27,2026-04-01,0.14,,,
+orders_feb.csv,ORD-2272,Reyansh Khanna,user2272@example.com,USB-C Cable,3,4517.51,2026-04-10,0.29,,,
+orders_feb.csv,ORD-2273,Diya Kapoor,user2273@example.com,Laptop Stand,6,5749.74,2026-02-18,0.26,,,
+orders_feb.csv,ORD-2274,Diya Kapoor,user2274@example.com,Wireless Mouse,1,178.42,2026-04-13,0.16,,,
+orders_feb.csv,ORD-2275,Aarav Sharma,user2275@example.com,Laptop Stand,4,4526.54,2026-04-12,0.06,,,
+orders_feb.csv,ORD-2276,Myra Bose,user2276@example.com,Phone Case,3,1090.58,2026-02-20,0.25,,,
+orders_feb.csv,ORD-2277,Diya Kapoor,user2277@example.com,Wireless Mouse,3,4074.22,2026-04-28,0.02,,,
+orders_feb.csv,ORD-2278,Reyansh Khanna,user2278@example.com,Notebook A5,2,1849.32,2026-02-09,0.03,,,
+orders_feb.csv,ORD-2279,Myra Bose,user2279@example.com,Desk Lamp,8,5715.51,2026-03-05,0.2,,,
+orders_feb.csv,ORD-2280,Diya Kapoor,user2280@example.com,Wireless Mouse,5,3773.17,2026-02-11,0.15,,,
+orders_feb.csv,ORD-2281,Ishaan Joshi,user2281@example.com,Desk Lamp,5,4205.73,2026-02-19,0.17,,,
+orders_feb.csv,ORD-2282,Ishaan Joshi,user2282@example.com,Notebook A5,3,177.27,2026-02-26,0.07,,,
+orders_feb.csv,ORD-2283,Myra Bose,user2283@example.com,Mechanical Pencil,7,1767.58,2026-03-05,0.2,,,
+orders_feb.csv,ORD-2284,Ishaan Joshi,user2284@example.com,Notebook A5,8,2754.34,2026-03-16,0.17,,,
+orders_feb.csv,ORD-2285,Diya Kapoor,user2285@example.com,Mechanical Pencil,2,5073.49,2026-02-18,0.06,,,
+orders_feb.csv,ORD-2286,Myra Bose,user2286@example.com,Mechanical Pencil,2,4404.44,2026-02-28,0.15,,,
+orders_feb.csv,ORD-2287,Aarav Sharma,user2287@example.com,Phone Case,7,4648.82,2026-02-02,0.17,,,
+orders_feb.csv,ORD-2288,Reyansh Khanna,user2288@example.com,Desk Lamp,8,3974.36,2026-02-12,0.12,,,
+orders_feb.csv,ORD-2289,Reyansh Khanna,user2289@example.com,Mechanical Pencil,5,932.21,2026-04-17,0.03,,,
+orders_feb.csv,ORD-2290,Ishaan Joshi,user2290@example.com,Desk Lamp,1,4025.67,2026-04-22,0.05,,,
+orders_feb.csv,ORD-2291,Reyansh Khanna,user2291@example.com,USB-C Cable,8,1080.45,2026-04-19,0.2,,,
+orders_feb.csv,ORD-2292,Diya Kapoor,user2292@example.com,Mechanical Pencil,8,5643.18,2026-02-08,0.23,,,
+orders_feb.csv,ORD-2293,Diya Kapoor,user2293@example.com,Wireless Mouse,5,2310.2,2026-02-22,0.06,,,
+orders_feb.csv,ORD-2294,Ishaan Joshi,user2294@example.com,Notebook A5,8,5518.73,2026-02-02,0.29,,,
+orders_feb.csv,ORD-2295,Ishaan Joshi,user2295@example.com,Wireless Mouse,5,5033.0,2026-03-19,0.16,,,
+orders_feb.csv,ORD-2296,Diya Kapoor,user2296@example.com,Notebook A5,7,2285.99,2026-04-27,0.02,,,
+orders_feb.csv,ORD-2297,Ishaan Joshi,user2297@example.com,Notebook A5,4,3169.77,2026-03-27,0.26,,,
+orders_feb.csv,ORD-2298,Saanvi Mehta,user2298@example.com,Phone Case,8,5338.96,2026-02-17,0.26,,,
+orders_feb.csv,ORD-2299,Saanvi Mehta,user2299@example.com,USB-C Cable,4,599.97,2026-04-09,0.06,,,
+orders_feb.csv,ORD-2300,Diya Kapoor,user2300@example.com,USB-C Cable,6,3670.82,2026-02-22,0.07,,,
+orders_feb.csv,ORD-2301,Ishaan Joshi,user2301@example.com,Mechanical Pencil,2,2965.87,2026-03-16,0.06,,,
+orders_feb.csv,ORD-2302,Diya Kapoor,user2302@example.com,Mechanical Pencil,7,280.31,2026-02-05,0.17,,,
+orders_feb.csv,ORD-2303,Diya Kapoor,user2303@example.com,USB-C Cable,1,5360.17,2026-02-02,0.05,,,
+orders_feb.csv,ORD-2304,Diya Kapoor,user2304@example.com,Desk Lamp,7,3655.24,2026-04-21,0.01,,,
+orders_feb.csv,ORD-2305,Myra Bose,user2305@example.com,Mechanical Pencil,5,5690.44,2026-02-15,0.18,,,
+orders_feb.csv,ORD-2306,Saanvi Mehta,user2306@example.com,Phone Case,8,1146.82,2026-03-20,0.04,,,
+orders_feb.csv,ORD-2307,Reyansh Khanna,user2307@example.com,Phone Case,3,3794.79,2026-04-09,0.05,,,
+orders_feb.csv,ORD-2308,Myra Bose,user2308@example.com,Laptop Stand,8,3638.72,2026-02-08,0.11,,,
+orders_feb.csv,ORD-2309,Diya Kapoor,user2309@example.com,Wireless Mouse,1,1332.74,2026-04-22,0.13,,,
+orders_feb.csv,ORD-2310,Diya Kapoor,user2310@example.com,Desk Lamp,2,1186.92,2026-04-20,0.01,,,
+orders_feb.csv,ORD-2311,Reyansh Khanna,user2311@example.com,Desk Lamp,2,694.16,2026-04-05,0.27,,,
+orders_feb.csv,ORD-2312,Reyansh Khanna,user2312@example.com,Phone Case,1,5396.27,2026-04-21,0.13,,,
+orders_feb.csv,ORD-2313,Saanvi Mehta,user2313@example.com,Laptop Stand,1,4230.21,2026-03-08,0.28,,,
+orders_feb.csv,ORD-2314,Saanvi Mehta,user2314@example.com,Phone Case,7,2199.53,2026-04-25,0.25,,,
+orders_feb.csv,ORD-2315,Reyansh Khanna,user2315@example.com,Wireless Mouse,7,932.22,2026-03-25,0.07,,,
+orders_feb.csv,ORD-2316,Aarav Sharma,user2316@example.com,Laptop Stand,7,1657.16,2026-02-23,0.22,,,
+orders_feb.csv,ORD-2317,Aarav Sharma,user2317@example.com,Desk Lamp,2,3189.61,2026-03-21,0.06,,,
+orders_feb.csv,ORD-2318,Ishaan Joshi,user2318@example.com,Notebook A5,6,772.51,2026-03-21,0.18,,,
+orders_feb.csv,ORD-2319,Ishaan Joshi,user2319@example.com,Phone Case,7,3452.32,2026-04-09,0.3,,,
+orders_feb.csv,ORD-2320,Saanvi Mehta,user2320@example.com,Phone Case,4,2566.38,2026-04-16,0.05,,,
+orders_feb.csv,ORD-2321,Reyansh Khanna,user2321@example.com,Desk Lamp,8,1633.6,2026-03-19,0.1,,,
+orders_feb.csv,ORD-2322,Myra Bose,user2322@example.com,Notebook A5,3,5150.74,2026-04-04,0.22,,,
+orders_feb.csv,ORD-2323,Saanvi Mehta,user2323@example.com,Phone Case,3,735.63,2026-04-13,0.24,,,
+orders_feb.csv,ORD-2324,Reyansh Khanna,user2324@example.com,Desk Lamp,1,1089.32,2026-04-01,0.24,,,
+orders_feb.csv,ORD-2325,Diya Kapoor,user2325@example.com,Notebook A5,7,664.62,2026-03-08,0.11,,,
+orders_feb.csv,ORD-2326,Reyansh Khanna,user2326@example.com,Wireless Mouse,7,5593.51,2026-03-20,0.2,,,
+orders_feb.csv,ORD-2327,Ishaan Joshi,user2327@example.com,Mechanical Pencil,1,5681.44,2026-02-21,0.15,,,
+orders_feb.csv,ORD-2328,Aarav Sharma,user2328@example.com,USB-C Cable,5,1288.27,2026-04-17,0.15,,,
+orders_feb.csv,ORD-2329,Diya Kapoor,user2329@example.com,Desk Lamp,3,4092.04,2026-03-08,0.2,,,
+orders_feb.csv,ORD-2330,Diya Kapoor,user2330@example.com,Wireless Mouse,5,4710.09,2026-03-22,0.12,,,
+orders_feb.csv,ORD-2331,Reyansh Khanna,user2331@example.com,USB-C Cable,1,4460.01,2026-02-03,0.16,,,
+orders_feb.csv,ORD-2332,Myra Bose,user2332@example.com,Phone Case,6,2181.73,2026-03-08,0.18,,,
+orders_feb.csv,ORD-2333,Diya Kapoor,user2333@example.com,Notebook A5,7,3512.2,2026-03-06,0.12,,,
+orders_feb.csv,ORD-2334,Aarav Sharma,user2334@example.com,Desk Lamp,2,3092.54,2026-03-04,0.24,,,
+orders_feb.csv,ORD-2335,Ishaan Joshi,user2335@example.com,Desk Lamp,5,4210.02,2026-03-19,0.15,,,
+orders_feb.csv,ORD-2336,Diya Kapoor,user2336@example.com,Phone Case,6,5772.25,2026-03-22,0.14,,,
+orders_feb.csv,ORD-2337,Reyansh Khanna,user2337@example.com,Phone Case,1,2968.53,2026-03-03,0.11,,,
+orders_feb.csv,ORD-2338,Diya Kapoor,user2338@example.com,Mechanical Pencil,4,4829.94,2026-03-12,0.15,,,
+orders_feb.csv,ORD-2339,Aarav Sharma,user2339@example.com,Mechanical Pencil,5,1601.31,2026-02-13,0.2,,,
+orders_feb.csv,ORD-2340,Ishaan Joshi,user2340@example.com,Wireless Mouse,3,2936.85,2026-03-07,0.27,,,
+orders_feb.csv,ORD-2341,Ishaan Joshi,user2341@example.com,USB-C Cable,4,3068.15,2026-02-08,0.22,,,
+orders_feb.csv,ORD-2342,Ishaan Joshi,user2342@example.com,USB-C Cable,4,1335.18,2026-02-27,0.19,,,
+orders_feb.csv,ORD-2343,Diya Kapoor,user2343@example.com,Phone Case,2,850.29,2026-02-22,0.29,,,
+orders_feb.csv,ORD-2344,Saanvi Mehta,user2344@example.com,Desk Lamp,1,4619.83,2026-04-02,0.25,,,
+orders_feb.csv,ORD-2345,Ishaan Joshi,user2345@example.com,Desk Lamp,6,3029.19,2026-04-28,0.08,,,
+orders_feb.csv,ORD-2346,Diya Kapoor,user2346@example.com,Phone Case,5,2476.6,2026-04-05,0.02,,,
+orders_feb.csv,ORD-2347,Saanvi Mehta,user2347@example.com,Notebook A5,1,3088.48,2026-03-28,0.21,,,
+orders_feb.csv,ORD-2348,Diya Kapoor,user2348@example.com,Notebook A5,2,4233.73,2026-03-11,0.21,,,
+orders_feb.csv,ORD-2349,Aarav Sharma,user2349@example.com,Mechanical Pencil,4,2368.65,2026-02-11,0.11,,,
+orders_feb.csv,ORD-2350,Ishaan Joshi,user2350@example.com,USB-C Cable,5,1536.26,2026-03-20,0.1,,,
+orders_feb.csv,ORD-2351,Diya Kapoor,user2351@example.com,Notebook A5,7,1380.62,2026-04-25,0.11,,,
+orders_feb.csv,ORD-2352,Saanvi Mehta,user2352@example.com,Laptop Stand,8,1201.35,2026-02-19,0.21,,,
+orders_feb.csv,ORD-2353,Aarav Sharma,user2353@example.com,Mechanical Pencil,5,4852.91,2026-04-14,0.26,,,
+orders_feb.csv,ORD-2354,Diya Kapoor,user2354@example.com,USB-C Cable,3,2915.97,2026-02-06,0.13,,,
+orders_feb.csv,ORD-2355,Diya Kapoor,user2355@example.com,Phone Case,6,4743.2,2026-03-09,0.17,,,
+orders_feb.csv,ORD-2356,Reyansh Khanna,user2356@example.com,Wireless Mouse,7,728.0,2026-02-02,0.06,,,
+orders_feb.csv,ORD-2357,Ishaan Joshi,user2357@example.com,Notebook A5,2,2780.65,2026-03-09,0.11,,,
+orders_feb.csv,ORD-2358,Reyansh Khanna,user2358@example.com,Desk Lamp,5,2162.22,2026-03-04,0.11,,,
+orders_feb.csv,ORD-2359,Myra Bose,user2359@example.com,Desk Lamp,4,3523.59,2026-04-21,0.16,,,
+orders_feb.csv,ORD-2360,Ishaan Joshi,user2360@example.com,Laptop Stand,6,4087.18,2026-03-25,0.22,,,
+orders_feb.csv,ORD-2361,Aarav Sharma,user2361@example.com,Notebook A5,5,2861.95,2026-02-28,0.05,,,
+orders_feb.csv,ORD-2362,Ishaan Joshi,user2362@example.com,Notebook A5,7,5115.07,2026-02-03,0.05,,,
+orders_feb.csv,ORD-2363,Diya Kapoor,user2363@example.com,Laptop Stand,6,3969.13,2026-04-09,0.18,,,
+orders_feb.csv,ORD-2364,Saanvi Mehta,user2364@example.com,Laptop Stand,8,4717.7,2026-03-24,0.18,,,
+orders_feb.csv,ORD-2365,Saanvi Mehta,user2365@example.com,Notebook A5,3,1224.73,2026-02-05,0.22,,,
+orders_feb.csv,ORD-2366,Myra Bose,user2366@example.com,Laptop Stand,2,1380.84,2026-03-04,0.03,,,
+orders_feb.csv,ORD-2367,Saanvi Mehta,user2367@example.com,Desk Lamp,1,303.23,2026-03-17,0.23,,,
+orders_feb.csv,ORD-2368,Aarav Sharma,user2368@example.com,Wireless Mouse,5,3764.9,2026-02-21,0.28,,,
+orders_feb.csv,ORD-2369,Saanvi Mehta,user2369@example.com,Laptop Stand,4,1596.27,2026-03-15,0.19,,,
+orders_feb.csv,ORD-2370,Diya Kapoor,user2370@example.com,Desk Lamp,3,316.14,2026-04-12,0.26,,,
+orders_feb.csv,ORD-2371,Ishaan Joshi,user2371@example.com,Phone Case,8,2882.08,2026-04-09,0.16,,,
+orders_feb.csv,ORD-2372,Diya Kapoor,user2372@example.com,Mechanical Pencil,3,3605.36,2026-03-21,0.22,,,
+orders_feb.csv,ORD-2373,Reyansh Khanna,user2373@example.com,Notebook A5,5,5466.2,2026-03-18,0.07,,,
+orders_feb.csv,ORD-2374,Aarav Sharma,user2374@example.com,Notebook A5,5,2288.83,2026-03-05,0.09,,,
+orders_feb.csv,ORD-2375,Aarav Sharma,user2375@example.com,Desk Lamp,3,2160.73,2026-03-18,0.0,,,
+orders_feb.csv,ORD-2376,Saanvi Mehta,user2376@example.com,Phone Case,8,1901.72,2026-03-26,0.09,,,
+orders_feb.csv,ORD-2377,Diya Kapoor,user2377@example.com,Phone Case,1,3356.04,2026-02-14,0.26,,,
+orders_feb.csv,ORD-2378,Saanvi Mehta,user2378@example.com,Notebook A5,4,1104.13,2026-04-21,0.12,,,
+orders_feb.csv,ORD-2379,Saanvi Mehta,user2379@example.com,USB-C Cable,5,612.38,2026-04-08,0.15,,,
+orders_feb.csv,ORD-2380,Reyansh Khanna,user2380@example.com,Phone Case,5,1814.36,2026-04-18,0.24,,,
+orders_feb.csv,ORD-2381,Saanvi Mehta,user2381@example.com,USB-C Cable,2,1216.08,2026-03-04,0.19,,,
+orders_feb.csv,ORD-2382,Reyansh Khanna,user2382@example.com,Notebook A5,5,4246.76,2026-03-07,0.1,,,
+orders_feb.csv,ORD-2383,Diya Kapoor,user2383@example.com,Wireless Mouse,1,1236.73,2026-02-10,0.08,,,
+orders_feb.csv,ORD-2384,Myra Bose,user2384@example.com,Notebook A5,1,1510.94,2026-02-01,0.15,,,
+orders_feb.csv,ORD-2385,Ishaan Joshi,user2385@example.com,Notebook A5,5,4745.49,2026-03-12,0.14,,,
+orders_feb.csv,ORD-2386,Aarav Sharma,user2386@example.com,Laptop Stand,2,5083.75,2026-02-02,0.08,,,
+orders_feb.csv,ORD-2387,Saanvi Mehta,user2387@example.com,Wireless Mouse,8,1211.38,2026-03-27,0.11,,,
+orders_feb.csv,ORD-2388,Aarav Sharma,user2388@example.com,Wireless Mouse,4,2400.07,2026-03-08,0.22,,,
+orders_feb.csv,ORD-2389,Aarav Sharma,user2389@example.com,USB-C Cable,8,4450.64,2026-02-17,0.2,,,
+orders_feb.csv,ORD-2390,Diya Kapoor,user2390@example.com,Notebook A5,7,4135.44,2026-03-11,0.05,,,
+orders_feb.csv,ORD-2391,Myra Bose,user2391@example.com,Wireless Mouse,2,1630.88,2026-04-10,0.06,,,
+orders_feb.csv,ORD-2392,Aarav Sharma,user2392@example.com,Phone Case,4,5842.65,2026-02-21,0.13,,,
+orders_feb.csv,ORD-2393,Aarav Sharma,user2393@example.com,USB-C Cable,5,3569.48,2026-03-26,0.07,,,
+orders_feb.csv,ORD-2394,Aarav Sharma,user2394@example.com,Desk Lamp,8,4176.18,2026-02-12,0.23,,,
+orders_feb.csv,ORD-2395,Diya Kapoor,user2395@example.com,USB-C Cable,8,683.7,2026-04-11,0.28,,,
+orders_feb.csv,ORD-2396,Myra Bose,user2396@example.com,Wireless Mouse,1,2228.78,2026-02-23,0.16,,,
+orders_feb.csv,ORD-2397,Aarav Sharma,user2397@example.com,USB-C Cable,8,1510.15,2026-04-26,0.19,,,
+orders_feb.csv,ORD-2398,Ishaan Joshi,user2398@example.com,Phone Case,8,4438.15,2026-02-23,0.11,,,
+orders_feb.csv,ORD-2399,Myra Bose,user2399@example.com,USB-C Cable,5,5406.18,2026-03-23,0.13,,,
+orders_feb.csv,ORD-2400,Ishaan Joshi,user2400@example.com,Desk Lamp,8,1259.19,2026-02-18,0.1,,,
+orders_feb.csv,ORD-2401,Myra Bose,user2401@example.com,Notebook A5,5,5224.82,2026-04-28,0.17,,,
+orders_feb.csv,ORD-2402,Aarav Sharma,user2402@example.com,Desk Lamp,3,2777.9,2026-03-18,0.11,,,
+orders_feb.csv,ORD-2403,Aarav Sharma,user2403@example.com,Phone Case,7,4440.9,2026-02-20,0.26,,,
+orders_feb.csv,ORD-2404,Reyansh Khanna,user2404@example.com,USB-C Cable,6,4366.87,2026-04-18,0.25,,,
+orders_feb.csv,ORD-2405,Diya Kapoor,user2405@example.com,Desk Lamp,8,4628.54,2026-02-20,0.08,,,
+orders_feb.csv,ORD-2406,Saanvi Mehta,user2406@example.com,Mechanical Pencil,6,795.22,2026-04-22,0.02,,,
+orders_feb.csv,ORD-2407,Diya Kapoor,user2407@example.com,USB-C Cable,1,1331.16,2026-03-07,0.03,,,
+orders_feb.csv,ORD-2408,Reyansh Khanna,user2408@example.com,Mechanical Pencil,7,3997.84,2026-04-20,0.21,,,
+orders_feb.csv,ORD-2409,Ishaan Joshi,user2409@example.com,Wireless Mouse,6,1440.23,2026-04-03,0.0,,,
+orders_feb.csv,ORD-2410,Diya Kapoor,user2410@example.com,Mechanical Pencil,8,5580.16,2026-02-15,0.24,,,
+orders_feb.csv,ORD-2411,Aarav Sharma,user2411@example.com,Laptop Stand,7,4957.86,2026-04-02,0.25,,,
+orders_feb.csv,ORD-2412,Ishaan Joshi,user2412@example.com,Desk Lamp,1,4444.66,2026-03-03,0.28,,,
+orders_feb.csv,ORD-2413,Reyansh Khanna,user2413@example.com,Wireless Mouse,2,4391.26,2026-04-13,0.06,,,
+orders_feb.csv,ORD-2414,Reyansh Khanna,user2414@example.com,Mechanical Pencil,4,3483.66,2026-02-18,0.22,,,
+orders_feb.csv,ORD-2415,Saanvi Mehta,user2415@example.com,Mechanical Pencil,2,4631.76,2026-04-12,0.2,,,
+orders_feb.csv,ORD-2416,Myra Bose,user2416@example.com,Mechanical Pencil,7,5313.52,2026-02-26,0.05,,,
+orders_feb.csv,ORD-2417,Saanvi Mehta,user2417@example.com,Desk Lamp,6,3995.56,2026-04-20,0.13,,,
+orders_feb.csv,ORD-2418,Ishaan Joshi,user2418@example.com,Laptop Stand,6,5091.4,2026-03-25,0.19,,,
+orders_feb.csv,ORD-2419,Myra Bose,user2419@example.com,Laptop Stand,4,3443.4,2026-02-13,0.23,,,
+orders_feb.csv,ORD-2420,Myra Bose,user2420@example.com,Laptop Stand,6,5774.66,2026-03-13,0.0,,,
+orders_jan.csv,ORD-1001,Neha Reddy,user1@example.com,USB-C Cable,,3758.44,2026-01-08,,1,INR,
+orders_jan.csv,ORD-1002,Priya Patel,user2@example.com,USB-C Cable,,616.31,2026-02-02,,5,INR,
+orders_jan.csv,ORD-1003,Aarav Sharma,user3@example.com,USB-C Cable,,1315.77,2026-03-01,,2,INR,
+orders_jan.csv,ORD-1004,Vikram Singh,user4@example.com,Notebook A5,,2212.7,2026-02-19,,5,INR,
+orders_jan.csv,ORD-1005,Rohan Gupta,user5@example.com,Wireless Mouse,,3550.07,2026-02-09,,2,INR,
+orders_jan.csv,ORD-1006,Priya Patel,user6@example.com,Notebook A5,,689.61,2026-02-04,,3,INR,
+orders_jan.csv,ORD-1007,Rohan Gupta,user7@example.com,Keyboard,,1468.7,2026-01-24,,5,INR,
+orders_jan.csv,ORD-1008,Ananya Iyer,user8@example.com,USB-C Cable,,577.24,2026-02-27,,4,INR,
+orders_jan.csv,ORD-1009,Neha Reddy,user9@example.com,Keyboard,,1121.99,2026-01-02,,5,INR,
+orders_jan.csv,ORD-1010,Neha Reddy,user10@example.com,Notebook A5,,4928.06,2026-01-28,,3,INR,
+orders_jan.csv,ORD-1011,Aarav Sharma,user11@example.com,Webcam,,2375.37,2026-02-06,,3,INR,
+orders_jan.csv,ORD-1012,Rohan Gupta,user12@example.com,Keyboard,,3415.84,2026-03-22,,2,INR,
+orders_jan.csv,ORD-1013,Neha Reddy,user13@example.com,USB-C Cable,,3246.9,2026-03-24,,5,INR,
+orders_jan.csv,ORD-1014,Priya Patel,user14@example.com,Laptop Stand,,2020.39,2026-03-23,,4,INR,
+orders_jan.csv,ORD-1015,Vikram Singh,user15@example.com,Notebook A5,,4244.69,2026-01-08,,3,INR,
+orders_jan.csv,ORD-1016,Arjun Nair,user16@example.com,Wireless Mouse,,2124.59,2026-01-07,,3,INR,
+orders_jan.csv,ORD-1017,Vikram Singh,user17@example.com,Keyboard,,3345.11,2026-02-21,,2,INR,
+orders_jan.csv,ORD-1018,Ananya Iyer,user18@example.com,Laptop Stand,,869.23,2026-03-18,,3,INR,
+orders_jan.csv,ORD-1019,Vikram Singh,user19@example.com,Desk Lamp,,2255.48,2026-03-13,,5,INR,
+orders_jan.csv,ORD-1020,Rohan Gupta,user20@example.com,Notebook A5,,2644.73,2026-01-25,,2,INR,
+orders_jan.csv,ORD-1021,Aarav Sharma,user21@example.com,USB-C Cable,,3210.74,2026-03-14,,2,INR,
+orders_jan.csv,ORD-1022,Vikram Singh,user22@example.com,USB-C Cable,,2030.77,2026-02-17,,4,INR,
+orders_jan.csv,ORD-1023,Rohan Gupta,user23@example.com,Wireless Mouse,,3471.21,2026-03-25,,1,INR,
+orders_jan.csv,ORD-1024,Rohan Gupta,user24@example.com,Keyboard,,1607.8,2026-01-15,,1,INR,
+orders_jan.csv,ORD-1025,Aarav Sharma,user25@example.com,Desk Lamp,,3856.42,2026-03-04,,5,INR,
+orders_jan.csv,ORD-1026,Arjun Nair,user26@example.com,Desk Lamp,,3122.06,2026-01-12,,5,INR,
+orders_jan.csv,ORD-1027,Arjun Nair,user27@example.com,Laptop Stand,,4775.8,2026-03-01,,5,INR,
+orders_jan.csv,ORD-1028,Vikram Singh,user28@example.com,Keyboard,,292.49,2026-02-27,,4,INR,
+orders_jan.csv,ORD-1029,Arjun Nair,user29@example.com,Desk Lamp,,477.04,2026-03-03,,2,INR,
+orders_jan.csv,ORD-1030,Aarav Sharma,user30@example.com,Headphones,,4893.33,2026-03-25,,1,INR,
+orders_jan.csv,ORD-1031,Priya Patel,user31@example.com,Laptop Stand,,4743.87,2026-01-09,,4,INR,
+orders_jan.csv,ORD-1032,Vikram Singh,user32@example.com,Webcam,,4657.78,2026-03-23,,2,INR,
+orders_jan.csv,ORD-1033,Priya Patel,user33@example.com,Desk Lamp,,4975.72,2026-03-12,,4,INR,
+orders_jan.csv,ORD-1034,Ananya Iyer,user34@example.com,Headphones,,1388.95,2026-01-11,,1,INR,
+orders_jan.csv,ORD-1035,Aarav Sharma,user35@example.com,Notebook A5,,1256.04,2026-01-23,,5,INR,
+orders_jan.csv,ORD-1036,Neha Reddy,user36@example.com,Wireless Mouse,,522.52,2026-01-28,,2,INR,
+orders_jan.csv,ORD-1037,Rohan Gupta,user37@example.com,USB-C Cable,,1341.42,2026-03-16,,5,INR,
+orders_jan.csv,ORD-1038,Priya Patel,user38@example.com,Laptop Stand,,2964.82,2026-01-26,,5,INR,
+orders_jan.csv,ORD-1039,Ananya Iyer,user39@example.com,Webcam,,651.76,2026-03-14,,2,INR,
+orders_jan.csv,ORD-1040,Rohan Gupta,user40@example.com,Webcam,,2440.72,2026-03-02,,4,INR,
+orders_jan.csv,ORD-1041,Neha Reddy,user41@example.com,USB-C Cable,,2131.58,2026-02-26,,1,INR,
+orders_jan.csv,ORD-1042,Arjun Nair,user42@example.com,USB-C Cable,,1118.63,2026-03-15,,2,INR,
+orders_jan.csv,ORD-1043,Priya Patel,user43@example.com,Webcam,,1536.02,2026-01-28,,2,INR,
+orders_jan.csv,ORD-1044,Aarav Sharma,user44@example.com,Headphones,,668.96,2026-03-18,,5,INR,
+orders_jan.csv,ORD-1045,Arjun Nair,user45@example.com,Wireless Mouse,,4645.56,2026-01-06,,1,INR,
+orders_jan.csv,ORD-1046,Ananya Iyer,user46@example.com,Headphones,,1224.99,2026-02-02,,4,INR,
+orders_jan.csv,ORD-1047,Priya Patel,user47@example.com,Webcam,,4928.48,2026-02-26,,1,INR,
+orders_jan.csv,ORD-1048,Arjun Nair,user48@example.com,Headphones,,2229.44,2026-03-26,,3,INR,
+orders_jan.csv,ORD-1049,Vikram Singh,user49@example.com,Headphones,,1110.51,2026-01-02,,2,INR,
+orders_jan.csv,ORD-1050,Vikram Singh,user50@example.com,Wireless Mouse,,473.39,2026-03-16,,3,INR,
+orders_jan.csv,ORD-1051,Vikram Singh,user51@example.com,Laptop Stand,,4810.74,2026-01-28,,1,INR,
+orders_jan.csv,ORD-1052,Priya Patel,user52@example.com,USB-C Cable,,525.21,2026-01-13,,5,INR,
+orders_jan.csv,ORD-1053,Aarav Sharma,user53@example.com,Notebook A5,,3052.69,2026-03-03,,5,INR,
+orders_jan.csv,ORD-1054,Ananya Iyer,user54@example.com,Keyboard,,1179.44,2026-03-11,,3,INR,
+orders_jan.csv,ORD-1055,Priya Patel,user55@example.com,Desk Lamp,,827.22,2026-03-10,,4,INR,
+orders_jan.csv,ORD-1056,Ananya Iyer,user56@example.com,Keyboard,,243.71,2026-03-19,,1,INR,
+orders_jan.csv,ORD-1057,Aarav Sharma,user57@example.com,USB-C Cable,,1222.14,2026-02-05,,5,INR,
+orders_jan.csv,ORD-1058,Rohan Gupta,user58@example.com,USB-C Cable,,1972.73,2026-01-15,,2,INR,
+orders_jan.csv,ORD-1059,Arjun Nair,user59@example.com,Desk Lamp,,4921.5,2026-03-17,,5,INR,
+orders_jan.csv,ORD-1060,Aarav Sharma,user60@example.com,Desk Lamp,,4705.86,2026-01-09,,1,INR,
+orders_jan.csv,ORD-1061,Aarav Sharma,user61@example.com,USB-C Cable,,945.15,2026-02-20,,5,INR,
+orders_jan.csv,ORD-1062,Priya Patel,user62@example.com,Keyboard,,3498.99,2026-02-17,,2,INR,
+orders_jan.csv,ORD-1063,Ananya Iyer,user63@example.com,Desk Lamp,,642.03,2026-02-27,,1,INR,
+orders_jan.csv,ORD-1064,Rohan Gupta,user64@example.com,Wireless Mouse,,1800.07,2026-01-21,,1,INR,
+orders_jan.csv,ORD-1065,Rohan Gupta,user65@example.com,Laptop Stand,,2847.07,2026-02-18,,4,INR,
+orders_jan.csv,ORD-1066,Aarav Sharma,user66@example.com,USB-C Cable,,4735.24,2026-03-05,,1,INR,
+orders_jan.csv,ORD-1067,Vikram Singh,user67@example.com,Wireless Mouse,,2995.05,2026-01-14,,3,INR,
+orders_jan.csv,ORD-1068,Priya Patel,user68@example.com,Wireless Mouse,,1949.33,2026-01-12,,3,INR,
+orders_jan.csv,ORD-1069,Priya Patel,user69@example.com,Notebook A5,,1896.66,2026-03-28,,1,INR,
+orders_jan.csv,ORD-1070,Ananya Iyer,user70@example.com,Laptop Stand,,4349.11,2026-01-14,,2,INR,
+orders_jan.csv,ORD-1071,Aarav Sharma,user71@example.com,Laptop Stand,,3954.46,2026-02-26,,3,INR,
+orders_jan.csv,ORD-1072,Neha Reddy,user72@example.com,Notebook A5,,963.15,2026-03-04,,3,INR,
+orders_jan.csv,ORD-1073,Ananya Iyer,user73@example.com,Wireless Mouse,,1266.68,2026-02-12,,4,INR,
+orders_jan.csv,ORD-1074,Rohan Gupta,user74@example.com,Notebook A5,,312.59,2026-01-13,,2,INR,
+orders_jan.csv,ORD-1075,Rohan Gupta,user75@example.com,Desk Lamp,,4840.07,2026-02-12,,1,INR,
+orders_jan.csv,ORD-1076,Neha Reddy,user76@example.com,Webcam,,1788.52,2026-01-04,,5,INR,
+orders_jan.csv,ORD-1077,Rohan Gupta,user77@example.com,Laptop Stand,,4819.16,2026-02-02,,5,INR,
+orders_jan.csv,ORD-1078,Aarav Sharma,user78@example.com,Webcam,,3696.02,2026-02-14,,3,INR,
+orders_jan.csv,ORD-1079,Vikram Singh,user79@example.com,USB-C Cable,,4516.62,2026-01-09,,4,INR,
+orders_jan.csv,ORD-1080,Aarav Sharma,user80@example.com,Webcam,,2694.62,2026-03-22,,1,INR,
+orders_jan.csv,ORD-1081,Neha Reddy,user81@example.com,Notebook A5,,2269.23,2026-03-11,,3,INR,
+orders_jan.csv,ORD-1082,Vikram Singh,user82@example.com,Keyboard,,3653.82,2026-02-17,,1,INR,
+orders_jan.csv,ORD-1083,Rohan Gupta,user83@example.com,Webcam,,2130.52,2026-02-18,,3,INR,
+orders_jan.csv,ORD-1084,Priya Patel,user84@example.com,Notebook A5,,3390.66,2026-02-22,,4,INR,
+orders_jan.csv,ORD-1085,Neha Reddy,user85@example.com,Laptop Stand,,2930.71,2026-02-18,,5,INR,
+orders_jan.csv,ORD-1086,Arjun Nair,user86@example.com,Wireless Mouse,,1576.19,2026-02-26,,3,INR,
+orders_jan.csv,ORD-1087,Vikram Singh,user87@example.com,Keyboard,,2319.57,2026-03-07,,4,INR,
+orders_jan.csv,ORD-1088,Vikram Singh,user88@example.com,Headphones,,3361.48,2026-02-17,,2,INR,
+orders_jan.csv,ORD-1089,Neha Reddy,user89@example.com,Keyboard,,4127.43,2026-01-22,,1,INR,
+orders_jan.csv,ORD-1090,Rohan Gupta,user90@example.com,Notebook A5,,906.3,2026-01-08,,2,INR,
+orders_jan.csv,ORD-1091,Ananya Iyer,user91@example.com,USB-C Cable,,2188.32,2026-03-19,,4,INR,
+orders_jan.csv,ORD-1092,Priya Patel,user92@example.com,Webcam,,2117.33,2026-01-21,,4,INR,
+orders_jan.csv,ORD-1093,Neha Reddy,user93@example.com,Wireless Mouse,,3935.42,2026-01-06,,1,INR,
+orders_jan.csv,ORD-1094,Arjun Nair,user94@example.com,Headphones,,2874.55,2026-01-15,,1,INR,
+orders_jan.csv,ORD-1095,Priya Patel,user95@example.com,Headphones,,4940.88,2026-03-11,,5,INR,
+orders_jan.csv,ORD-1096,Arjun Nair,user96@example.com,Headphones,,4111.03,2026-03-14,,5,INR,
+orders_jan.csv,ORD-1097,Arjun Nair,user97@example.com,Headphones,,3768.55,2026-02-15,,2,INR,
+orders_jan.csv,ORD-1098,Rohan Gupta,user98@example.com,Notebook A5,,3874.91,2026-03-16,,3,INR,
+orders_jan.csv,ORD-1099,Neha Reddy,user99@example.com,Notebook A5,,2310.39,2026-03-10,,3,INR,
+orders_jan.csv,ORD-1100,Priya Patel,user100@example.com,Desk Lamp,,1733.61,2026-03-03,,3,INR,
+orders_jan.csv,ORD-1101,Priya Patel,user101@example.com,Laptop Stand,,2037.57,2026-01-23,,2,INR,
+orders_jan.csv,ORD-1102,Priya Patel,user102@example.com,USB-C Cable,,2155.48,2026-03-15,,4,INR,
+orders_jan.csv,ORD-1103,Ananya Iyer,user103@example.com,Wireless Mouse,,4196.88,2026-02-25,,2,INR,
+orders_jan.csv,ORD-1104,Vikram Singh,user104@example.com,Wireless Mouse,,2024.83,2026-01-12,,5,INR,
+orders_jan.csv,ORD-1105,Rohan Gupta,user105@example.com,Webcam,,2782.46,2026-03-18,,4,INR,
+orders_jan.csv,ORD-1106,Arjun Nair,user106@example.com,Notebook A5,,1252.22,2026-02-16,,4,INR,
+orders_jan.csv,ORD-1107,Aarav Sharma,user107@example.com,Webcam,,3409.59,2026-02-24,,3,INR,
+orders_jan.csv,ORD-1108,Priya Patel,user108@example.com,Headphones,,4906.47,2026-03-01,,2,INR,
+orders_jan.csv,ORD-1109,Ananya Iyer,user109@example.com,Wireless Mouse,,3284.2,2026-01-28,,1,INR,
+orders_jan.csv,ORD-1110,Ananya Iyer,user110@example.com,Laptop Stand,,1447.75,2026-02-07,,1,INR,
+orders_jan.csv,ORD-1111,Ananya Iyer,user111@example.com,Keyboard,,3852.9,2026-02-09,,3,INR,
+orders_jan.csv,ORD-1112,Arjun Nair,user112@example.com,Webcam,,4206.57,2026-02-01,,3,INR,
+orders_jan.csv,ORD-1113,Neha Reddy,user113@example.com,Wireless Mouse,,1275.27,2026-01-25,,3,INR,
+orders_jan.csv,ORD-1114,Neha Reddy,user114@example.com,Wireless Mouse,,4757.14,2026-01-27,,1,INR,
+orders_jan.csv,ORD-1115,Aarav Sharma,user115@example.com,Laptop Stand,,804.86,2026-03-04,,2,INR,
+orders_jan.csv,ORD-1116,Vikram Singh,user116@example.com,Notebook A5,,3556.43,2026-02-06,,4,INR,
+orders_jan.csv,ORD-1117,Vikram Singh,user117@example.com,USB-C Cable,,4829.66,2026-01-19,,2,INR,
+orders_jan.csv,ORD-1118,Aarav Sharma,user118@example.com,Desk Lamp,,3450.27,2026-02-13,,5,INR,
+orders_jan.csv,ORD-1119,Neha Reddy,user119@example.com,Notebook A5,,3041.07,2026-03-08,,1,INR,
+orders_jan.csv,ORD-1120,Aarav Sharma,user120@example.com,Desk Lamp,,4065.53,2026-03-26,,5,INR,
+orders_jan.csv,ORD-1121,Aarav Sharma,user121@example.com,Keyboard,,2255.21,2026-02-03,,5,INR,
+orders_jan.csv,ORD-1122,Vikram Singh,user122@example.com,Keyboard,,4276.96,2026-02-04,,1,INR,
+orders_jan.csv,ORD-1123,Ananya Iyer,user123@example.com,Keyboard,,3594.08,2026-02-06,,4,INR,
+orders_jan.csv,ORD-1124,Neha Reddy,user124@example.com,Desk Lamp,,4078.36,2026-03-25,,5,INR,
+orders_jan.csv,ORD-1125,Ananya Iyer,user125@example.com,Headphones,,4162.53,2026-03-09,,4,INR,
+orders_jan.csv,ORD-1126,Rohan Gupta,user126@example.com,Notebook A5,,1537.86,2026-02-08,,1,INR,
+orders_jan.csv,ORD-1127,Arjun Nair,user127@example.com,Headphones,,3128.59,2026-02-11,,5,INR,
+orders_jan.csv,ORD-1128,Aarav Sharma,user128@example.com,Headphones,,1071.83,2026-01-12,,3,INR,
+orders_jan.csv,ORD-1129,Arjun Nair,user129@example.com,Desk Lamp,,1541.36,2026-03-23,,3,INR,
+orders_jan.csv,ORD-1130,Rohan Gupta,user130@example.com,Wireless Mouse,,4749.7,2026-01-08,,5,INR,
+orders_jan.csv,ORD-1131,Neha Reddy,user131@example.com,Webcam,,2863.85,2026-01-23,,4,INR,
+orders_jan.csv,ORD-1132,Ananya Iyer,user132@example.com,Headphones,,4005.08,2026-01-10,,4,INR,
+orders_jan.csv,ORD-1133,Priya Patel,user133@example.com,Webcam,,1668.79,2026-03-12,,2,INR,
+orders_jan.csv,ORD-1134,Ananya Iyer,user134@example.com,Keyboard,,4982.83,2026-03-11,,4,INR,
+orders_jan.csv,ORD-1135,Rohan Gupta,user135@example.com,Headphones,,1670.79,2026-01-04,,3,INR,
+orders_jan.csv,ORD-1136,Neha Reddy,user136@example.com,Notebook A5,,772.86,2026-03-25,,3,INR,
+orders_jan.csv,ORD-1137,Neha Reddy,user137@example.com,Laptop Stand,,1237.65,2026-02-09,,2,INR,
+orders_jan.csv,ORD-1138,Neha Reddy,user138@example.com,Desk Lamp,,4195.62,2026-02-08,,1,INR,
+orders_jan.csv,ORD-1139,Rohan Gupta,user139@example.com,Laptop Stand,,266.91,2026-03-05,,3,INR,
+orders_jan.csv,ORD-1140,Rohan Gupta,user140@example.com,Wireless Mouse,,2855.12,2026-03-05,,1,INR,
+orders_jan.csv,ORD-1141,Neha Reddy,user141@example.com,Headphones,,4388.05,2026-03-10,,1,INR,
+orders_jan.csv,ORD-1142,Ananya Iyer,user142@example.com,Headphones,,1834.39,2026-01-09,,4,INR,
+orders_jan.csv,ORD-1143,Arjun Nair,user143@example.com,Headphones,,4145.16,2026-02-16,,1,INR,
+orders_jan.csv,ORD-1144,Aarav Sharma,user144@example.com,Wireless Mouse,,915.15,2026-03-10,,2,INR,
+orders_jan.csv,ORD-1145,Aarav Sharma,user145@example.com,Notebook A5,,2877.75,2026-02-20,,1,INR,
+orders_jan.csv,ORD-1146,Vikram Singh,user146@example.com,Notebook A5,,2024.81,2026-02-10,,5,INR,
+orders_jan.csv,ORD-1147,Arjun Nair,user147@example.com,Webcam,,2928.42,2026-01-20,,3,INR,
+orders_jan.csv,ORD-1148,Neha Reddy,user148@example.com,USB-C Cable,,3201.47,2026-02-22,,2,INR,
+orders_jan.csv,ORD-1149,Aarav Sharma,user149@example.com,Laptop Stand,,1033.31,2026-01-06,,2,INR,
+orders_jan.csv,ORD-1150,Aarav Sharma,user150@example.com,Webcam,,3507.98,2026-02-10,,4,INR,
+orders_jan.csv,ORD-1151,Aarav Sharma,user151@example.com,Notebook A5,,3592.39,2026-03-28,,3,INR,
+orders_jan.csv,ORD-1152,Ananya Iyer,user152@example.com,USB-C Cable,,4633.77,2026-03-19,,2,INR,
+orders_jan.csv,ORD-1153,Neha Reddy,user153@example.com,Notebook A5,,749.93,2026-01-21,,4,INR,
+orders_jan.csv,ORD-1154,Priya Patel,user154@example.com,Desk Lamp,,541.77,2026-01-26,,2,INR,
+orders_jan.csv,ORD-1155,Rohan Gupta,user155@example.com,Desk Lamp,,795.9,2026-03-10,,4,INR,
+orders_jan.csv,ORD-1156,Neha Reddy,user156@example.com,Webcam,,2601.27,2026-02-15,,3,INR,
+orders_jan.csv,ORD-1157,Aarav Sharma,user157@example.com,Wireless Mouse,,3724.76,2026-03-09,,4,INR,
+orders_jan.csv,ORD-1158,Aarav Sharma,user158@example.com,USB-C Cable,,4816.17,2026-03-19,,2,INR,
+orders_jan.csv,ORD-1159,Aarav Sharma,user159@example.com,Desk Lamp,,392.11,2026-01-16,,5,INR,
+orders_jan.csv,ORD-1160,Vikram Singh,user160@example.com,Headphones,,1070.15,2026-03-14,,3,INR,
+orders_jan.csv,ORD-1161,Neha Reddy,user161@example.com,Headphones,,2455.05,2026-02-11,,1,INR,
+orders_jan.csv,ORD-1162,Rohan Gupta,user162@example.com,USB-C Cable,,1782.06,2026-03-16,,2,INR,
+orders_jan.csv,ORD-1163,Rohan Gupta,user163@example.com,Webcam,,375.15,2026-01-11,,5,INR,
+orders_jan.csv,ORD-1164,Rohan Gupta,user164@example.com,Keyboard,,4855.89,2026-02-28,,1,INR,
+orders_jan.csv,ORD-1165,Vikram Singh,user165@example.com,Wireless Mouse,,2416.49,2026-01-07,,5,INR,
+orders_jan.csv,ORD-1166,Vikram Singh,user166@example.com,Keyboard,,3829.93,2026-03-15,,5,INR,
+orders_jan.csv,ORD-1167,Arjun Nair,user167@example.com,Wireless Mouse,,1480.87,2026-01-10,,2,INR,
+orders_jan.csv,ORD-1168,Ananya Iyer,user168@example.com,Headphones,,337.57,2026-03-20,,1,INR,
+orders_jan.csv,ORD-1169,Arjun Nair,user169@example.com,Notebook A5,,1690.6,2026-01-18,,2,INR,
+orders_jan.csv,ORD-1170,Ananya Iyer,user170@example.com,USB-C Cable,,4961.83,2026-01-15,,2,INR,
+orders_jan.csv,ORD-1171,Aarav Sharma,user171@example.com,Laptop Stand,,4675.73,2026-02-17,,4,INR,
+orders_jan.csv,ORD-1172,Neha Reddy,user172@example.com,Desk Lamp,,4205.67,2026-02-08,,4,INR,
+orders_jan.csv,ORD-1173,Ananya Iyer,user173@example.com,Laptop Stand,,1113.93,2026-03-17,,4,INR,
+orders_jan.csv,ORD-1174,Neha Reddy,user174@example.com,Laptop Stand,,1524.99,2026-02-11,,1,INR,
+orders_jan.csv,ORD-1175,Arjun Nair,user175@example.com,Desk Lamp,,1556.63,2026-02-27,,1,INR,
+orders_jan.csv,ORD-1176,Vikram Singh,user176@example.com,Headphones,,2342.43,2026-02-12,,2,INR,
+orders_jan.csv,ORD-1177,Rohan Gupta,user177@example.com,Webcam,,4676.69,2026-01-23,,4,INR,
+orders_jan.csv,ORD-1178,Priya Patel,user178@example.com,Webcam,,4307.86,2026-02-02,,2,INR,
+orders_jan.csv,ORD-1179,Rohan Gupta,user179@example.com,Headphones,,2052.18,2026-03-26,,4,INR,
+orders_jan.csv,ORD-1180,Arjun Nair,user180@example.com,Laptop Stand,,4830.16,2026-01-17,,4,INR,
+orders_jan.csv,ORD-1181,Vikram Singh,user181@example.com,Keyboard,,4395.11,2026-02-04,,1,INR,
+orders_jan.csv,ORD-1182,Vikram Singh,user182@example.com,Headphones,,3666.73,2026-02-28,,1,INR,
+orders_jan.csv,ORD-1183,Neha Reddy,user183@example.com,Laptop Stand,,2452.55,2026-02-11,,1,INR,
+orders_jan.csv,ORD-1184,Vikram Singh,user184@example.com,Webcam,,4287.47,2026-03-28,,1,INR,
+orders_jan.csv,ORD-1185,Vikram Singh,user185@example.com,Webcam,,3207.64,2026-02-28,,3,INR,
+orders_jan.csv,ORD-1186,Vikram Singh,user186@example.com,Wireless Mouse,,527.42,2026-03-22,,5,INR,
+orders_jan.csv,ORD-1187,Rohan Gupta,user187@example.com,Notebook A5,,2282.06,2026-01-25,,1,INR,
+orders_jan.csv,ORD-1188,Neha Reddy,user188@example.com,USB-C Cable,,997.55,2026-02-01,,4,INR,
+orders_jan.csv,ORD-1189,Aarav Sharma,user189@example.com,Keyboard,,1607.17,2026-02-14,,1,INR,
+orders_jan.csv,ORD-1190,Priya Patel,user190@example.com,Notebook A5,,2176.85,2026-03-26,,5,INR,
+orders_jan.csv,ORD-1191,Priya Patel,user191@example.com,Laptop Stand,,578.05,2026-02-20,,2,INR,
+orders_jan.csv,ORD-1192,Neha Reddy,user192@example.com,Notebook A5,,4580.58,2026-01-08,,4,INR,
+orders_jan.csv,ORD-1193,Ananya Iyer,user193@example.com,Desk Lamp,,1424.57,2026-01-26,,4,INR,
+orders_jan.csv,ORD-1194,Ananya Iyer,user194@example.com,Desk Lamp,,957.28,2026-02-12,,5,INR,
+orders_jan.csv,ORD-1195,Vikram Singh,user195@example.com,Desk Lamp,,3512.5,2026-02-28,,4,INR,
+orders_jan.csv,ORD-1196,Rohan Gupta,user196@example.com,Notebook A5,,4295.01,2026-01-08,,4,INR,
+orders_jan.csv,ORD-1197,Ananya Iyer,user197@example.com,Keyboard,,1619.19,2026-03-10,,5,INR,
+orders_jan.csv,ORD-1198,Aarav Sharma,user198@example.com,Webcam,,237.87,2026-03-25,,3,INR,
+orders_jan.csv,ORD-1199,Neha Reddy,user199@example.com,Wireless Mouse,,3775.83,2026-02-25,,5,INR,
+orders_jan.csv,ORD-1200,Arjun Nair,user200@example.com,Notebook A5,,4048.27,2026-01-21,,5,INR,
+orders_jan.csv,ORD-1201,Priya Patel,user201@example.com,Desk Lamp,,3214.59,2026-03-21,,2,INR,
+orders_jan.csv,ORD-1202,Aarav Sharma,user202@example.com,Desk Lamp,,359.15,2026-02-24,,4,INR,
+orders_jan.csv,ORD-1203,Priya Patel,user203@example.com,USB-C Cable,,1767.25,2026-02-06,,3,INR,
+orders_jan.csv,ORD-1204,Priya Patel,user204@example.com,Laptop Stand,,4406.01,2026-02-17,,5,INR,
+orders_jan.csv,ORD-1205,Vikram Singh,user205@example.com,Desk Lamp,,1432.46,2026-02-26,,2,INR,
+orders_jan.csv,ORD-1206,Rohan Gupta,user206@example.com,Keyboard,,2446.99,2026-01-05,,1,INR,
+orders_jan.csv,ORD-1207,Arjun Nair,user207@example.com,Notebook A5,,4841.89,2026-03-12,,4,INR,
+orders_jan.csv,ORD-1208,Aarav Sharma,user208@example.com,Webcam,,1468.4,2026-01-15,,1,INR,
+orders_jan.csv,ORD-1209,Rohan Gupta,user209@example.com,Desk Lamp,,2027.92,2026-03-12,,5,INR,
+orders_jan.csv,ORD-1210,Aarav Sharma,user210@example.com,Notebook A5,,319.12,2026-03-11,,4,INR,
+orders_jan.csv,ORD-1211,Vikram Singh,user211@example.com,Notebook A5,,3248.94,2026-02-23,,1,INR,
+orders_jan.csv,ORD-1212,Rohan Gupta,user212@example.com,Webcam,,869.93,2026-01-10,,1,INR,
+orders_jan.csv,ORD-1213,Ananya Iyer,user213@example.com,USB-C Cable,,1326.04,2026-03-05,,1,INR,
+orders_jan.csv,ORD-1214,Ananya Iyer,user214@example.com,Headphones,,3417.33,2026-03-23,,3,INR,
+orders_jan.csv,ORD-1215,Vikram Singh,user215@example.com,Webcam,,3761.89,2026-01-14,,5,INR,
+orders_jan.csv,ORD-1216,Neha Reddy,user216@example.com,USB-C Cable,,3154.13,2026-02-02,,4,INR,
+orders_jan.csv,ORD-1217,Neha Reddy,user217@example.com,Keyboard,,2327.24,2026-01-28,,2,INR,
+orders_jan.csv,ORD-1218,Rohan Gupta,user218@example.com,USB-C Cable,,2812.44,2026-03-12,,3,INR,
+orders_jan.csv,ORD-1219,Aarav Sharma,user219@example.com,Webcam,,1110.08,2026-01-28,,3,INR,
+orders_jan.csv,ORD-1220,Arjun Nair,user220@example.com,Headphones,,3380.29,2026-03-21,,1,INR,
+orders_jan.csv,ORD-1221,Vikram Singh,user221@example.com,Wireless Mouse,,3975.61,2026-01-05,,1,INR,
+orders_jan.csv,ORD-1222,Arjun Nair,user222@example.com,Notebook A5,,4182.13,2026-03-07,,1,INR,
+orders_jan.csv,ORD-1223,Vikram Singh,user223@example.com,Notebook A5,,1776.09,2026-01-26,,2,INR,
+orders_jan.csv,ORD-1224,Vikram Singh,user224@example.com,Wireless Mouse,,4319.35,2026-01-05,,3,INR,
+orders_jan.csv,ORD-1225,Vikram Singh,user225@example.com,Desk Lamp,,726.65,2026-01-05,,2,INR,
+orders_jan.csv,ORD-1226,Aarav Sharma,user226@example.com,Keyboard,,3025.49,2026-01-06,,2,INR,
+orders_jan.csv,ORD-1227,Rohan Gupta,user227@example.com,Wireless Mouse,,3759.25,2026-03-04,,2,INR,
+orders_jan.csv,ORD-1228,Neha Reddy,user228@example.com,USB-C Cable,,2350.72,2026-02-17,,4,INR,
+orders_jan.csv,ORD-1229,Vikram Singh,user229@example.com,USB-C Cable,,2617.43,2026-03-02,,4,INR,
+orders_jan.csv,ORD-1230,Neha Reddy,user230@example.com,Desk Lamp,,3287.04,2026-01-02,,4,INR,
+orders_jan.csv,ORD-1231,Ananya Iyer,user231@example.com,Webcam,,3492.27,2026-02-23,,4,INR,
+orders_jan.csv,ORD-1232,Ananya Iyer,user232@example.com,USB-C Cable,,1745.14,2026-01-03,,1,INR,
+orders_jan.csv,ORD-1233,Priya Patel,user233@example.com,Desk Lamp,,3237.77,2026-03-23,,5,INR,
+orders_jan.csv,ORD-1234,Rohan Gupta,user234@example.com,Webcam,,2745.67,2026-02-17,,5,INR,
+orders_jan.csv,ORD-1235,Vikram Singh,user235@example.com,Webcam,,4005.86,2026-01-28,,1,INR,
+orders_jan.csv,ORD-1236,Neha Reddy,user236@example.com,Notebook A5,,2366.46,2026-01-14,,4,INR,
+orders_jan.csv,ORD-1237,Rohan Gupta,user237@example.com,Headphones,,2195.75,2026-01-11,,4,INR,
+orders_jan.csv,ORD-1238,Ananya Iyer,user238@example.com,Keyboard,,1995.64,2026-01-22,,3,INR,
+orders_jan.csv,ORD-1239,Ananya Iyer,user239@example.com,USB-C Cable,,4191.51,2026-01-14,,1,INR,
+orders_jan.csv,ORD-1240,Aarav Sharma,user240@example.com,Keyboard,,2869.58,2026-03-18,,2,INR,
+orders_jan.csv,ORD-1241,Vikram Singh,user241@example.com,Keyboard,,2170.88,2026-03-25,,1,INR,
+orders_jan.csv,ORD-1242,Ananya Iyer,user242@example.com,Wireless Mouse,,3080.97,2026-02-04,,3,INR,
+orders_jan.csv,ORD-1243,Vikram Singh,user243@example.com,Notebook A5,,3351.33,2026-01-28,,2,INR,
+orders_jan.csv,ORD-1244,Aarav Sharma,user244@example.com,Keyboard,,1963.29,2026-02-19,,5,INR,
+orders_jan.csv,ORD-1245,Priya Patel,user245@example.com,Webcam,,4876.82,2026-03-20,,5,INR,
+orders_jan.csv,ORD-1246,Neha Reddy,user246@example.com,Wireless Mouse,,4658.6,2026-03-09,,5,INR,
+orders_jan.csv,ORD-1247,Aarav Sharma,user247@example.com,Laptop Stand,,3571.95,2026-02-11,,3,INR,
+orders_jan.csv,ORD-1248,Rohan Gupta,user248@example.com,Wireless Mouse,,4374.34,2026-03-22,,2,INR,
+orders_jan.csv,ORD-1249,Ananya Iyer,user249@example.com,USB-C Cable,,3755.65,2026-01-03,,2,INR,
+orders_jan.csv,ORD-1250,Neha Reddy,user250@example.com,Notebook A5,,2214.2,2026-02-06,,4,INR,
+orders_jan.csv,ORD-1251,Rohan Gupta,user251@example.com,Desk Lamp,,3927.81,2026-03-20,,3,INR,
+orders_jan.csv,ORD-1252,Aarav Sharma,user252@example.com,Wireless Mouse,,954.57,2026-03-02,,2,INR,
+orders_jan.csv,ORD-1253,Neha Reddy,user253@example.com,USB-C Cable,,2325.94,2026-02-16,,3,INR,
+orders_jan.csv,ORD-1254,Vikram Singh,user254@example.com,Headphones,,1510.2,2026-03-04,,4,INR,
+orders_jan.csv,ORD-1255,Rohan Gupta,user255@example.com,Webcam,,1558.58,2026-03-19,,1,INR,
+orders_jan.csv,ORD-1256,Ananya Iyer,user256@example.com,Desk Lamp,,1257.49,2026-03-02,,1,INR,
+orders_jan.csv,ORD-1257,Aarav Sharma,user257@example.com,Notebook A5,,4736.56,2026-01-25,,3,INR,
+orders_jan.csv,ORD-1258,Rohan Gupta,user258@example.com,Desk Lamp,,774.92,2026-02-24,,3,INR,
+orders_jan.csv,ORD-1259,Ananya Iyer,user259@example.com,Laptop Stand,,2024.0,2026-03-08,,2,INR,
+orders_jan.csv,ORD-1260,Vikram Singh,user260@example.com,Keyboard,,2104.94,2026-03-02,,1,INR,
+orders_jan.csv,ORD-1261,Ananya Iyer,user261@example.com,Wireless Mouse,,4620.58,2026-02-19,,4,INR,
+orders_jan.csv,ORD-1262,Ananya Iyer,user262@example.com,Webcam,,1588.67,2026-02-01,,4,INR,
+orders_jan.csv,ORD-1263,Rohan Gupta,user263@example.com,Laptop Stand,,2407.47,2026-03-12,,5,INR,
+orders_jan.csv,ORD-1264,Aarav Sharma,user264@example.com,Webcam,,1366.92,2026-03-13,,1,INR,
+orders_jan.csv,ORD-1265,Vikram Singh,user265@example.com,USB-C Cable,,4377.52,2026-03-11,,4,INR,
+orders_jan.csv,ORD-1266,Priya Patel,user266@example.com,Keyboard,,565.62,2026-03-04,,2,INR,
+orders_jan.csv,ORD-1267,Vikram Singh,user267@example.com,Notebook A5,,1884.28,2026-03-27,,3,INR,
+orders_jan.csv,ORD-1268,Priya Patel,user268@example.com,Notebook A5,,901.93,2026-01-06,,1,INR,
+orders_jan.csv,ORD-1269,Vikram Singh,user269@example.com,Laptop Stand,,1049.3,2026-03-16,,1,INR,
+orders_jan.csv,ORD-1270,Ananya Iyer,user270@example.com,Headphones,,3285.36,2026-03-11,,5,INR,
+orders_jan.csv,ORD-1271,Arjun Nair,user271@example.com,Keyboard,,2309.86,2026-02-15,,2,INR,
+orders_jan.csv,ORD-1272,Neha Reddy,user272@example.com,Desk Lamp,,3037.81,2026-02-17,,3,INR,
+orders_jan.csv,ORD-1273,Aarav Sharma,user273@example.com,Desk Lamp,,2368.19,2026-01-12,,4,INR,
+orders_jan.csv,ORD-1274,Arjun Nair,user274@example.com,Desk Lamp,,3293.4,2026-01-20,,1,INR,
+orders_jan.csv,ORD-1275,Vikram Singh,user275@example.com,Webcam,,2984.58,2026-03-02,,4,INR,
+orders_jan.csv,ORD-1276,Ananya Iyer,user276@example.com,Notebook A5,,3103.03,2026-03-05,,3,INR,
+orders_jan.csv,ORD-1277,Aarav Sharma,user277@example.com,Headphones,,4091.64,2026-02-23,,1,INR,
+orders_jan.csv,ORD-1278,Aarav Sharma,user278@example.com,Laptop Stand,,1388.17,2026-02-15,,1,INR,
+orders_jan.csv,ORD-1279,Vikram Singh,user279@example.com,Laptop Stand,,1988.69,2026-02-13,,3,INR,
+orders_jan.csv,ORD-1280,Ananya Iyer,user280@example.com,Keyboard,,450.35,2026-03-21,,5,INR,
+orders_jan.csv,ORD-1281,Rohan Gupta,user281@example.com,USB-C Cable,,652.63,2026-03-13,,3,INR,
+orders_jan.csv,ORD-1282,Rohan Gupta,user282@example.com,Desk Lamp,,4390.74,2026-02-03,,5,INR,
+orders_jan.csv,ORD-1283,Vikram Singh,user283@example.com,Laptop Stand,,1688.11,2026-03-23,,3,INR,
+orders_jan.csv,ORD-1284,Neha Reddy,user284@example.com,Webcam,,3055.2,2026-01-10,,2,INR,
+orders_jan.csv,ORD-1285,Vikram Singh,user285@example.com,Webcam,,4102.29,2026-03-23,,3,INR,
+orders_jan.csv,ORD-1286,Arjun Nair,user286@example.com,USB-C Cable,,2639.74,2026-01-12,,4,INR,
+orders_jan.csv,ORD-1287,Rohan Gupta,user287@example.com,Laptop Stand,,1839.32,2026-02-07,,2,INR,
+orders_jan.csv,ORD-1288,Priya Patel,user288@example.com,Laptop Stand,,569.39,2026-01-17,,2,INR,
+orders_jan.csv,ORD-1289,Arjun Nair,user289@example.com,Wireless Mouse,,4405.69,2026-03-05,,3,INR,
+orders_jan.csv,ORD-1290,Vikram Singh,user290@example.com,Webcam,,977.79,2026-03-25,,2,INR,
+orders_jan.csv,ORD-1291,Vikram Singh,user291@example.com,Laptop Stand,,408.72,2026-02-22,,4,INR,
+orders_jan.csv,ORD-1292,Neha Reddy,user292@example.com,Notebook A5,,3129.86,2026-03-26,,4,INR,
+orders_jan.csv,ORD-1293,Ananya Iyer,user293@example.com,Notebook A5,,1347.01,2026-02-27,,5,INR,
+orders_jan.csv,ORD-1294,Priya Patel,user294@example.com,Keyboard,,4924.31,2026-02-25,,5,INR,
+orders_jan.csv,ORD-1295,Rohan Gupta,user295@example.com,Webcam,,2730.81,2026-01-27,,5,INR,
+orders_jan.csv,ORD-1296,Priya Patel,user296@example.com,Laptop Stand,,449.46,2026-02-28,,3,INR,
+orders_jan.csv,ORD-1297,Rohan Gupta,user297@example.com,USB-C Cable,,4284.6,2026-02-03,,5,INR,
+orders_jan.csv,ORD-1298,Arjun Nair,user298@example.com,Laptop Stand,,2355.73,2026-03-05,,3,INR,
+orders_jan.csv,ORD-1299,Arjun Nair,user299@example.com,Webcam,,4741.78,2026-01-27,,1,INR,
+orders_jan.csv,ORD-1300,Ananya Iyer,user300@example.com,Keyboard,,2190.51,2026-02-17,,1,INR,
+orders_jan.csv,ORD-1301,Rohan Gupta,user301@example.com,Notebook A5,,4972.72,2026-02-08,,4,INR,
+orders_jan.csv,ORD-1302,Aarav Sharma,user302@example.com,Keyboard,,4227.05,2026-03-11,,1,INR,
+orders_jan.csv,ORD-1303,Arjun Nair,user303@example.com,Laptop Stand,,382.86,2026-02-23,,2,INR,
+orders_jan.csv,ORD-1304,Arjun Nair,user304@example.com,Laptop Stand,,2352.29,2026-01-03,,4,INR,
+orders_jan.csv,ORD-1305,Aarav Sharma,user305@example.com,Desk Lamp,,4206.82,2026-03-24,,2,INR,
+orders_jan.csv,ORD-1306,Vikram Singh,user306@example.com,Webcam,,3924.63,2026-01-10,,1,INR,
+orders_jan.csv,ORD-1307,Aarav Sharma,user307@example.com,Wireless Mouse,,2214.16,2026-03-15,,2,INR,
+orders_jan.csv,ORD-1308,Aarav Sharma,user308@example.com,USB-C Cable,,3063.35,2026-01-21,,4,INR,
+orders_jan.csv,ORD-1309,Vikram Singh,user309@example.com,Notebook A5,,1597.11,2026-01-20,,2,INR,
+orders_jan.csv,ORD-1310,Rohan Gupta,user310@example.com,Notebook A5,,2198.52,2026-03-22,,5,INR,
+orders_jan.csv,ORD-1311,Aarav Sharma,user311@example.com,Keyboard,,4775.34,2026-03-17,,1,INR,
+orders_jan.csv,ORD-1312,Arjun Nair,user312@example.com,Wireless Mouse,,4390.99,2026-01-21,,4,INR,
+orders_jan.csv,ORD-1313,Ananya Iyer,user313@example.com,Keyboard,,3786.12,2026-02-26,,3,INR,
+orders_jan.csv,ORD-1314,Aarav Sharma,user314@example.com,Keyboard,,3717.12,2026-03-04,,2,INR,
+orders_jan.csv,ORD-1315,Arjun Nair,user315@example.com,Keyboard,,411.81,2026-03-11,,2,INR,
+orders_jan.csv,ORD-1316,Arjun Nair,user316@example.com,Laptop Stand,,4906.93,2026-02-21,,4,INR,
+orders_jan.csv,ORD-1317,Priya Patel,user317@example.com,Laptop Stand,,3636.02,2026-02-02,,1,INR,
+orders_jan.csv,ORD-1318,Rohan Gupta,user318@example.com,Notebook A5,,3996.32,2026-01-11,,1,INR,
+orders_jan.csv,ORD-1319,Rohan Gupta,user319@example.com,Webcam,,2471.32,2026-01-25,,5,INR,
+orders_jan.csv,ORD-1320,Neha Reddy,user320@example.com,Notebook A5,,1912.48,2026-01-28,,3,INR,
+orders_jan.csv,ORD-1321,Neha Reddy,user321@example.com,Keyboard,,796.48,2026-02-14,,3,INR,
+orders_jan.csv,ORD-1322,Ananya Iyer,user322@example.com,Headphones,,1826.38,2026-01-16,,4,INR,
+orders_jan.csv,ORD-1323,Neha Reddy,user323@example.com,Headphones,,4635.69,2026-03-09,,3,INR,
+orders_jan.csv,ORD-1324,Arjun Nair,user324@example.com,USB-C Cable,,577.85,2026-03-27,,4,INR,
+orders_jan.csv,ORD-1325,Priya Patel,user325@example.com,Desk Lamp,,691.47,2026-02-22,,3,INR,
+orders_jan.csv,ORD-1326,Rohan Gupta,user326@example.com,Desk Lamp,,3091.58,2026-02-06,,4,INR,
+orders_jan.csv,ORD-1327,Neha Reddy,user327@example.com,Headphones,,2345.22,2026-03-28,,3,INR,
+orders_jan.csv,ORD-1328,Rohan Gupta,user328@example.com,Webcam,,3268.45,2026-01-03,,3,INR,
+orders_jan.csv,ORD-1329,Neha Reddy,user329@example.com,Webcam,,2661.81,2026-03-22,,3,INR,
+orders_jan.csv,ORD-1330,Priya Patel,user330@example.com,Wireless Mouse,,4272.61,2026-03-26,,2,INR,
+orders_jan.csv,ORD-1331,Ananya Iyer,user331@example.com,Wireless Mouse,,521.72,2026-03-12,,2,INR,
+orders_jan.csv,ORD-1332,Rohan Gupta,user332@example.com,Webcam,,354.45,2026-01-22,,5,INR,
+orders_jan.csv,ORD-1333,Ananya Iyer,user333@example.com,Keyboard,,2329.91,2026-01-19,,3,INR,
+orders_jan.csv,ORD-1334,Priya Patel,user334@example.com,Keyboard,,1708.05,2026-02-08,,4,INR,
+orders_jan.csv,ORD-1335,Aarav Sharma,user335@example.com,Wireless Mouse,,2594.41,2026-02-18,,2,INR,
+orders_jan.csv,ORD-1336,Aarav Sharma,user336@example.com,Desk Lamp,,3578.38,2026-01-20,,3,INR,
+orders_jan.csv,ORD-1337,Rohan Gupta,user337@example.com,Headphones,,787.66,2026-01-15,,2,INR,
+orders_jan.csv,ORD-1338,Priya Patel,user338@example.com,Headphones,,4089.46,2026-02-22,,1,INR,
+orders_jan.csv,ORD-1339,Rohan Gupta,user339@example.com,USB-C Cable,,2801.42,2026-02-28,,5,INR,
+orders_jan.csv,ORD-1340,Priya Patel,user340@example.com,Laptop Stand,,2641.03,2026-01-07,,3,INR,
+orders_jan.csv,ORD-1341,Arjun Nair,user341@example.com,Laptop Stand,,3992.79,2026-01-12,,2,INR,
+orders_jan.csv,ORD-1342,Vikram Singh,user342@example.com,Keyboard,,4056.58,2026-03-05,,4,INR,
+orders_jan.csv,ORD-1343,Vikram Singh,user343@example.com,USB-C Cable,,1683.6,2026-03-24,,1,INR,
+orders_jan.csv,ORD-1344,Ananya Iyer,user344@example.com,Webcam,,4151.03,2026-01-05,,4,INR,
+orders_jan.csv,ORD-1345,Rohan Gupta,user345@example.com,USB-C Cable,,2435.0,2026-03-12,,4,INR,
+orders_jan.csv,ORD-1346,Priya Patel,user346@example.com,Laptop Stand,,2275.57,2026-01-27,,2,INR,
+orders_jan.csv,ORD-1347,Aarav Sharma,user347@example.com,Laptop Stand,,989.35,2026-02-23,,3,INR,
+orders_jan.csv,ORD-1348,Priya Patel,user348@example.com,Keyboard,,4494.64,2026-01-09,,5,INR,
+orders_jan.csv,ORD-1349,Priya Patel,user349@example.com,Desk Lamp,,3199.11,2026-03-18,,2,INR,
+orders_jan.csv,ORD-1350,Aarav Sharma,user350@example.com,Laptop Stand,,4718.71,2026-01-06,,5,INR,
+orders_jan.csv,ORD-1351,Neha Reddy,user351@example.com,Keyboard,,396.73,2026-01-03,,5,INR,
+orders_jan.csv,ORD-1352,Aarav Sharma,user352@example.com,Desk Lamp,,3880.4,2026-02-20,,2,INR,
+orders_jan.csv,ORD-1353,Neha Reddy,user353@example.com,Wireless Mouse,,4466.19,2026-03-10,,4,INR,
+orders_jan.csv,ORD-1354,Neha Reddy,user354@example.com,Desk Lamp,,1374.41,2026-03-13,,4,INR,
+orders_jan.csv,ORD-1355,Rohan Gupta,user355@example.com,Headphones,,3504.35,2026-01-15,,1,INR,
+orders_jan.csv,ORD-1356,Ananya Iyer,user356@example.com,Headphones,,1178.31,2026-03-05,,4,INR,
+orders_jan.csv,ORD-1357,Rohan Gupta,user357@example.com,Keyboard,,4880.8,2026-01-25,,3,INR,
+orders_jan.csv,ORD-1358,Rohan Gupta,user358@example.com,USB-C Cable,,1359.34,2026-01-09,,3,INR,
+orders_jan.csv,ORD-1359,Ananya Iyer,user359@example.com,Notebook A5,,663.7,2026-02-13,,2,INR,
+orders_jan.csv,ORD-1360,Arjun Nair,user360@example.com,Webcam,,4819.89,2026-01-27,,2,INR,
+orders_jan.csv,ORD-1361,Rohan Gupta,user361@example.com,Keyboard,,3861.98,2026-02-17,,2,INR,
+orders_jan.csv,ORD-1362,Ananya Iyer,user362@example.com,Headphones,,2586.38,2026-01-13,,3,INR,
+orders_jan.csv,ORD-1363,Vikram Singh,user363@example.com,Headphones,,1231.69,2026-02-02,,2,INR,
+orders_jan.csv,ORD-1364,Aarav Sharma,user364@example.com,Desk Lamp,,3067.09,2026-03-22,,4,INR,
+orders_jan.csv,ORD-1365,Ananya Iyer,user365@example.com,Desk Lamp,,238.25,2026-01-14,,5,INR,
+orders_jan.csv,ORD-1366,Priya Patel,user366@example.com,Desk Lamp,,3865.51,2026-02-02,,3,INR,
+orders_jan.csv,ORD-1367,Ananya Iyer,user367@example.com,Wireless Mouse,,2895.72,2026-02-18,,5,INR,
+orders_jan.csv,ORD-1368,Rohan Gupta,user368@example.com,USB-C Cable,,2619.43,2026-03-09,,4,INR,
+orders_jan.csv,ORD-1369,Arjun Nair,user369@example.com,USB-C Cable,,4879.4,2026-02-12,,2,INR,
+orders_jan.csv,ORD-1370,Arjun Nair,user370@example.com,Keyboard,,4705.95,2026-01-07,,5,INR,
+orders_jan.csv,ORD-1371,Vikram Singh,user371@example.com,Webcam,,392.22,2026-01-05,,5,INR,
+orders_jan.csv,ORD-1372,Neha Reddy,user372@example.com,Keyboard,,2691.8,2026-01-20,,4,INR,
+orders_jan.csv,ORD-1373,Vikram Singh,user373@example.com,Laptop Stand,,4669.57,2026-02-06,,3,INR,
+orders_jan.csv,ORD-1374,Ananya Iyer,user374@example.com,Desk Lamp,,1813.59,2026-03-18,,5,INR,
+orders_jan.csv,ORD-1375,Ananya Iyer,user375@example.com,Desk Lamp,,4114.59,2026-02-11,,4,INR,
+orders_jan.csv,ORD-1376,Neha Reddy,user376@example.com,USB-C Cable,,3000.77,2026-03-28,,4,INR,
+orders_jan.csv,ORD-1377,Neha Reddy,user377@example.com,Wireless Mouse,,2477.03,2026-03-26,,5,INR,
+orders_jan.csv,ORD-1378,Arjun Nair,user378@example.com,Notebook A5,,2999.91,2026-01-17,,1,INR,
+orders_jan.csv,ORD-1379,Neha Reddy,user379@example.com,Webcam,,4142.97,2026-01-02,,2,INR,
+orders_jan.csv,ORD-1380,Vikram Singh,user380@example.com,USB-C Cable,,289.9,2026-02-14,,2,INR,
+orders_jan.csv,ORD-1381,Priya Patel,user381@example.com,Webcam,,2168.81,2026-03-16,,2,INR,
+orders_jan.csv,ORD-1382,Arjun Nair,user382@example.com,Wireless Mouse,,2688.68,2026-03-11,,2,INR,
+orders_jan.csv,ORD-1383,Neha Reddy,user383@example.com,Headphones,,2007.76,2026-01-15,,5,INR,
+orders_jan.csv,ORD-1384,Vikram Singh,user384@example.com,Keyboard,,1899.58,2026-03-22,,5,INR,
+orders_jan.csv,ORD-1385,Neha Reddy,user385@example.com,Desk Lamp,,2523.06,2026-01-09,,5,INR,
+orders_jan.csv,ORD-1386,Vikram Singh,user386@example.com,Desk Lamp,,4718.13,2026-02-25,,2,INR,
+orders_jan.csv,ORD-1387,Rohan Gupta,user387@example.com,Notebook A5,,1720.8,2026-02-18,,4,INR,
+orders_jan.csv,ORD-1388,Arjun Nair,user388@example.com,Desk Lamp,,784.0,2026-03-18,,3,INR,
+orders_jan.csv,ORD-1389,Ananya Iyer,user389@example.com,Webcam,,4781.12,2026-01-10,,3,INR,
+orders_jan.csv,ORD-1390,Aarav Sharma,user390@example.com,Desk Lamp,,1861.54,2026-02-21,,1,INR,
+orders_jan.csv,ORD-1391,Rohan Gupta,user391@example.com,Headphones,,1168.93,2026-03-09,,2,INR,
+orders_jan.csv,ORD-1392,Vikram Singh,user392@example.com,Desk Lamp,,723.29,2026-03-19,,2,INR,
+orders_jan.csv,ORD-1393,Priya Patel,user393@example.com,Notebook A5,,3414.2,2026-03-08,,1,INR,
+orders_jan.csv,ORD-1394,Neha Reddy,user394@example.com,Notebook A5,,679.95,2026-02-23,,1,INR,
+orders_jan.csv,ORD-1395,Ananya Iyer,user395@example.com,USB-C Cable,,223.87,2026-03-06,,2,INR,
+orders_jan.csv,ORD-1396,Ananya Iyer,user396@example.com,Headphones,,3321.59,2026-02-11,,4,INR,
+orders_jan.csv,ORD-1397,Rohan Gupta,user397@example.com,Wireless Mouse,,3330.03,2026-01-18,,1,INR,
+orders_jan.csv,ORD-1398,Neha Reddy,user398@example.com,Wireless Mouse,,2204.85,2026-01-02,,2,INR,
+orders_jan.csv,ORD-1399,Arjun Nair,user399@example.com,Webcam,,1093.3,2026-03-28,,4,INR,
+orders_jan.csv,ORD-1400,Rohan Gupta,user400@example.com,Wireless Mouse,,1631.28,2026-03-04,,1,INR,
+orders_jan.csv,ORD-1401,Rohan Gupta,user401@example.com,Desk Lamp,,4946.68,2026-03-17,,4,INR,
+orders_jan.csv,ORD-1402,Ananya Iyer,user402@example.com,Laptop Stand,,2445.5,2026-01-26,,5,INR,
+orders_jan.csv,ORD-1403,Aarav Sharma,user403@example.com,Keyboard,,3708.37,2026-03-09,,2,INR,
+orders_jan.csv,ORD-1404,Neha Reddy,user404@example.com,Laptop Stand,,3734.77,2026-02-19,,1,INR,
+orders_jan.csv,ORD-1405,Neha Reddy,user405@example.com,Notebook A5,,3131.58,2026-03-13,,2,INR,
+orders_jan.csv,ORD-1406,Arjun Nair,user406@example.com,Webcam,,1773.05,2026-02-22,,5,INR,
+orders_jan.csv,ORD-1407,Aarav Sharma,user407@example.com,Laptop Stand,,2490.78,2026-01-01,,2,INR,
+orders_jan.csv,ORD-1408,Rohan Gupta,user408@example.com,Webcam,,2343.33,2026-02-11,,2,INR,
+orders_jan.csv,ORD-1409,Rohan Gupta,user409@example.com,Wireless Mouse,,3336.68,2026-03-08,,3,INR,
+orders_jan.csv,ORD-1410,Aarav Sharma,user410@example.com,USB-C Cable,,1671.67,2026-02-22,,4,INR,
+orders_jan.csv,ORD-1411,Vikram Singh,user411@example.com,Desk Lamp,,3264.81,2026-02-12,,1,INR,
+orders_jan.csv,ORD-1412,Vikram Singh,user412@example.com,Notebook A5,,4794.33,2026-02-05,,2,INR,
+orders_jan.csv,ORD-1413,Ananya Iyer,user413@example.com,Keyboard,,3568.32,2026-02-25,,4,INR,
+orders_jan.csv,ORD-1414,Vikram Singh,user414@example.com,Notebook A5,,3464.64,2026-03-28,,2,INR,
+orders_jan.csv,ORD-1415,Arjun Nair,user415@example.com,USB-C Cable,,2343.39,2026-03-12,,5,INR,
+orders_jan.csv,ORD-1416,Aarav Sharma,user416@example.com,USB-C Cable,,4177.12,2026-03-07,,1,INR,
+orders_jan.csv,ORD-1417,Vikram Singh,user417@example.com,Laptop Stand,,1773.96,2026-03-15,,2,INR,
+orders_jan.csv,ORD-1418,Aarav Sharma,user418@example.com,Notebook A5,,2545.37,2026-03-15,,5,INR,
+orders_jan.csv,ORD-1419,Arjun Nair,user419@example.com,Wireless Mouse,,832.33,2026-02-15,,4,INR,
+orders_jan.csv,ORD-1420,Vikram Singh,user420@example.com,Wireless Mouse,,2418.42,2026-02-24,,5,INR,
+orders_jan.csv,ORD-1421,Aarav Sharma,user421@example.com,Webcam,,4117.98,2026-03-07,,3,INR,
+orders_jan.csv,ORD-1422,Vikram Singh,user422@example.com,USB-C Cable,,2232.75,2026-03-03,,1,INR,
+orders_jan.csv,ORD-1423,Vikram Singh,user423@example.com,Wireless Mouse,,4932.46,2026-02-02,,1,INR,
+orders_jan.csv,ORD-1424,Rohan Gupta,user424@example.com,Webcam,,3890.07,2026-03-24,,2,INR,
+orders_jan.csv,ORD-1425,Neha Reddy,user425@example.com,Webcam,,4964.71,2026-02-15,,3,INR,
+orders_jan.csv,ORD-1426,Arjun Nair,user426@example.com,Webcam,,584.2,2026-03-28,,4,INR,
+orders_jan.csv,ORD-1427,Vikram Singh,user427@example.com,Laptop Stand,,768.44,2026-03-13,,3,INR,
+orders_jan.csv,ORD-1428,Vikram Singh,user428@example.com,Laptop Stand,,4206.14,2026-01-10,,2,INR,
+orders_jan.csv,ORD-1429,Ananya Iyer,user429@example.com,Webcam,,2019.53,2026-01-08,,5,INR,
+orders_jan.csv,ORD-1430,Ananya Iyer,user430@example.com,Keyboard,,1522.12,2026-03-25,,2,INR,
+orders_jan.csv,ORD-1431,Aarav Sharma,user431@example.com,Wireless Mouse,,3150.63,2026-01-08,,4,INR,
+orders_jan.csv,ORD-1432,Priya Patel,user432@example.com,USB-C Cable,,3049.93,2026-02-20,,1,INR,
+orders_jan.csv,ORD-1433,Neha Reddy,user433@example.com,Wireless Mouse,,3753.6,2026-02-15,,2,INR,
+orders_jan.csv,ORD-1434,Priya Patel,user434@example.com,Notebook A5,,871.65,2026-02-08,,1,INR,
+orders_jan.csv,ORD-1435,Arjun Nair,user435@example.com,Keyboard,,3069.0,2026-03-27,,5,INR,
+orders_jan.csv,ORD-1436,Rohan Gupta,user436@example.com,Notebook A5,,4405.04,2026-03-17,,3,INR,
+orders_jan.csv,ORD-1437,Priya Patel,user437@example.com,Webcam,,1519.74,2026-03-19,,3,INR,
+orders_jan.csv,ORD-1438,Neha Reddy,user438@example.com,Laptop Stand,,2867.08,2026-01-12,,4,INR,
+orders_jan.csv,ORD-1439,Neha Reddy,user439@example.com,Webcam,,1728.93,2026-02-14,,5,INR,
+orders_jan.csv,ORD-1440,Priya Patel,user440@example.com,Desk Lamp,,1081.62,2026-03-16,,4,INR,
+orders_jan.csv,ORD-1441,Priya Patel,user441@example.com,Notebook A5,,4315.2,2026-01-26,,3,INR,
+orders_jan.csv,ORD-1442,Ananya Iyer,user442@example.com,Wireless Mouse,,2179.85,2026-02-18,,5,INR,
+orders_jan.csv,ORD-1443,Vikram Singh,user443@example.com,Laptop Stand,,1364.72,2026-01-11,,4,INR,
+orders_jan.csv,ORD-1444,Neha Reddy,user444@example.com,USB-C Cable,,4265.24,2026-01-18,,4,INR,
+orders_jan.csv,ORD-1445,Neha Reddy,user445@example.com,Notebook A5,,1487.62,2026-03-20,,1,INR,
+orders_jan.csv,ORD-1446,Vikram Singh,user446@example.com,Wireless Mouse,,1102.18,2026-03-24,,1,INR,
+orders_jan.csv,ORD-1447,Neha Reddy,user447@example.com,Notebook A5,,1201.67,2026-02-10,,4,INR,
+orders_jan.csv,ORD-1448,Aarav Sharma,user448@example.com,Notebook A5,,4816.97,2026-01-24,,2,INR,
+orders_jan.csv,ORD-1449,Arjun Nair,user449@example.com,Headphones,,3538.01,2026-03-07,,2,INR,
+orders_jan.csv,ORD-1450,Ananya Iyer,user450@example.com,Notebook A5,,1742.75,2026-02-13,,5,INR,
+orders_jan.csv,ORD-1451,Ananya Iyer,user451@example.com,Keyboard,,1454.5,2026-03-16,,3,INR,
+orders_jan.csv,ORD-1452,Ananya Iyer,user452@example.com,USB-C Cable,,3854.82,2026-02-07,,4,INR,
+orders_jan.csv,ORD-1453,Rohan Gupta,user453@example.com,Keyboard,,418.43,2026-01-24,,4,INR,
+orders_jan.csv,ORD-1454,Priya Patel,user454@example.com,Wireless Mouse,,2854.9,2026-03-19,,3,INR,
+orders_jan.csv,ORD-1455,Neha Reddy,user455@example.com,Webcam,,930.57,2026-02-08,,3,INR,
+orders_jan.csv,ORD-1456,Ananya Iyer,user456@example.com,Notebook A5,,2842.08,2026-03-11,,4,INR,
+orders_jan.csv,ORD-1457,Rohan Gupta,user457@example.com,Headphones,,2410.98,2026-03-26,,4,INR,
+orders_jan.csv,ORD-1458,Rohan Gupta,user458@example.com,Laptop Stand,,3656.5,2026-02-06,,2,INR,
+orders_jan.csv,ORD-1459,Vikram Singh,user459@example.com,Wireless Mouse,,361.35,2026-01-27,,5,INR,
+orders_jan.csv,ORD-1460,Neha Reddy,user460@example.com,Wireless Mouse,,2178.48,2026-03-08,,1,INR,
+orders_jan.csv,ORD-1461,Aarav Sharma,user461@example.com,Laptop Stand,,1248.85,2026-02-12,,1,INR,
+orders_jan.csv,ORD-1462,Aarav Sharma,user462@example.com,Headphones,,274.51,2026-03-18,,4,INR,
+orders_jan.csv,ORD-1463,Ananya Iyer,user463@example.com,Wireless Mouse,,2740.2,2026-02-18,,1,INR,
+orders_jan.csv,ORD-1464,Rohan Gupta,user464@example.com,Wireless Mouse,,4102.15,2026-03-14,,5,INR,
+orders_jan.csv,ORD-1465,Arjun Nair,user465@example.com,Laptop Stand,,4605.63,2026-03-05,,1,INR,
+orders_jan.csv,ORD-1466,Priya Patel,user466@example.com,Notebook A5,,2725.99,2026-02-09,,5,INR,
+orders_jan.csv,ORD-1467,Arjun Nair,user467@example.com,Webcam,,1989.65,2026-02-15,,1,INR,
+orders_jan.csv,ORD-1468,Vikram Singh,user468@example.com,Notebook A5,,1638.88,2026-01-21,,2,INR,
+orders_jan.csv,ORD-1469,Arjun Nair,user469@example.com,Wireless Mouse,,2144.34,2026-02-18,,1,INR,
+orders_jan.csv,ORD-1470,Ananya Iyer,user470@example.com,Wireless Mouse,,3572.66,2026-01-16,,1,INR,
+orders_jan.csv,ORD-1471,Arjun Nair,user471@example.com,Webcam,,2915.11,2026-01-17,,3,INR,
+orders_jan.csv,ORD-1472,Aarav Sharma,user472@example.com,Notebook A5,,4525.11,2026-03-19,,2,INR,
+orders_jan.csv,ORD-1473,Ananya Iyer,user473@example.com,Desk Lamp,,4634.96,2026-03-09,,1,INR,
+orders_jan.csv,ORD-1474,Vikram Singh,user474@example.com,Wireless Mouse,,4657.08,2026-02-01,,2,INR,
+orders_jan.csv,ORD-1475,Priya Patel,user475@example.com,Laptop Stand,,4657.6,2026-02-06,,4,INR,
+orders_jan.csv,ORD-1476,Vikram Singh,user476@example.com,Notebook A5,,4205.32,2026-02-22,,5,INR,
+orders_jan.csv,ORD-1477,Vikram Singh,user477@example.com,Keyboard,,3825.92,2026-01-26,,4,INR,
+orders_jan.csv,ORD-1478,Neha Reddy,user478@example.com,USB-C Cable,,3777.19,2026-02-02,,5,INR,
+orders_jan.csv,ORD-1479,Aarav Sharma,user479@example.com,Webcam,,4224.64,2026-02-20,,2,INR,
+orders_jan.csv,ORD-1480,Arjun Nair,user480@example.com,Webcam,,341.2,2026-02-26,,3,INR,
+orders_jan.csv,ORD-1481,Ananya Iyer,user481@example.com,Headphones,,1906.89,2026-02-14,,2,INR,
+orders_jan.csv,ORD-1482,Priya Patel,user482@example.com,Webcam,,3905.4,2026-02-26,,1,INR,
+orders_jan.csv,ORD-1483,Priya Patel,user483@example.com,USB-C Cable,,1485.27,2026-02-23,,1,INR,
+orders_jan.csv,ORD-1484,Arjun Nair,user484@example.com,Laptop Stand,,1719.06,2026-01-03,,4,INR,
+orders_jan.csv,ORD-1485,Aarav Sharma,user485@example.com,Desk Lamp,,1926.6,2026-02-04,,4,INR,
+orders_jan.csv,ORD-1486,Priya Patel,user486@example.com,USB-C Cable,,2267.7,2026-03-18,,2,INR,
+orders_jan.csv,ORD-1487,Vikram Singh,user487@example.com,Webcam,,325.06,2026-02-18,,1,INR,
+orders_jan.csv,ORD-1488,Aarav Sharma,user488@example.com,Keyboard,,258.23,2026-02-13,,4,INR,
+orders_jan.csv,ORD-1489,Arjun Nair,user489@example.com,USB-C Cable,,4544.0,2026-01-19,,5,INR,
+orders_jan.csv,ORD-1490,Vikram Singh,user490@example.com,Laptop Stand,,1012.61,2026-02-10,,4,INR,
+orders_jan.csv,ORD-1491,Rohan Gupta,user491@example.com,Headphones,,502.68,2026-02-09,,2,INR,
+orders_jan.csv,ORD-1492,Ananya Iyer,user492@example.com,Desk Lamp,,3955.8,2026-02-09,,4,INR,
+orders_jan.csv,ORD-1493,Priya Patel,user493@example.com,Headphones,,3159.01,2026-02-04,,5,INR,
+orders_jan.csv,ORD-1494,Priya Patel,user494@example.com,Desk Lamp,,4753.35,2026-02-27,,1,INR,
+orders_jan.csv,ORD-1495,Vikram Singh,user495@example.com,Webcam,,2312.07,2026-02-27,,3,INR,
+orders_jan.csv,ORD-1496,Arjun Nair,user496@example.com,Laptop Stand,,1738.19,2026-03-07,,3,INR,
+orders_jan.csv,ORD-1497,Ananya Iyer,user497@example.com,Keyboard,,4828.96,2026-02-10,,2,INR,
+orders_jan.csv,ORD-1498,Neha Reddy,user498@example.com,Headphones,,3952.48,2026-02-13,,5,INR,
+orders_jan.csv,ORD-1499,Rohan Gupta,user499@example.com,Webcam,,745.66,2026-03-07,,3,INR,
+orders_jan.csv,ORD-1500,Vikram Singh,user500@example.com,Laptop Stand,,328.2,2026-03-15,,5,INR,
+orders_mar.csv,ORD-3001,Aarav Sharma,user3001@example.com,Laptop Stand,,326.16,,,10,INR,Standard
+orders_mar.csv,ORD-3002,Ishaan Joshi,user3002@example.com,Wireless Mouse,,7877.28,,,5,INR,Standard
+orders_mar.csv,ORD-3003,Ishaan Joshi,user3003@example.com,Wireless Mouse,,7368.07,,,5,INR,Same-day
+orders_mar.csv,ORD-3004,Aditya Rao,user3004@example.com,Desk Lamp,,1405.78,,,10,INR,Standard
+orders_mar.csv,ORD-3005,Saanvi Mehta,user3005@example.com,Laptop Stand,,1278.58,,,3,INR,Express
+orders_mar.csv,ORD-3006,Aditya Rao,user3006@example.com,USB-C Cable,,2197.7,,,4,INR,Express
+orders_mar.csv,ORD-3007,Aarav Sharma,user3007@example.com,Desk Lamp,,4637.71,,,7,INR,Standard
+orders_mar.csv,ORD-3008,Tara Banerjee,user3008@example.com,Wireless Mouse,,6383.65,,,6,INR,Standard
+orders_mar.csv,ORD-3009,Saanvi Mehta,user3009@example.com,Desk Lamp,,4841.8,,,2,INR,Express
+orders_mar.csv,ORD-3010,Aarav Sharma,user3010@example.com,Desk Lamp,,811.12,,,7,INR,Standard
+orders_mar.csv,ORD-3011,Ishaan Joshi,user3011@example.com,Laptop Stand,,3447.87,,,7,INR,Standard
+orders_mar.csv,ORD-3012,Diya Kapoor,user3012@example.com,Desk Lamp,,5143.32,,,1,INR,Same-day
+orders_mar.csv,ORD-3013,Saanvi Mehta,user3013@example.com,Wireless Mouse,,4289.19,,,5,INR,Express
+orders_mar.csv,ORD-3014,Aditya Rao,user3014@example.com,Desk Lamp,,2748.29,,,3,INR,Same-day
+orders_mar.csv,ORD-3015,Diya Kapoor,user3015@example.com,USB-C Cable,,5453.35,,,1,INR,Express
+orders_mar.csv,ORD-3016,Saanvi Mehta,user3016@example.com,Desk Lamp,,4135.89,,,10,INR,Standard
+orders_mar.csv,ORD-3017,Saanvi Mehta,user3017@example.com,Laptop Stand,,1353.5,,,7,INR,Express
+orders_mar.csv,ORD-3018,Aarav Sharma,user3018@example.com,Notebook A5,,6012.46,,,10,INR,Same-day
+orders_mar.csv,ORD-3019,Saanvi Mehta,user3019@example.com,Laptop Stand,,3307.51,,,2,INR,Express
+orders_mar.csv,ORD-3020,Tara Banerjee,user3020@example.com,USB-C Cable,,3950.2,,,3,INR,Standard
+orders_mar.csv,ORD-3021,Saanvi Mehta,user3021@example.com,Notebook A5,,1728.57,,,10,INR,Same-day
+orders_mar.csv,ORD-3022,Tara Banerjee,user3022@example.com,Desk Lamp,,2089.06,,,4,INR,Express
+orders_mar.csv,ORD-3023,Saanvi Mehta,user3023@example.com,Laptop Stand,,897.84,,,10,INR,Same-day
+orders_mar.csv,ORD-3024,Saanvi Mehta,user3024@example.com,Notebook A5,,2915.8,,,6,INR,Express
+orders_mar.csv,ORD-3025,Ishaan Joshi,user3025@example.com,Desk Lamp,,6202.51,,,1,INR,Standard
+orders_mar.csv,ORD-3026,Ishaan Joshi,user3026@example.com,Desk Lamp,,5059.82,,,8,INR,Express
+orders_mar.csv,ORD-3027,Aarav Sharma,user3027@example.com,USB-C Cable,,5544.8,,,4,INR,Standard
+orders_mar.csv,ORD-3028,Tara Banerjee,user3028@example.com,Wireless Mouse,,5967.74,,,2,INR,Standard
+orders_mar.csv,ORD-3029,Aditya Rao,user3029@example.com,USB-C Cable,,306.12,,,5,INR,Same-day
+orders_mar.csv,ORD-3030,Aarav Sharma,user3030@example.com,Laptop Stand,,3874.28,,,8,INR,Express
+orders_mar.csv,ORD-3031,Diya Kapoor,user3031@example.com,Desk Lamp,,1788.65,,,4,INR,Same-day
+orders_mar.csv,ORD-3032,Ishaan Joshi,user3032@example.com,Desk Lamp,,5058.73,,,8,INR,Standard
+orders_mar.csv,ORD-3033,Tara Banerjee,user3033@example.com,Wireless Mouse,,4746.44,,,7,INR,Same-day
+orders_mar.csv,ORD-3034,Aditya Rao,user3034@example.com,Wireless Mouse,,1527.49,,,5,INR,Express
+orders_mar.csv,ORD-3035,Diya Kapoor,user3035@example.com,Desk Lamp,,613.06,,,5,INR,Same-day
+orders_mar.csv,ORD-3036,Aarav Sharma,user3036@example.com,Wireless Mouse,,5349.91,,,7,INR,Same-day
+orders_mar.csv,ORD-3037,Tara Banerjee,user3037@example.com,Laptop Stand,,347.81,,,2,INR,Same-day
+orders_mar.csv,ORD-3038,Saanvi Mehta,user3038@example.com,USB-C Cable,,4165.61,,,7,INR,Same-day
+orders_mar.csv,ORD-3039,Aarav Sharma,user3039@example.com,Laptop Stand,,6959.83,,,8,INR,Same-day
+orders_mar.csv,ORD-3040,Aarav Sharma,user3040@example.com,USB-C Cable,,4104.08,,,4,INR,Express
+orders_mar.csv,ORD-3041,Aditya Rao,user3041@example.com,Wireless Mouse,,2128.66,,,1,INR,Same-day
+orders_mar.csv,ORD-3042,Ishaan Joshi,user3042@example.com,Laptop Stand,,3267.52,,,8,INR,Standard
+orders_mar.csv,ORD-3043,Aarav Sharma,user3043@example.com,Laptop Stand,,2970.95,,,6,INR,Express
+orders_mar.csv,ORD-3044,Diya Kapoor,user3044@example.com,Desk Lamp,,6531.76,,,5,INR,Same-day
+orders_mar.csv,ORD-3045,Ishaan Joshi,user3045@example.com,Notebook A5,,7563.27,,,1,INR,Express
+orders_mar.csv,ORD-3046,Diya Kapoor,user3046@example.com,USB-C Cable,,7196.97,,,6,INR,Same-day
+orders_mar.csv,ORD-3047,Diya Kapoor,user3047@example.com,Wireless Mouse,,4260.6,,,7,INR,Same-day
+orders_mar.csv,ORD-3048,Aditya Rao,user3048@example.com,USB-C Cable,,2073.81,,,7,INR,Standard
+orders_mar.csv,ORD-3049,Saanvi Mehta,user3049@example.com,Laptop Stand,,2767.42,,,10,INR,Same-day
+orders_mar.csv,ORD-3050,Diya Kapoor,user3050@example.com,USB-C Cable,,4731.04,,,3,INR,Same-day
+orders_mar.csv,ORD-3051,Diya Kapoor,user3051@example.com,USB-C Cable,,5569.55,,,5,INR,Same-day
+orders_mar.csv,ORD-3052,Diya Kapoor,user3052@example.com,Notebook A5,,5317.61,,,3,INR,Same-day
+orders_mar.csv,ORD-3053,Diya Kapoor,user3053@example.com,Laptop Stand,,4546.25,,,2,INR,Same-day
+orders_mar.csv,ORD-3054,Aarav Sharma,user3054@example.com,USB-C Cable,,6747.28,,,6,INR,Standard
+orders_mar.csv,ORD-3055,Tara Banerjee,user3055@example.com,Wireless Mouse,,7064.03,,,6,INR,Express
+orders_mar.csv,ORD-3056,Saanvi Mehta,user3056@example.com,Laptop Stand,,6014.76,,,8,INR,Same-day
+orders_mar.csv,ORD-3057,Tara Banerjee,user3057@example.com,Laptop Stand,,6276.04,,,3,INR,Standard
+orders_mar.csv,ORD-3058,Diya Kapoor,user3058@example.com,USB-C Cable,,6146.09,,,1,INR,Same-day
+orders_mar.csv,ORD-3059,Aditya Rao,user3059@example.com,Laptop Stand,,4621.94,,,10,INR,Standard
+orders_mar.csv,ORD-3060,Aditya Rao,user3060@example.com,USB-C Cable,,5560.55,,,4,INR,Express
+orders_mar.csv,ORD-3061,Aarav Sharma,user3061@example.com,Notebook A5,,4117.13,,,3,INR,Same-day
+orders_mar.csv,ORD-3062,Saanvi Mehta,user3062@example.com,Laptop Stand,,6845.61,,,3,INR,Express
+orders_mar.csv,ORD-3063,Saanvi Mehta,user3063@example.com,USB-C Cable,,1706.43,,,3,INR,Standard
+orders_mar.csv,ORD-3064,Saanvi Mehta,user3064@example.com,Wireless Mouse,,7610.54,,,5,INR,Standard
+orders_mar.csv,ORD-3065,Tara Banerjee,user3065@example.com,USB-C Cable,,714.86,,,4,INR,Express
+orders_mar.csv,ORD-3066,Aditya Rao,user3066@example.com,Notebook A5,,6959.84,,,6,INR,Standard
+orders_mar.csv,ORD-3067,Saanvi Mehta,user3067@example.com,Notebook A5,,4940.85,,,1,INR,Express
+orders_mar.csv,ORD-3068,Tara Banerjee,user3068@example.com,Laptop Stand,,4968.74,,,7,INR,Same-day
+orders_mar.csv,ORD-3069,Aditya Rao,user3069@example.com,Desk Lamp,,4295.8,,,9,INR,Same-day
+orders_mar.csv,ORD-3070,Aarav Sharma,user3070@example.com,Desk Lamp,,3721.55,,,2,INR,Standard
+orders_mar.csv,ORD-3071,Diya Kapoor,user3071@example.com,Desk Lamp,,3284.77,,,9,INR,Same-day
+orders_mar.csv,ORD-3072,Aarav Sharma,user3072@example.com,Desk Lamp,,4224.79,,,7,INR,Same-day
+orders_mar.csv,ORD-3073,Aarav Sharma,user3073@example.com,USB-C Cable,,3627.52,,,5,INR,Express
+orders_mar.csv,ORD-3074,Ishaan Joshi,user3074@example.com,Notebook A5,,3494.21,,,3,INR,Same-day
+orders_mar.csv,ORD-3075,Aarav Sharma,user3075@example.com,Desk Lamp,,3814.92,,,3,INR,Same-day
+orders_mar.csv,ORD-3076,Saanvi Mehta,user3076@example.com,Wireless Mouse,,1081.74,,,9,INR,Same-day
+orders_mar.csv,ORD-3077,Tara Banerjee,user3077@example.com,Desk Lamp,,3264.92,,,3,INR,Express
+orders_mar.csv,ORD-3078,Saanvi Mehta,user3078@example.com,Wireless Mouse,,3737.71,,,3,INR,Same-day
+orders_mar.csv,ORD-3079,Diya Kapoor,user3079@example.com,Notebook A5,,2149.64,,,2,INR,Same-day
+orders_mar.csv,ORD-3080,Tara Banerjee,user3080@example.com,USB-C Cable,,910.29,,,2,INR,Same-day
+orders_mar.csv,ORD-3081,Saanvi Mehta,user3081@example.com,Laptop Stand,,4284.77,,,2,INR,Express
+orders_mar.csv,ORD-3082,Tara Banerjee,user3082@example.com,Desk Lamp,,7607.08,,,10,INR,Express
+orders_mar.csv,ORD-3083,Aditya Rao,user3083@example.com,Notebook A5,,6191.43,,,1,INR,Express
+orders_mar.csv,ORD-3084,Aditya Rao,user3084@example.com,USB-C Cable,,6975.78,,,3,INR,Standard
+orders_mar.csv,ORD-3085,Tara Banerjee,user3085@example.com,Wireless Mouse,,2601.89,,,7,INR,Same-day
+orders_mar.csv,ORD-3086,Saanvi Mehta,user3086@example.com,Laptop Stand,,1115.92,,,3,INR,Standard
+orders_mar.csv,ORD-3087,Diya Kapoor,user3087@example.com,Wireless Mouse,,6169.09,,,10,INR,Standard
+orders_mar.csv,ORD-3088,Saanvi Mehta,user3088@example.com,Notebook A5,,4438.31,,,8,INR,Standard
+orders_mar.csv,ORD-3089,Aditya Rao,user3089@example.com,Notebook A5,,1890.62,,,4,INR,Same-day
+orders_mar.csv,ORD-3090,Saanvi Mehta,user3090@example.com,Notebook A5,,3645.63,,,7,INR,Same-day
+orders_mar.csv,ORD-3091,Aditya Rao,user3091@example.com,Wireless Mouse,,7079.91,,,4,INR,Express
+orders_mar.csv,ORD-3092,Aditya Rao,user3092@example.com,Desk Lamp,,580.57,,,4,INR,Standard
+orders_mar.csv,ORD-3093,Aarav Sharma,user3093@example.com,Laptop Stand,,1332.92,,,1,INR,Standard
+orders_mar.csv,ORD-3094,Tara Banerjee,user3094@example.com,Desk Lamp,,2526.84,,,10,INR,Standard
+orders_mar.csv,ORD-3095,Aarav Sharma,user3095@example.com,Wireless Mouse,,7950.13,,,7,INR,Standard
+orders_mar.csv,ORD-3096,Tara Banerjee,user3096@example.com,Laptop Stand,,5354.21,,,10,INR,Same-day
+orders_mar.csv,ORD-3097,Aditya Rao,user3097@example.com,Desk Lamp,,1582.87,,,9,INR,Express
+orders_mar.csv,ORD-3098,Tara Banerjee,user3098@example.com,Desk Lamp,,7464.54,,,6,INR,Standard
+orders_mar.csv,ORD-3099,Ishaan Joshi,user3099@example.com,Laptop Stand,,7199.73,,,6,INR,Standard
+orders_mar.csv,ORD-3100,Saanvi Mehta,user3100@example.com,Desk Lamp,,2483.1,,,2,INR,Standard
+orders_mar.csv,ORD-3101,Aarav Sharma,user3101@example.com,Laptop Stand,,4310.01,,,6,INR,Same-day
+orders_mar.csv,ORD-3102,Diya Kapoor,user3102@example.com,USB-C Cable,,652.84,,,10,INR,Same-day
+orders_mar.csv,ORD-3103,Tara Banerjee,user3103@example.com,Desk Lamp,,3971.57,,,2,INR,Same-day
+orders_mar.csv,ORD-3104,Aditya Rao,user3104@example.com,Laptop Stand,,4947.99,,,7,INR,Express
+orders_mar.csv,ORD-3105,Ishaan Joshi,user3105@example.com,Desk Lamp,,7960.19,,,10,INR,Express
+orders_mar.csv,ORD-3106,Diya Kapoor,user3106@example.com,Desk Lamp,,4070.9,,,10,INR,Same-day
+orders_mar.csv,ORD-3107,Tara Banerjee,user3107@example.com,Notebook A5,,6501.25,,,8,INR,Same-day
+orders_mar.csv,ORD-3108,Diya Kapoor,user3108@example.com,Laptop Stand,,211.33,,,4,INR,Standard
+orders_mar.csv,ORD-3109,Saanvi Mehta,user3109@example.com,Wireless Mouse,,6435.6,,,4,INR,Express
+orders_mar.csv,ORD-3110,Saanvi Mehta,user3110@example.com,Wireless Mouse,,2926.27,,,6,INR,Same-day
+orders_mar.csv,ORD-3111,Diya Kapoor,user3111@example.com,Wireless Mouse,,5581.13,,,4,INR,Express
+orders_mar.csv,ORD-3112,Aarav Sharma,user3112@example.com,Laptop Stand,,4151.18,,,5,INR,Express
+orders_mar.csv,ORD-3113,Aarav Sharma,user3113@example.com,Wireless Mouse,,2861.62,,,6,INR,Same-day
+orders_mar.csv,ORD-3114,Aditya Rao,user3114@example.com,Desk Lamp,,6688.93,,,1,INR,Standard
+orders_mar.csv,ORD-3115,Ishaan Joshi,user3115@example.com,Laptop Stand,,7345.07,,,8,INR,Standard
+orders_mar.csv,ORD-3116,Tara Banerjee,user3116@example.com,USB-C Cable,,1411.01,,,8,INR,Express
+orders_mar.csv,ORD-3117,Aditya Rao,user3117@example.com,Laptop Stand,,6314.11,,,8,INR,Express
+orders_mar.csv,ORD-3118,Tara Banerjee,user3118@example.com,Wireless Mouse,,2533.88,,,9,INR,Same-day
+orders_mar.csv,ORD-3119,Tara Banerjee,user3119@example.com,Laptop Stand,,4378.91,,,9,INR,Standard
+orders_mar.csv,ORD-3120,Aditya Rao,user3120@example.com,Laptop Stand,,715.46,,,6,INR,Standard
+orders_mar.csv,ORD-3121,Ishaan Joshi,user3121@example.com,Wireless Mouse,,7871.23,,,6,INR,Same-day
+orders_mar.csv,ORD-3122,Aditya Rao,user3122@example.com,USB-C Cable,,4923.37,,,10,INR,Standard
+orders_mar.csv,ORD-3123,Aditya Rao,user3123@example.com,Wireless Mouse,,5700.08,,,5,INR,Express
+orders_mar.csv,ORD-3124,Tara Banerjee,user3124@example.com,Wireless Mouse,,3427.18,,,5,INR,Express
+orders_mar.csv,ORD-3125,Diya Kapoor,user3125@example.com,Laptop Stand,,6668.77,,,8,INR,Express
+orders_mar.csv,ORD-3126,Diya Kapoor,user3126@example.com,Desk Lamp,,1564.1,,,5,INR,Express
+orders_mar.csv,ORD-3127,Aarav Sharma,user3127@example.com,USB-C Cable,,3660.44,,,2,INR,Standard
+orders_mar.csv,ORD-3128,Saanvi Mehta,user3128@example.com,Desk Lamp,,1682.65,,,3,INR,Express
+orders_mar.csv,ORD-3129,Tara Banerjee,user3129@example.com,Desk Lamp,,6248.16,,,5,INR,Standard
+orders_mar.csv,ORD-3130,Aarav Sharma,user3130@example.com,Desk Lamp,,1799.46,,,3,INR,Standard
+orders_mar.csv,ORD-3131,Saanvi Mehta,user3131@example.com,Notebook A5,,1102.52,,,9,INR,Express
+orders_mar.csv,ORD-3132,Aarav Sharma,user3132@example.com,Desk Lamp,,2798.66,,,2,INR,Standard
+orders_mar.csv,ORD-3133,Aarav Sharma,user3133@example.com,Desk Lamp,,374.35,,,5,INR,Express
+orders_mar.csv,ORD-3134,Tara Banerjee,user3134@example.com,USB-C Cable,,1763.33,,,6,INR,Express
+orders_mar.csv,ORD-3135,Ishaan Joshi,user3135@example.com,Desk Lamp,,6226.74,,,6,INR,Same-day
+orders_mar.csv,ORD-3136,Aarav Sharma,user3136@example.com,Laptop Stand,,1427.47,,,3,INR,Standard
+orders_mar.csv,ORD-3137,Aarav Sharma,user3137@example.com,Desk Lamp,,4208.67,,,9,INR,Standard
+orders_mar.csv,ORD-3138,Aditya Rao,user3138@example.com,Laptop Stand,,2683.18,,,9,INR,Standard
+orders_mar.csv,ORD-3139,Tara Banerjee,user3139@example.com,Laptop Stand,,2108.64,,,10,INR,Standard
+orders_mar.csv,ORD-3140,Ishaan Joshi,user3140@example.com,Desk Lamp,,4415.5,,,6,INR,Standard
+orders_mar.csv,ORD-3141,Diya Kapoor,user3141@example.com,Wireless Mouse,,7244.68,,,8,INR,Standard
+orders_mar.csv,ORD-3142,Aarav Sharma,user3142@example.com,Notebook A5,,870.73,,,1,INR,Express
+orders_mar.csv,ORD-3143,Diya Kapoor,user3143@example.com,Desk Lamp,,5108.87,,,10,INR,Same-day
+orders_mar.csv,ORD-3144,Tara Banerjee,user3144@example.com,Notebook A5,,2972.87,,,10,INR,Express
+orders_mar.csv,ORD-3145,Diya Kapoor,user3145@example.com,Desk Lamp,,7793.72,,,2,INR,Express
+orders_mar.csv,ORD-3146,Aditya Rao,user3146@example.com,USB-C Cable,,6539.24,,,2,INR,Same-day
+orders_mar.csv,ORD-3147,Saanvi Mehta,user3147@example.com,Wireless Mouse,,2620.06,,,8,INR,Same-day
+orders_mar.csv,ORD-3148,Tara Banerjee,user3148@example.com,Notebook A5,,2006.21,,,8,INR,Standard
+orders_mar.csv,ORD-3149,Diya Kapoor,user3149@example.com,Desk Lamp,,7319.32,,,5,INR,Express
+orders_mar.csv,ORD-3150,Diya Kapoor,user3150@example.com,Laptop Stand,,3734.61,,,6,INR,Standard
+orders_mar.csv,ORD-3151,Aarav Sharma,user3151@example.com,Notebook A5,,2940.24,,,2,INR,Express
+orders_mar.csv,ORD-3152,Diya Kapoor,user3152@example.com,Laptop Stand,,4913.63,,,6,INR,Standard
+orders_mar.csv,ORD-3153,Aditya Rao,user3153@example.com,Wireless Mouse,,6575.91,,,7,INR,Standard
+orders_mar.csv,ORD-3154,Ishaan Joshi,user3154@example.com,Desk Lamp,,6379.96,,,2,INR,Same-day
+orders_mar.csv,ORD-3155,Saanvi Mehta,user3155@example.com,Notebook A5,,3423.85,,,10,INR,Same-day
+orders_mar.csv,ORD-3156,Diya Kapoor,user3156@example.com,Desk Lamp,,7795.36,,,3,INR,Express
+orders_mar.csv,ORD-3157,Aarav Sharma,user3157@example.com,Laptop Stand,,6547.54,,,4,INR,Same-day
+orders_mar.csv,ORD-3158,Saanvi Mehta,user3158@example.com,Notebook A5,,6340.15,,,10,INR,Same-day
+orders_mar.csv,ORD-3159,Tara Banerjee,user3159@example.com,USB-C Cable,,5367.38,,,3,INR,Standard
+orders_mar.csv,ORD-3160,Tara Banerjee,user3160@example.com,Desk Lamp,,1090.72,,,8,INR,Same-day
+orders_mar.csv,ORD-3161,Saanvi Mehta,user3161@example.com,Laptop Stand,,960.7,,,9,INR,Express
+orders_mar.csv,ORD-3162,Diya Kapoor,user3162@example.com,Laptop Stand,,741.94,,,7,INR,Standard
+orders_mar.csv,ORD-3163,Tara Banerjee,user3163@example.com,Desk Lamp,,2752.78,,,7,INR,Same-day
+orders_mar.csv,ORD-3164,Tara Banerjee,user3164@example.com,Wireless Mouse,,1896.37,,,2,INR,Standard
+orders_mar.csv,ORD-3165,Aditya Rao,user3165@example.com,Wireless Mouse,,5353.87,,,3,INR,Express
+orders_mar.csv,ORD-3166,Aditya Rao,user3166@example.com,Laptop Stand,,5000.46,,,7,INR,Express
+orders_mar.csv,ORD-3167,Diya Kapoor,user3167@example.com,USB-C Cable,,2536.94,,,6,INR,Same-day
+orders_mar.csv,ORD-3168,Ishaan Joshi,user3168@example.com,Notebook A5,,7923.26,,,6,INR,Same-day
+orders_mar.csv,ORD-3169,Aarav Sharma,user3169@example.com,Desk Lamp,,3351.74,,,9,INR,Standard
+orders_mar.csv,ORD-3170,Ishaan Joshi,user3170@example.com,Wireless Mouse,,7227.39,,,6,INR,Standard
+orders_mar.csv,ORD-3171,Aarav Sharma,user3171@example.com,Desk Lamp,,1054.65,,,6,INR,Express
+orders_mar.csv,ORD-3172,Aarav Sharma,user3172@example.com,USB-C Cable,,5676.33,,,7,INR,Express
+orders_mar.csv,ORD-3173,Tara Banerjee,user3173@example.com,Laptop Stand,,3366.05,,,7,INR,Express
+orders_mar.csv,ORD-3174,Aditya Rao,user3174@example.com,USB-C Cable,,3903.0,,,3,INR,Standard
+orders_mar.csv,ORD-3175,Aditya Rao,user3175@example.com,Notebook A5,,6750.71,,,6,INR,Standard
+orders_mar.csv,ORD-3176,Ishaan Joshi,user3176@example.com,USB-C Cable,,289.5,,,3,INR,Same-day
+orders_mar.csv,ORD-3177,Aarav Sharma,user3177@example.com,USB-C Cable,,5330.83,,,8,INR,Standard
+orders_mar.csv,ORD-3178,Aarav Sharma,user3178@example.com,USB-C Cable,,6908.19,,,7,INR,Same-day
+orders_mar.csv,ORD-3179,Aditya Rao,user3179@example.com,Notebook A5,,1601.42,,,10,INR,Same-day
+orders_mar.csv,ORD-3180,Saanvi Mehta,user3180@example.com,Desk Lamp,,3199.77,,,8,INR,Standard
+orders_mar.csv,ORD-3181,Diya Kapoor,user3181@example.com,Notebook A5,,256.95,,,10,INR,Express
+orders_mar.csv,ORD-3182,Tara Banerjee,user3182@example.com,USB-C Cable,,2299.15,,,9,INR,Same-day
+orders_mar.csv,ORD-3183,Aditya Rao,user3183@example.com,Laptop Stand,,7829.22,,,1,INR,Same-day
+orders_mar.csv,ORD-3184,Saanvi Mehta,user3184@example.com,Laptop Stand,,4725.1,,,2,INR,Same-day
+orders_mar.csv,ORD-3185,Aarav Sharma,user3185@example.com,USB-C Cable,,7870.92,,,9,INR,Express
+orders_mar.csv,ORD-3186,Saanvi Mehta,user3186@example.com,Desk Lamp,,4281.18,,,2,INR,Same-day
+orders_mar.csv,ORD-3187,Aarav Sharma,user3187@example.com,USB-C Cable,,5118.17,,,8,INR,Same-day
+orders_mar.csv,ORD-3188,Tara Banerjee,user3188@example.com,Wireless Mouse,,6424.17,,,9,INR,Express
+orders_mar.csv,ORD-3189,Aditya Rao,user3189@example.com,Wireless Mouse,,4372.26,,,6,INR,Standard
+orders_mar.csv,ORD-3190,Saanvi Mehta,user3190@example.com,Notebook A5,,7266.23,,,9,INR,Same-day
+orders_mar.csv,ORD-3191,Tara Banerjee,user3191@example.com,Laptop Stand,,2951.73,,,7,INR,Express
+orders_mar.csv,ORD-3192,Ishaan Joshi,user3192@example.com,USB-C Cable,,5620.4,,,1,INR,Same-day
+orders_mar.csv,ORD-3193,Tara Banerjee,user3193@example.com,Laptop Stand,,2230.46,,,10,INR,Same-day
+orders_mar.csv,ORD-3194,Saanvi Mehta,user3194@example.com,Desk Lamp,,4667.31,,,3,INR,Same-day
+orders_mar.csv,ORD-3195,Ishaan Joshi,user3195@example.com,Desk Lamp,,2436.16,,,1,INR,Standard
+orders_mar.csv,ORD-3196,Diya Kapoor,user3196@example.com,Desk Lamp,,6840.27,,,2,INR,Express
+orders_mar.csv,ORD-3197,Ishaan Joshi,user3197@example.com,USB-C Cable,,2390.58,,,10,INR,Express
+orders_mar.csv,ORD-3198,Aarav Sharma,user3198@example.com,Wireless Mouse,,1560.99,,,10,INR,Same-day
+orders_mar.csv,ORD-3199,Tara Banerjee,user3199@example.com,USB-C Cable,,3083.18,,,8,INR,Standard
+orders_mar.csv,ORD-3200,Ishaan Joshi,user3200@example.com,USB-C Cable,,1609.31,,,8,INR,Same-day
+orders_mar.csv,ORD-3201,Aarav Sharma,user3201@example.com,Laptop Stand,,7744.3,,,2,INR,Same-day
+orders_mar.csv,ORD-3202,Diya Kapoor,user3202@example.com,Notebook A5,,6207.87,,,7,INR,Standard
+orders_mar.csv,ORD-3203,Tara Banerjee,user3203@example.com,Notebook A5,,1843.68,,,3,INR,Same-day
+orders_mar.csv,ORD-3204,Ishaan Joshi,user3204@example.com,Wireless Mouse,,6091.77,,,5,INR,Standard
+orders_mar.csv,ORD-3205,Aarav Sharma,user3205@example.com,USB-C Cable,,3309.21,,,8,INR,Express
+orders_mar.csv,ORD-3206,Saanvi Mehta,user3206@example.com,Desk Lamp,,3161.45,,,4,INR,Same-day
+orders_mar.csv,ORD-3207,Saanvi Mehta,user3207@example.com,Notebook A5,,1331.17,,,5,INR,Express
+orders_mar.csv,ORD-3208,Aarav Sharma,user3208@example.com,Laptop Stand,,3178.63,,,8,INR,Express
+orders_mar.csv,ORD-3209,Aditya Rao,user3209@example.com,Wireless Mouse,,7357.15,,,2,INR,Same-day
+orders_mar.csv,ORD-3210,Ishaan Joshi,user3210@example.com,Notebook A5,,7359.73,,,10,INR,Express
+orders_mar.csv,ORD-3211,Ishaan Joshi,user3211@example.com,Laptop Stand,,6457.07,,,5,INR,Express
+orders_mar.csv,ORD-3212,Tara Banerjee,user3212@example.com,Desk Lamp,,3795.65,,,7,INR,Same-day
+orders_mar.csv,ORD-3213,Tara Banerjee,user3213@example.com,USB-C Cable,,6208.88,,,10,INR,Same-day
+orders_mar.csv,ORD-3214,Ishaan Joshi,user3214@example.com,USB-C Cable,,4470.38,,,6,INR,Same-day
+orders_mar.csv,ORD-3215,Aarav Sharma,user3215@example.com,Wireless Mouse,,3406.74,,,1,INR,Same-day
+orders_mar.csv,ORD-3216,Aarav Sharma,user3216@example.com,Notebook A5,,1910.45,,,6,INR,Express
+orders_mar.csv,ORD-3217,Ishaan Joshi,user3217@example.com,USB-C Cable,,383.86,,,1,INR,Standard
+orders_mar.csv,ORD-3218,Aarav Sharma,user3218@example.com,Desk Lamp,,7612.81,,,4,INR,Same-day
+orders_mar.csv,ORD-3219,Aarav Sharma,user3219@example.com,Wireless Mouse,,6879.24,,,2,INR,Standard
+orders_mar.csv,ORD-3220,Saanvi Mehta,user3220@example.com,Desk Lamp,,7187.81,,,3,INR,Same-day
+orders_mar.csv,ORD-3221,Diya Kapoor,user3221@example.com,Laptop Stand,,3841.25,,,5,INR,Standard
+orders_mar.csv,ORD-3222,Tara Banerjee,user3222@example.com,Notebook A5,,6200.0,,,5,INR,Same-day
+orders_mar.csv,ORD-3223,Tara Banerjee,user3223@example.com,Laptop Stand,,1462.34,,,5,INR,Standard
+orders_mar.csv,ORD-3224,Ishaan Joshi,user3224@example.com,Wireless Mouse,,3230.01,,,7,INR,Standard
+orders_mar.csv,ORD-3225,Ishaan Joshi,user3225@example.com,Laptop Stand,,3635.48,,,3,INR,Express
+orders_mar.csv,ORD-3226,Diya Kapoor,user3226@example.com,Desk Lamp,,1590.85,,,7,INR,Express
+orders_mar.csv,ORD-3227,Aarav Sharma,user3227@example.com,USB-C Cable,,6194.92,,,9,INR,Standard
+orders_mar.csv,ORD-3228,Aditya Rao,user3228@example.com,Wireless Mouse,,5779.12,,,8,INR,Standard
+orders_mar.csv,ORD-3229,Aarav Sharma,user3229@example.com,Wireless Mouse,,4655.49,,,2,INR,Express
+orders_mar.csv,ORD-3230,Saanvi Mehta,user3230@example.com,Wireless Mouse,,1360.06,,,8,INR,Same-day
+orders_mar.csv,ORD-3231,Aarav Sharma,user3231@example.com,Wireless Mouse,,2277.2,,,7,INR,Same-day
+orders_mar.csv,ORD-3232,Ishaan Joshi,user3232@example.com,Notebook A5,,227.89,,,10,INR,Same-day
+orders_mar.csv,ORD-3233,Saanvi Mehta,user3233@example.com,Notebook A5,,3349.52,,,7,INR,Same-day
+orders_mar.csv,ORD-3234,Aarav Sharma,user3234@example.com,Desk Lamp,,224.8,,,4,INR,Same-day
+orders_mar.csv,ORD-3235,Saanvi Mehta,user3235@example.com,Wireless Mouse,,4374.37,,,10,INR,Express
+orders_mar.csv,ORD-3236,Ishaan Joshi,user3236@example.com,Laptop Stand,,629.52,,,7,INR,Same-day
+orders_mar.csv,ORD-3237,Aarav Sharma,user3237@example.com,Laptop Stand,,6855.07,,,9,INR,Express
+orders_mar.csv,ORD-3238,Aarav Sharma,user3238@example.com,Notebook A5,,5251.78,,,5,INR,Standard
+orders_mar.csv,ORD-3239,Aditya Rao,user3239@example.com,Wireless Mouse,,5352.73,,,7,INR,Express
+orders_mar.csv,ORD-3240,Tara Banerjee,user3240@example.com,Notebook A5,,5117.81,,,2,INR,Express
+orders_mar.csv,ORD-3241,Saanvi Mehta,user3241@example.com,Wireless Mouse,,5934.53,,,8,INR,Standard
+orders_mar.csv,ORD-3242,Aarav Sharma,user3242@example.com,USB-C Cable,,5812.96,,,1,INR,Same-day
+orders_mar.csv,ORD-3243,Diya Kapoor,user3243@example.com,Notebook A5,,690.34,,,7,INR,Same-day
+orders_mar.csv,ORD-3244,Tara Banerjee,user3244@example.com,Laptop Stand,,4363.73,,,8,INR,Express
+orders_mar.csv,ORD-3245,Aarav Sharma,user3245@example.com,Wireless Mouse,,636.22,,,6,INR,Same-day
+orders_mar.csv,ORD-3246,Aarav Sharma,user3246@example.com,Notebook A5,,1850.09,,,2,INR,Same-day
+orders_mar.csv,ORD-3247,Tara Banerjee,user3247@example.com,Desk Lamp,,7531.7,,,8,INR,Same-day
+orders_mar.csv,ORD-3248,Diya Kapoor,user3248@example.com,Desk Lamp,,7412.56,,,4,INR,Standard
+orders_mar.csv,ORD-3249,Tara Banerjee,user3249@example.com,USB-C Cable,,5298.89,,,8,INR,Express
+orders_mar.csv,ORD-3250,Aditya Rao,user3250@example.com,Wireless Mouse,,5669.12,,,4,INR,Standard
+orders_mar.csv,ORD-3251,Aarav Sharma,user3251@example.com,USB-C Cable,,7255.37,,,1,INR,Standard
+orders_mar.csv,ORD-3252,Saanvi Mehta,user3252@example.com,Desk Lamp,,6714.75,,,3,INR,Standard
+orders_mar.csv,ORD-3253,Aarav Sharma,user3253@example.com,Wireless Mouse,,4839.82,,,8,INR,Same-day
+orders_mar.csv,ORD-3254,Diya Kapoor,user3254@example.com,Wireless Mouse,,3523.45,,,4,INR,Same-day
+orders_mar.csv,ORD-3255,Tara Banerjee,user3255@example.com,Notebook A5,,1141.26,,,6,INR,Same-day
+orders_mar.csv,ORD-3256,Aditya Rao,user3256@example.com,Desk Lamp,,2707.4,,,3,INR,Standard
+orders_mar.csv,ORD-3257,Aarav Sharma,user3257@example.com,Desk Lamp,,2815.93,,,3,INR,Standard
+orders_mar.csv,ORD-3258,Ishaan Joshi,user3258@example.com,USB-C Cable,,1509.8,,,7,INR,Express
+orders_mar.csv,ORD-3259,Aditya Rao,user3259@example.com,USB-C Cable,,2099.43,,,8,INR,Same-day
+orders_mar.csv,ORD-3260,Aarav Sharma,user3260@example.com,USB-C Cable,,6369.21,,,2,INR,Same-day
+orders_mar.csv,ORD-3261,Aditya Rao,user3261@example.com,Notebook A5,,320.92,,,3,INR,Express
+orders_mar.csv,ORD-3262,Aarav Sharma,user3262@example.com,Wireless Mouse,,1598.42,,,1,INR,Standard
+orders_mar.csv,ORD-3263,Tara Banerjee,user3263@example.com,Desk Lamp,,3445.53,,,5,INR,Express
+orders_mar.csv,ORD-3264,Tara Banerjee,user3264@example.com,USB-C Cable,,1315.09,,,4,INR,Express
+orders_mar.csv,ORD-3265,Aditya Rao,user3265@example.com,Notebook A5,,2065.18,,,7,INR,Standard
+orders_mar.csv,ORD-3266,Aditya Rao,user3266@example.com,Wireless Mouse,,1603.0,,,10,INR,Express
+orders_mar.csv,ORD-3267,Aditya Rao,user3267@example.com,Wireless Mouse,,2912.26,,,5,INR,Standard
+orders_mar.csv,ORD-3268,Aditya Rao,user3268@example.com,USB-C Cable,,1115.56,,,4,INR,Same-day
+orders_mar.csv,ORD-3269,Aarav Sharma,user3269@example.com,Desk Lamp,,6928.3,,,6,INR,Same-day
+orders_mar.csv,ORD-3270,Aditya Rao,user3270@example.com,USB-C Cable,,6207.58,,,8,INR,Same-day
+orders_mar.csv,ORD-3271,Diya Kapoor,user3271@example.com,Laptop Stand,,1710.01,,,1,INR,Standard
+orders_mar.csv,ORD-3272,Tara Banerjee,user3272@example.com,Notebook A5,,1574.33,,,8,INR,Same-day
+orders_mar.csv,ORD-3273,Aarav Sharma,user3273@example.com,Wireless Mouse,,2422.5,,,6,INR,Express
+orders_mar.csv,ORD-3274,Ishaan Joshi,user3274@example.com,Laptop Stand,,6479.2,,,10,INR,Express
+orders_mar.csv,ORD-3275,Aarav Sharma,user3275@example.com,Wireless Mouse,,7412.92,,,1,INR,Standard
+orders_mar.csv,ORD-3276,Diya Kapoor,user3276@example.com,Wireless Mouse,,4215.25,,,8,INR,Standard
+orders_mar.csv,ORD-3277,Diya Kapoor,user3277@example.com,Notebook A5,,4721.14,,,10,INR,Express
+orders_mar.csv,ORD-3278,Diya Kapoor,user3278@example.com,Laptop Stand,,6275.01,,,4,INR,Express
+orders_mar.csv,ORD-3279,Diya Kapoor,user3279@example.com,Wireless Mouse,,5953.43,,,4,INR,Standard
+orders_mar.csv,ORD-3280,Saanvi Mehta,user3280@example.com,USB-C Cable,,3872.72,,,2,INR,Express
+orders_mar.csv,ORD-3281,Aarav Sharma,user3281@example.com,Notebook A5,,1885.09,,,3,INR,Same-day
+orders_mar.csv,ORD-3282,Saanvi Mehta,user3282@example.com,USB-C Cable,,3112.18,,,7,INR,Express
+orders_mar.csv,ORD-3283,Tara Banerjee,user3283@example.com,USB-C Cable,,7808.34,,,6,INR,Standard
+orders_mar.csv,ORD-3284,Ishaan Joshi,user3284@example.com,USB-C Cable,,5598.24,,,1,INR,Standard
+orders_mar.csv,ORD-3285,Ishaan Joshi,user3285@example.com,USB-C Cable,,6841.88,,,2,INR,Express
+orders_mar.csv,ORD-3286,Saanvi Mehta,user3286@example.com,USB-C Cable,,1913.86,,,6,INR,Express
+orders_mar.csv,ORD-3287,Aditya Rao,user3287@example.com,USB-C Cable,,7262.51,,,10,INR,Same-day
+orders_mar.csv,ORD-3288,Aditya Rao,user3288@example.com,USB-C Cable,,3410.23,,,2,INR,Same-day
+orders_mar.csv,ORD-3289,Saanvi Mehta,user3289@example.com,USB-C Cable,,3892.21,,,10,INR,Express
+orders_mar.csv,ORD-3290,Ishaan Joshi,user3290@example.com,Wireless Mouse,,5941.2,,,7,INR,Standard
+orders_mar.csv,ORD-3291,Diya Kapoor,user3291@example.com,Laptop Stand,,4718.84,,,7,INR,Same-day
+orders_mar.csv,ORD-3292,Diya Kapoor,user3292@example.com,Desk Lamp,,3457.62,,,1,INR,Standard
+orders_mar.csv,ORD-3293,Aarav Sharma,user3293@example.com,Notebook A5,,461.24,,,9,INR,Same-day
+orders_mar.csv,ORD-3294,Saanvi Mehta,user3294@example.com,Notebook A5,,3728.04,,,2,INR,Standard
+orders_mar.csv,ORD-3295,Aarav Sharma,user3295@example.com,Desk Lamp,,5605.65,,,1,INR,Express
+orders_mar.csv,ORD-3296,Diya Kapoor,user3296@example.com,USB-C Cable,,2506.17,,,6,INR,Same-day
+orders_mar.csv,ORD-3297,Aarav Sharma,user3297@example.com,Wireless Mouse,,5417.48,,,8,INR,Standard
+orders_mar.csv,ORD-3298,Tara Banerjee,user3298@example.com,Notebook A5,,6027.84,,,10,INR,Standard
+orders_mar.csv,ORD-3299,Saanvi Mehta,user3299@example.com,Notebook A5,,7017.75,,,3,INR,Express
+orders_mar.csv,ORD-3300,Diya Kapoor,user3300@example.com,Laptop Stand,,5689.44,,,8,INR,Standard
+orders_mar.csv,ORD-3301,Tara Banerjee,user3301@example.com,Wireless Mouse,,7167.79,,,7,INR,Express
+orders_mar.csv,ORD-3302,Aditya Rao,user3302@example.com,Wireless Mouse,,3521.04,,,5,INR,Express
+orders_mar.csv,ORD-3303,Tara Banerjee,user3303@example.com,Desk Lamp,,4685.79,,,9,INR,Standard
+orders_mar.csv,ORD-3304,Tara Banerjee,user3304@example.com,Wireless Mouse,,7069.61,,,10,INR,Same-day
+orders_mar.csv,ORD-3305,Aarav Sharma,user3305@example.com,Desk Lamp,,7125.23,,,6,INR,Standard
+orders_mar.csv,ORD-3306,Saanvi Mehta,user3306@example.com,Laptop Stand,,5028.24,,,8,INR,Express
+orders_mar.csv,ORD-3307,Ishaan Joshi,user3307@example.com,USB-C Cable,,5697.01,,,9,INR,Same-day
+orders_mar.csv,ORD-3308,Tara Banerjee,user3308@example.com,USB-C Cable,,7852.76,,,3,INR,Standard
+orders_mar.csv,ORD-3309,Aditya Rao,user3309@example.com,Wireless Mouse,,5950.56,,,8,INR,Same-day
+orders_mar.csv,ORD-3310,Tara Banerjee,user3310@example.com,USB-C Cable,,2698.62,,,4,INR,Express
+orders_mar.csv,ORD-3311,Aditya Rao,user3311@example.com,Notebook A5,,623.79,,,5,INR,Express
+orders_mar.csv,ORD-3312,Ishaan Joshi,user3312@example.com,Notebook A5,,4110.31,,,8,INR,Standard
+orders_mar.csv,ORD-3313,Saanvi Mehta,user3313@example.com,Desk Lamp,,7214.72,,,9,INR,Express
+orders_mar.csv,ORD-3314,Aditya Rao,user3314@example.com,Laptop Stand,,1668.16,,,2,INR,Express
+orders_mar.csv,ORD-3315,Aarav Sharma,user3315@example.com,Wireless Mouse,,7202.98,,,7,INR,Express
+orders_mar.csv,ORD-3316,Aarav Sharma,user3316@example.com,Wireless Mouse,,2351.35,,,3,INR,Same-day
+orders_mar.csv,ORD-3317,Diya Kapoor,user3317@example.com,Notebook A5,,7023.95,,,3,INR,Same-day
+orders_mar.csv,ORD-3318,Tara Banerjee,user3318@example.com,Wireless Mouse,,3447.99,,,5,INR,Same-day
+orders_mar.csv,ORD-3319,Aditya Rao,user3319@example.com,USB-C Cable,,2903.26,,,8,INR,Express
+orders_mar.csv,ORD-3320,Tara Banerjee,user3320@example.com,Wireless Mouse,,1673.67,,,5,INR,Standard
+orders_mar.csv,ORD-3321,Diya Kapoor,user3321@example.com,Desk Lamp,,3410.2,,,6,INR,Express
+orders_mar.csv,ORD-3322,Tara Banerjee,user3322@example.com,Laptop Stand,,4827.19,,,8,INR,Same-day
+orders_mar.csv,ORD-3323,Aditya Rao,user3323@example.com,Desk Lamp,,3771.46,,,8,INR,Same-day
+orders_mar.csv,ORD-3324,Diya Kapoor,user3324@example.com,Laptop Stand,,6355.29,,,3,INR,Standard
+orders_mar.csv,ORD-3325,Saanvi Mehta,user3325@example.com,Laptop Stand,,6203.05,,,5,INR,Standard
+orders_mar.csv,ORD-3326,Diya Kapoor,user3326@example.com,Laptop Stand,,3755.23,,,5,INR,Standard
+orders_mar.csv,ORD-3327,Aditya Rao,user3327@example.com,USB-C Cable,,2423.92,,,9,INR,Standard
+orders_mar.csv,ORD-3328,Tara Banerjee,user3328@example.com,USB-C Cable,,2054.66,,,3,INR,Standard
+orders_mar.csv,ORD-3329,Ishaan Joshi,user3329@example.com,Desk Lamp,,3637.93,,,3,INR,Express
+orders_mar.csv,ORD-3330,Diya Kapoor,user3330@example.com,USB-C Cable,,5714.65,,,9,INR,Same-day
+orders_mar.csv,ORD-3331,Ishaan Joshi,user3331@example.com,Laptop Stand,,3107.74,,,3,INR,Same-day
+orders_mar.csv,ORD-3332,Diya Kapoor,user3332@example.com,Desk Lamp,,1146.62,,,5,INR,Standard
+orders_mar.csv,ORD-3333,Saanvi Mehta,user3333@example.com,Notebook A5,,7591.75,,,3,INR,Express
+orders_mar.csv,ORD-3334,Diya Kapoor,user3334@example.com,Wireless Mouse,,7808.69,,,9,INR,Express
+orders_mar.csv,ORD-3335,Tara Banerjee,user3335@example.com,Laptop Stand,,7187.62,,,8,INR,Same-day
+orders_mar.csv,ORD-3336,Tara Banerjee,user3336@example.com,USB-C Cable,,5881.64,,,10,INR,Express
+orders_mar.csv,ORD-3337,Ishaan Joshi,user3337@example.com,Wireless Mouse,,7220.36,,,8,INR,Standard
+orders_mar.csv,ORD-3338,Tara Banerjee,user3338@example.com,Desk Lamp,,2602.04,,,2,INR,Express
+orders_mar.csv,ORD-3339,Aditya Rao,user3339@example.com,USB-C Cable,,2986.67,,,8,INR,Express
+orders_mar.csv,ORD-3340,Aarav Sharma,user3340@example.com,Desk Lamp,,4749.77,,,4,INR,Standard
+orders_mar.csv,ORD-3341,Ishaan Joshi,user3341@example.com,USB-C Cable,,851.0,,,1,INR,Express
+orders_mar.csv,ORD-3342,Tara Banerjee,user3342@example.com,Wireless Mouse,,3275.5,,,9,INR,Express
+orders_mar.csv,ORD-3343,Ishaan Joshi,user3343@example.com,Desk Lamp,,4189.14,,,10,INR,Standard
+orders_mar.csv,ORD-3344,Tara Banerjee,user3344@example.com,Laptop Stand,,1352.98,,,7,INR,Express
+orders_mar.csv,ORD-3345,Ishaan Joshi,user3345@example.com,Notebook A5,,294.09,,,6,INR,Express
+orders_mar.csv,ORD-3346,Ishaan Joshi,user3346@example.com,Laptop Stand,,7018.55,,,8,INR,Standard
+orders_mar.csv,ORD-3347,Diya Kapoor,user3347@example.com,Notebook A5,,6467.75,,,7,INR,Express
+orders_mar.csv,ORD-3348,Diya Kapoor,user3348@example.com,Notebook A5,,1287.63,,,7,INR,Same-day
+orders_mar.csv,ORD-3349,Aditya Rao,user3349@example.com,Wireless Mouse,,1819.71,,,3,INR,Express
+orders_mar.csv,ORD-3350,Aditya Rao,user3350@example.com,Laptop Stand,,7477.59,,,2,INR,Same-day
+orders_mar.csv,ORD-3351,Saanvi Mehta,user3351@example.com,Wireless Mouse,,3392.79,,,1,INR,Express
+orders_mar.csv,ORD-3352,Saanvi Mehta,user3352@example.com,USB-C Cable,,3803.54,,,9,INR,Same-day
+orders_mar.csv,ORD-3353,Diya Kapoor,user3353@example.com,USB-C Cable,,6690.81,,,3,INR,Express
+orders_mar.csv,ORD-3354,Aditya Rao,user3354@example.com,Notebook A5,,6616.83,,,1,INR,Express
+orders_mar.csv,ORD-3355,Aditya Rao,user3355@example.com,Laptop Stand,,4561.39,,,8,INR,Express
+orders_mar.csv,ORD-3356,Diya Kapoor,user3356@example.com,Wireless Mouse,,1400.39,,,1,INR,Express
+orders_mar.csv,ORD-3357,Tara Banerjee,user3357@example.com,Notebook A5,,5298.74,,,2,INR,Express
+orders_mar.csv,ORD-3358,Saanvi Mehta,user3358@example.com,USB-C Cable,,7271.99,,,8,INR,Same-day
+orders_mar.csv,ORD-3359,Diya Kapoor,user3359@example.com,Wireless Mouse,,6163.8,,,2,INR,Express
+orders_mar.csv,ORD-3360,Aarav Sharma,user3360@example.com,Desk Lamp,,4731.31,,,6,INR,Same-day
+orders_mar.csv,ORD-3361,Saanvi Mehta,user3361@example.com,Laptop Stand,,7798.22,,,8,INR,Standard
+orders_mar.csv,ORD-3362,Ishaan Joshi,user3362@example.com,Desk Lamp,,335.85,,,10,INR,Express
+orders_mar.csv,ORD-3363,Diya Kapoor,user3363@example.com,Desk Lamp,,1338.87,,,1,INR,Express
+orders_mar.csv,ORD-3364,Tara Banerjee,user3364@example.com,USB-C Cable,,1472.81,,,6,INR,Express
+orders_mar.csv,ORD-3365,Ishaan Joshi,user3365@example.com,Notebook A5,,578.98,,,6,INR,Express
+orders_mar.csv,ORD-3366,Aditya Rao,user3366@example.com,Wireless Mouse,,1710.76,,,9,INR,Same-day
+orders_mar.csv,ORD-3367,Diya Kapoor,user3367@example.com,Wireless Mouse,,6069.5,,,10,INR,Same-day
+orders_mar.csv,ORD-3368,Ishaan Joshi,user3368@example.com,Laptop Stand,,2316.38,,,5,INR,Same-day
+orders_mar.csv,ORD-3369,Tara Banerjee,user3369@example.com,Laptop Stand,,4367.48,,,2,INR,Express
+orders_mar.csv,ORD-3370,Diya Kapoor,user3370@example.com,Wireless Mouse,,4240.73,,,3,INR,Express
+orders_mar.csv,ORD-3371,Saanvi Mehta,user3371@example.com,Notebook A5,,7382.08,,,6,INR,Standard
+orders_mar.csv,ORD-3372,Aarav Sharma,user3372@example.com,USB-C Cable,,4125.39,,,3,INR,Standard
+orders_mar.csv,ORD-3373,Aditya Rao,user3373@example.com,Desk Lamp,,6798.34,,,9,INR,Same-day
+orders_mar.csv,ORD-3374,Aditya Rao,user3374@example.com,Wireless Mouse,,3790.83,,,7,INR,Standard
+orders_mar.csv,ORD-3375,Aarav Sharma,user3375@example.com,USB-C Cable,,3939.24,,,1,INR,Express
+orders_mar.csv,ORD-3376,Tara Banerjee,user3376@example.com,Laptop Stand,,6571.9,,,3,INR,Same-day
+orders_mar.csv,ORD-3377,Aditya Rao,user3377@example.com,Laptop Stand,,5736.18,,,3,INR,Standard
+orders_mar.csv,ORD-3378,Tara Banerjee,user3378@example.com,Wireless Mouse,,1202.97,,,4,INR,Same-day
+orders_mar.csv,ORD-3379,Diya Kapoor,user3379@example.com,USB-C Cable,,1176.68,,,5,INR,Standard
+orders_mar.csv,ORD-3380,Aarav Sharma,user3380@example.com,Notebook A5,,805.34,,,2,INR,Express

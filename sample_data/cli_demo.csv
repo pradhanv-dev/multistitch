@@ -1,0 +1,7 @@
+﻿Source file,customer_name,email,amount
+customers_q1.csv,Alice,alice@example.com,1500
+customers_q1.csv,Bob,bob@example.com,2200
+customers_q1.csv,Charlie,charlie@example.com,800
+customers_q2.csv,Dan,dan@example.com,1800
+customers_q2.csv,Eve,eve@example.com,3100
+customers_q2.csv,Frank,frank@example.com,950
