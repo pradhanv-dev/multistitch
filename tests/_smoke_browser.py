@@ -34,7 +34,7 @@ async def main():
         await page.goto(DEMO_URL, wait_until="networkidle")
         title = await page.title()
         print(f"[OK] Page loaded, title: {title!r}")
-        assert "csvmerge" in title
+        assert "multistitch" in title
 
         # 2. Upload the two real fixtures (q1 has "Customer Name", q2 has "name")
         q1 = FIX / "customers_q1.csv"

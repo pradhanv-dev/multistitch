@@ -15,7 +15,7 @@ from playwright.async_api import async_playwright
 
 
 DEMO_URL = "http://localhost:8765/index.html"
-SAMPLE = Path(r"C:/Users/Offline/csvmerge/sample_data")
+SAMPLE = Path(r"C:/Users/Offline/multistitch/sample_data")
 
 
 async def main():
@@ -32,7 +32,7 @@ async def main():
         await page.goto(DEMO_URL, wait_until="networkidle")
         title = await page.title()
         print(f"[OK] Page loaded: {title!r}")
-        assert "csvmerge" in title
+        assert "multistitch" in title
 
         # 2. Check the file input accepts xlsx
         accept = await page.get_attribute("#file-input", "accept")

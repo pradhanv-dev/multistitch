@@ -1,14 +1,14 @@
-# csvmerge
+# MultiStitch
 
 > **Power-Query-quality CSV merging.** Stdlib-only Python CLI + zero-install browser demo.
 
-[![CI](https://github.com/your-username/csvmerge/actions/workflows/test.yml/badge.svg)](https://github.com/your-username/csvmerge/actions/workflows/test.yml)
-[![Pages](https://github.com/your-username/csvmerge/actions/workflows/pages.yml/badge.svg)](https://github.com/your-username/csvmerge/actions/workflows/pages.yml)
+[![CI](https://github.com/your-username/MultiStitch/actions/workflows/test.yml/badge.svg)](https://github.com/your-username/MultiStitch/actions/workflows/test.yml)
+[![Pages](https://github.com/your-username/MultiStitch/actions/workflows/pages.yml/badge.svg)](https://github.com/your-username/MultiStitch/actions/workflows/pages.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Merge multiple CSV files into one — the way **Power Query's *Append Queries*** does — without Excel, without uploading your data anywhere, and without `pip install`.
 
-![csvmerge demo](docs/screenshot.png)
+![MultiStitch demo](docs/screenshot.png)
 
 ## Features
 
@@ -23,7 +23,7 @@ Merge multiple CSV files into one — the way **Power Query's *Append Queries***
 | **📐 Schema union** | Every column from every file is preserved. Missing cells stay blank — never dropped. |
 | **⚠️ Per-row error isolation** | A row with the wrong field count goes to `errors.csv`; the rest of the merge keeps going. (Power Query "Keep Errors" semantics.) |
 | **🇮🇳 Excel-friendly output** | UTF-8 with BOM + CRLF line endings. ₹, Devanagari, accents — all round-trip correctly. |
-| **🐍 Stdlib-only Python CLI** | Zero runtime dependencies for CSV. XLSX needs `pip install csvmerge[xlsx]` (one extra package). |
+| **🐍 Stdlib-only Python CLI** | Zero runtime dependencies for CSV. XLSX needs `pip install MultiStitch[xlsx]` (one extra package). |
 | **🌐 Zero-install browser demo** | Drag-drop, instant. Deploys to GitHub Pages from this repo. |
 
 ## Quick start
@@ -36,33 +36,33 @@ Merge multiple CSV files into one — the way **Power Query's *Append Queries***
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/csvmerge.git
-cd csvmerge
+git clone https://github.com/your-username/MultiStitch.git
+cd MultiStitch
 
 # CSV-only (stdlib, no install needed)
-python -m csvmerge merge a.csv b.csv -o merged.csv
+python -m MultiStitch merge a.csv b.csv -o merged.csv
 
 # With XLSX support (one extra package)
 pip install -e ".[xlsx]"
-csvmerge merge jan.xlsx feb.csv mar.csv -o all.csv
+MultiStitch merge jan.xlsx feb.csv mar.csv -o all.csv
 ```
 
 ### Multiple files via glob
 
 ```bash
 # On macOS / Linux (shell expands the glob)
-csvmerge merge "data/q1/*.csv" "data/q2/*.csv" -o all.csv
+MultiStitch merge "data/q1/*.csv" "data/q2/*.csv" -o all.csv
 
 # Cross-platform (Python-side glob expansion; picks up .csv, .xlsx, .xlsm)
-csvmerge merge --glob "data/*" -o all.csv
+MultiStitch merge --glob "data/*" -o all.csv
 ```
 
 ### Format mixing — CSV and XLSX together
 
-Just drop them in. csvmerge dispatches by file extension:
+Just drop them in. MultiStitch dispatches by file extension:
 
 ```bash
-csvmerge merge jan-orders.xlsx feb-orders.csv mar-orders.xlsx -o all.csv
+MultiStitch merge jan-orders.xlsx feb-orders.csv mar-orders.xlsx -o all.csv
 ```
 
 Fuzzy reconciliation works across formats — `Customer Name` in an XLSX column will match `name` in a CSV column. Numbers, dates, and empty cells in XLSX are stringified consistently (numbers via `str()`, dates via `isoformat()`).
@@ -72,7 +72,7 @@ Fuzzy reconciliation works across formats — `Customer Name` in an XLSX column 
 ### Real-world flags
 
 ```bash
-csvmerge merge --glob "orders/*.csv" \
+MultiStitch merge --glob "orders/*.csv" \
                -o all_orders.csv \
                --source-col "Source file" \        # first column name
                --threshold 0.34 \                  # fuzzy match strictness
@@ -90,7 +90,7 @@ csvmerge merge --glob "orders/*.csv" \
 
 ## How it compares to Power Query
 
-| | Power Query (Excel) | csvmerge |
+| | Power Query (Excel) | MultiStitch |
 |---|---|---|
 | Append multiple files | ✅ | ✅ |
 | Auto-detect delimiter | ✅ | ✅ (`,` `;` `\t` `\|`) |
@@ -116,8 +116,8 @@ Excel opens it cleanly.
 ## Development
 
 ```bash
-git clone https://github.com/your-username/csvmerge.git
-cd csvmerge
+git clone https://github.com/your-username/MultiStitch.git
+cd MultiStitch
 pip install -e ".[dev]"
 
 # Run the test suite
@@ -134,10 +134,10 @@ python tests/_smoke_browser.py
 ## Project layout
 
 ```
-csvmerge/
-├── csvmerge/                   # Python package (CSV: stdlib-only; XLSX: needs openpyxl)
+MultiStitch/
+├── MultiStitch/                   # Python package (CSV: stdlib-only; XLSX: needs openpyxl)
 │   ├── __init__.py
-│   ├── __main__.py             # python -m csvmerge entry
+│   ├── __main__.py             # python -m MultiStitch entry
 │   ├── cli.py                  # argparse
 │   ├── merger.py               # core merge() — dispatches CSV vs XLSX by extension
 │   ├── readers.py              # CSV reader (via sniffer) + XLSX reader (openpyxl)
@@ -185,20 +185,20 @@ MIT — see [LICENSE](LICENSE).
 ## Publishing to GitHub
 
 1. Create a new repo on GitHub: <https://github.com/new>
-   - Name: `csvmerge`
+   - Name: `MultiStitch`
    - Public or private — your call.
    - **Do not** initialize with README, .gitignore, or license (you have them locally).
 2. Push:
    ```bash
-   cd csvmerge
-   git remote add origin https://github.com/<your-username>/csvmerge.git
+   cd MultiStitch
+   git remote add origin https://github.com/<your-username>/MultiStitch.git
    git branch -M main
    git push -u origin main
    ```
 3. **Enable Pages**: repo → Settings → Pages → Source: "GitHub Actions".
    The `pages.yml` workflow will deploy `docs/` automatically on the next push.
 4. After ~1 minute, your demo is live at
-   `https://<your-username>.github.io/csvmerge/`.
+   `https://<your-username>.github.io/MultiStitch/`.
 
 > The badges in this README use `your-username` as a placeholder — replace with your
 > actual GitHub username to make them point at your repo.

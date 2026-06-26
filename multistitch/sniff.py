@@ -1,6 +1,6 @@
 """Auto-detect CSV file format: delimiter, encoding, BOM, line endings.
 
-Power Query and Excel both sniff delimiters and encodings on import. csvmerge
+Power Query and Excel both sniff delimiters and encodings on import. multistitch
 does the same so users can drop in CSVs from any source — Excel-India (`;`),
 Excel-Windows (`\r\n` + cp1252), POSIX (`\n` + utf-8), etc.
 

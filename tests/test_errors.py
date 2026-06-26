@@ -1,6 +1,6 @@
-"""Tests for csvmerge.errors."""
+"""Tests for multistitch.errors."""
 
-from csvmerge.errors import MergeError, RowError
+from multistitch.errors import MergeError, RowError
 
 
 def test_merge_error_carries_source_path():

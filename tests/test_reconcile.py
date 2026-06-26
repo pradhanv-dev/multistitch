@@ -1,6 +1,6 @@
-"""Tests for csvmerge.reconcile — header normalization + fuzzy matching."""
+"""Tests for multistitch.reconcile — header normalization + fuzzy matching."""
 
-from csvmerge.reconcile import normalize, reconcile_headers
+from multistitch.reconcile import normalize, reconcile_headers
 
 
 # ---------- normalize() ----------

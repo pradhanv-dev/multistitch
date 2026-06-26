@@ -1,4 +1,4 @@
-"""Tests for XLSX input support in csvmerge.
+"""Tests for XLSX input support in multistitch.
 
 These tests build real XLSX fixtures in tmp_path using openpyxl, then
 verify the merger treats them just like CSV inputs — same fuzzy
@@ -13,7 +13,7 @@ from pathlib import Path
 import pytest
 from openpyxl import Workbook
 
-from csvmerge import merge
+from multistitch import merge
 
 
 # ---------- XLSX fixture helpers ----------
@@ -215,7 +215,7 @@ def test_missing_openpyxl_dependency_falls_back_to_error(tmp_path):
 
 def test_xlsx_short_rows_padded_silently_like_excel(tmp_path):
     """Excel pads short rows with empty cells rather than treating them as
-    errors. csvmerge mirrors that behavior for XLSX inputs (strict for CSV)."""
+    errors. multistitch mirrors that behavior for XLSX inputs (strict for CSV)."""
     # Build an XLSX where one row has only 1 cell (header has 3)
     wb = Workbook()
     ws = wb.active

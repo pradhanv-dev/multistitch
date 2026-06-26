@@ -1,4 +1,4 @@
-"""Allow `python -m csvmerge ...` to invoke the CLI."""
+"""Allow `python -m multistitch ...` to invoke the CLI."""
 
 import sys
 

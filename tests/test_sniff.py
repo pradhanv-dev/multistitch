@@ -1,8 +1,8 @@
-"""Tests for csvmerge.sniff — file-format auto-detection."""
+"""Tests for multistitch.sniff — file-format auto-detection."""
 
 from pathlib import Path
 
-from csvmerge.sniff import SniffInfo, sniff
+from multistitch.sniff import SniffInfo, sniff
 
 
 FIX = Path(__file__).parent / "fixtures"

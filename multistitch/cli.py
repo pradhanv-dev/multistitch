@@ -1,9 +1,9 @@
-"""Command-line interface for csvmerge.
+"""Command-line interface for multistitch.
 
 Usage:
-    python -m csvmerge merge file1.csv file2.csv -o merged.csv
-    python -m csvmerge merge --glob "data/*.csv" -o merged.csv
-    python -m csvmerge merge a.csv b.csv -o out.csv --source-col "Source file" \\
+    python -m multistitch merge file1.csv file2.csv -o merged.csv
+    python -m multistitch merge --glob "data/*.csv" -o merged.csv
+    python -m multistitch merge a.csv b.csv -o out.csv --source-col "Source file" \\
                                                        --threshold 0.8 \\
                                                        --errors errors.csv
 
@@ -29,7 +29,7 @@ from .merger import DEFAULT_SOURCE_COL, merge
 def _build_parser() -> argparse.ArgumentParser:
     """Build the top-level argparse parser."""
     p = argparse.ArgumentParser(
-        prog="csvmerge",
+        prog="multistitch",
         description=(
             "Power-Query-quality CSV merging. Stdlib-only. "
             "Auto-detects delimiter, encoding, BOM. "
@@ -37,7 +37,7 @@ def _build_parser() -> argparse.ArgumentParser:
         ),
     )
     p.add_argument(
-        "--version", action="version", version=f"csvmerge {__version__}",
+        "--version", action="version", version=f"multistitch {__version__}",
     )
 
     sub = p.add_subparsers(dest="cmd", required=True, metavar="COMMAND")
@@ -111,7 +111,7 @@ def _cmd_merge(args: argparse.Namespace) -> int:
     """Execute the merge subcommand. Returns the process exit code."""
     inputs = _resolve_inputs(args)
     if not inputs:
-        print("csvmerge merge: no input files (provide paths or --glob)", file=sys.stderr)
+        print("multistitch merge: no input files (provide paths or --glob)", file=sys.stderr)
         return 2
 
     output = Path(args.output)
@@ -122,7 +122,7 @@ def _cmd_merge(args: argparse.Namespace) -> int:
             threshold=args.threshold,
         )
     except (OSError, ValueError) as e:
-        print(f"csvmerge: {e}", file=sys.stderr)
+        print(f"multistitch: {e}", file=sys.stderr)
         return 1
 
     # Sidecar error file

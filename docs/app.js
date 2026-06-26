@@ -1,5 +1,5 @@
 /*
- * csvmerge — browser-side mirror of the Python CLI.
+ * multistitch — browser-side mirror of the Python CLI.
  *
  * The Python package handles the CLI workflow; this file is the browser demo.
  * Both share the same algorithm: token-Jaccard header reconciliation with
@@ -20,7 +20,7 @@
   let lastMergeResult = null;
 
   // ============================================================
-  // Format detection (mirror of csvmerge.sniff in Python)
+  // Format detection (mirror of multistitch.sniff in Python)
   // ============================================================
 
   /**
@@ -101,7 +101,7 @@
   }
 
   // ============================================================
-  // Header reconciliation (mirror of csvmerge.reconcile in Python)
+  // Header reconciliation (mirror of multistitch.reconcile in Python)
   // ============================================================
 
   const PUNCT_RE = /[^\w\s]/g;
@@ -194,7 +194,7 @@
   }
 
   // ============================================================
-  // Core merge (mirror of csvmerge.merger.merge in Python)
+  // Core merge (mirror of multistitch.merger.merge in Python)
   // ============================================================
 
   /**

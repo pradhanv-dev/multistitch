@@ -1,4 +1,4 @@
-"""File readers for csvmerge.
+"""File readers for multistitch.
 
 Each reader returns the same shape:
     (headers: list[str], rows: list[list[str]])

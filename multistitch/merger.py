@@ -1,4 +1,4 @@
-"""Core merge() function for csvmerge.
+"""Core merge() function for multistitch.
 
 Combines the readers, sniffer, and reconciler into the user-facing API.
 Supports both CSV and XLSX inputs transparently — dispatch by file extension.
@@ -83,7 +83,7 @@ def merge(
         source_col: Column name for the source-filename column.
                     Defaults to "Source file" — appears as the FIRST column.
         threshold: Token-Jaccard threshold for fuzzy header reconciliation.
-                   See csvmerge.reconcile for details.
+                   See multistitch.reconcile for details.
 
     Returns:
         MergeResult with row counts and any errors encountered. Bad rows are
@@ -109,7 +109,7 @@ def merge(
             # openpyxl not installed when XLSX requested
             result.file_errors.append(
                 f"{path}: openpyxl is required for XLSX files. "
-                f"Install with: pip install 'csvmerge[xlsx]' ({e})"
+                f"Install with: pip install 'multistitch[xlsx]' ({e})"
             )
             continue
         except (OSError, UnicodeDecodeError) as e:

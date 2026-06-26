@@ -1,4 +1,4 @@
-"""Error types for csvmerge.
+"""Error types for multistitch.
 
 - `MergeError`: a problem with the overall merge (config, missing files).
 - `RowError`: a problem with one specific row (wrong field count, etc.).

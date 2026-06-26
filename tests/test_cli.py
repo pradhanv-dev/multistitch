@@ -1,4 +1,4 @@
-"""Tests for csvmerge.cli — the argparse-based command-line entry point.
+"""Tests for multistitch.cli — the argparse-based command-line entry point.
 
 The CLI shells out to itself via subprocess so we test the actual user-facing
 behavior (argparse parsing + process exit codes + stdout/stderr).
@@ -13,9 +13,9 @@ PYTHON = sys.executable  # the python running these tests
 
 
 def run_cli(*args, cwd=None):
-    """Invoke `python -m csvmerge <args>` and return CompletedProcess."""
+    """Invoke `python -m multistitch <args>` and return CompletedProcess."""
     return subprocess.run(
-        [PYTHON, "-m", "csvmerge", *args],
+        [PYTHON, "-m", "multistitch", *args],
         capture_output=True,
         text=True,
         cwd=cwd or Path(__file__).parent.parent,
@@ -132,7 +132,7 @@ def test_cli_glob_expansion_via_python_glob(tmp_path):
 def test_cli_version_flag_works():
     r = run_cli("--version")
     assert r.returncode == 0
-    assert "csvmerge" in r.stdout
+    assert "multistitch" in r.stdout
     # Version is x.y.z
     import re
     assert re.search(r"\d+\.\d+\.\d+", r.stdout)

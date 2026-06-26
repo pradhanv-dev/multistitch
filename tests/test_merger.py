@@ -1,4 +1,4 @@
-"""Tests for csvmerge.merger — the main merge() function.
+"""Tests for multistitch.merger — the main merge() function.
 
 These tests use real CSV fixtures copied from the existing mergemint project
 (sample_data/customers_q1.csv, sample_data/customers_q2.csv) so the merger is
@@ -7,7 +7,7 @@ exercised against realistic schema-overlap data.
 
 from pathlib import Path
 
-from csvmerge import MergeResult, merge
+from multistitch import MergeResult, merge
 
 
 FIX = Path(__file__).parent / "fixtures"
