@@ -1,0 +1,501 @@
+Order ID,Customer Name,Email,Product,Quantity,Unit Price,Currency,Order Date
+ORD-1001,Neha Reddy,user1@example.com,USB-C Cable,1,3758.44,INR,2026-01-08
+ORD-1002,Priya Patel,user2@example.com,USB-C Cable,5,616.31,INR,2026-02-02
+ORD-1003,Aarav Sharma,user3@example.com,USB-C Cable,2,1315.77,INR,2026-03-01
+ORD-1004,Vikram Singh,user4@example.com,Notebook A5,5,2212.7,INR,2026-02-19
+ORD-1005,Rohan Gupta,user5@example.com,Wireless Mouse,2,3550.07,INR,2026-02-09
+ORD-1006,Priya Patel,user6@example.com,Notebook A5,3,689.61,INR,2026-02-04
+ORD-1007,Rohan Gupta,user7@example.com,Keyboard,5,1468.7,INR,2026-01-24
+ORD-1008,Ananya Iyer,user8@example.com,USB-C Cable,4,577.24,INR,2026-02-27
+ORD-1009,Neha Reddy,user9@example.com,Keyboard,5,1121.99,INR,2026-01-02
+ORD-1010,Neha Reddy,user10@example.com,Notebook A5,3,4928.06,INR,2026-01-28
+ORD-1011,Aarav Sharma,user11@example.com,Webcam,3,2375.37,INR,2026-02-06
+ORD-1012,Rohan Gupta,user12@example.com,Keyboard,2,3415.84,INR,2026-03-22
+ORD-1013,Neha Reddy,user13@example.com,USB-C Cable,5,3246.9,INR,2026-03-24
+ORD-1014,Priya Patel,user14@example.com,Laptop Stand,4,2020.39,INR,2026-03-23
+ORD-1015,Vikram Singh,user15@example.com,Notebook A5,3,4244.69,INR,2026-01-08
+ORD-1016,Arjun Nair,user16@example.com,Wireless Mouse,3,2124.59,INR,2026-01-07
+ORD-1017,Vikram Singh,user17@example.com,Keyboard,2,3345.11,INR,2026-02-21
+ORD-1018,Ananya Iyer,user18@example.com,Laptop Stand,3,869.23,INR,2026-03-18
+ORD-1019,Vikram Singh,user19@example.com,Desk Lamp,5,2255.48,INR,2026-03-13
+ORD-1020,Rohan Gupta,user20@example.com,Notebook A5,2,2644.73,INR,2026-01-25
+ORD-1021,Aarav Sharma,user21@example.com,USB-C Cable,2,3210.74,INR,2026-03-14
+ORD-1022,Vikram Singh,user22@example.com,USB-C Cable,4,2030.77,INR,2026-02-17
+ORD-1023,Rohan Gupta,user23@example.com,Wireless Mouse,1,3471.21,INR,2026-03-25
+ORD-1024,Rohan Gupta,user24@example.com,Keyboard,1,1607.8,INR,2026-01-15
+ORD-1025,Aarav Sharma,user25@example.com,Desk Lamp,5,3856.42,INR,2026-03-04
+ORD-1026,Arjun Nair,user26@example.com,Desk Lamp,5,3122.06,INR,2026-01-12
+ORD-1027,Arjun Nair,user27@example.com,Laptop Stand,5,4775.8,INR,2026-03-01
+ORD-1028,Vikram Singh,user28@example.com,Keyboard,4,292.49,INR,2026-02-27
+ORD-1029,Arjun Nair,user29@example.com,Desk Lamp,2,477.04,INR,2026-03-03
+ORD-1030,Aarav Sharma,user30@example.com,Headphones,1,4893.33,INR,2026-03-25
+ORD-1031,Priya Patel,user31@example.com,Laptop Stand,4,4743.87,INR,2026-01-09
+ORD-1032,Vikram Singh,user32@example.com,Webcam,2,4657.78,INR,2026-03-23
+ORD-1033,Priya Patel,user33@example.com,Desk Lamp,4,4975.72,INR,2026-03-12
+ORD-1034,Ananya Iyer,user34@example.com,Headphones,1,1388.95,INR,2026-01-11
+ORD-1035,Aarav Sharma,user35@example.com,Notebook A5,5,1256.04,INR,2026-01-23
+ORD-1036,Neha Reddy,user36@example.com,Wireless Mouse,2,522.52,INR,2026-01-28
+ORD-1037,Rohan Gupta,user37@example.com,USB-C Cable,5,1341.42,INR,2026-03-16
+ORD-1038,Priya Patel,user38@example.com,Laptop Stand,5,2964.82,INR,2026-01-26
+ORD-1039,Ananya Iyer,user39@example.com,Webcam,2,651.76,INR,2026-03-14
+ORD-1040,Rohan Gupta,user40@example.com,Webcam,4,2440.72,INR,2026-03-02
+ORD-1041,Neha Reddy,user41@example.com,USB-C Cable,1,2131.58,INR,2026-02-26
+ORD-1042,Arjun Nair,user42@example.com,USB-C Cable,2,1118.63,INR,2026-03-15
+ORD-1043,Priya Patel,user43@example.com,Webcam,2,1536.02,INR,2026-01-28
+ORD-1044,Aarav Sharma,user44@example.com,Headphones,5,668.96,INR,2026-03-18
+ORD-1045,Arjun Nair,user45@example.com,Wireless Mouse,1,4645.56,INR,2026-01-06
+ORD-1046,Ananya Iyer,user46@example.com,Headphones,4,1224.99,INR,2026-02-02
+ORD-1047,Priya Patel,user47@example.com,Webcam,1,4928.48,INR,2026-02-26
+ORD-1048,Arjun Nair,user48@example.com,Headphones,3,2229.44,INR,2026-03-26
+ORD-1049,Vikram Singh,user49@example.com,Headphones,2,1110.51,INR,2026-01-02
+ORD-1050,Vikram Singh,user50@example.com,Wireless Mouse,3,473.39,INR,2026-03-16
+ORD-1051,Vikram Singh,user51@example.com,Laptop Stand,1,4810.74,INR,2026-01-28
+ORD-1052,Priya Patel,user52@example.com,USB-C Cable,5,525.21,INR,2026-01-13
+ORD-1053,Aarav Sharma,user53@example.com,Notebook A5,5,3052.69,INR,2026-03-03
+ORD-1054,Ananya Iyer,user54@example.com,Keyboard,3,1179.44,INR,2026-03-11
+ORD-1055,Priya Patel,user55@example.com,Desk Lamp,4,827.22,INR,2026-03-10
+ORD-1056,Ananya Iyer,user56@example.com,Keyboard,1,243.71,INR,2026-03-19
+ORD-1057,Aarav Sharma,user57@example.com,USB-C Cable,5,1222.14,INR,2026-02-05
+ORD-1058,Rohan Gupta,user58@example.com,USB-C Cable,2,1972.73,INR,2026-01-15
+ORD-1059,Arjun Nair,user59@example.com,Desk Lamp,5,4921.5,INR,2026-03-17
+ORD-1060,Aarav Sharma,user60@example.com,Desk Lamp,1,4705.86,INR,2026-01-09
+ORD-1061,Aarav Sharma,user61@example.com,USB-C Cable,5,945.15,INR,2026-02-20
+ORD-1062,Priya Patel,user62@example.com,Keyboard,2,3498.99,INR,2026-02-17
+ORD-1063,Ananya Iyer,user63@example.com,Desk Lamp,1,642.03,INR,2026-02-27
+ORD-1064,Rohan Gupta,user64@example.com,Wireless Mouse,1,1800.07,INR,2026-01-21
+ORD-1065,Rohan Gupta,user65@example.com,Laptop Stand,4,2847.07,INR,2026-02-18
+ORD-1066,Aarav Sharma,user66@example.com,USB-C Cable,1,4735.24,INR,2026-03-05
+ORD-1067,Vikram Singh,user67@example.com,Wireless Mouse,3,2995.05,INR,2026-01-14
+ORD-1068,Priya Patel,user68@example.com,Wireless Mouse,3,1949.33,INR,2026-01-12
+ORD-1069,Priya Patel,user69@example.com,Notebook A5,1,1896.66,INR,2026-03-28
+ORD-1070,Ananya Iyer,user70@example.com,Laptop Stand,2,4349.11,INR,2026-01-14
+ORD-1071,Aarav Sharma,user71@example.com,Laptop Stand,3,3954.46,INR,2026-02-26
+ORD-1072,Neha Reddy,user72@example.com,Notebook A5,3,963.15,INR,2026-03-04
+ORD-1073,Ananya Iyer,user73@example.com,Wireless Mouse,4,1266.68,INR,2026-02-12
+ORD-1074,Rohan Gupta,user74@example.com,Notebook A5,2,312.59,INR,2026-01-13
+ORD-1075,Rohan Gupta,user75@example.com,Desk Lamp,1,4840.07,INR,2026-02-12
+ORD-1076,Neha Reddy,user76@example.com,Webcam,5,1788.52,INR,2026-01-04
+ORD-1077,Rohan Gupta,user77@example.com,Laptop Stand,5,4819.16,INR,2026-02-02
+ORD-1078,Aarav Sharma,user78@example.com,Webcam,3,3696.02,INR,2026-02-14
+ORD-1079,Vikram Singh,user79@example.com,USB-C Cable,4,4516.62,INR,2026-01-09
+ORD-1080,Aarav Sharma,user80@example.com,Webcam,1,2694.62,INR,2026-03-22
+ORD-1081,Neha Reddy,user81@example.com,Notebook A5,3,2269.23,INR,2026-03-11
+ORD-1082,Vikram Singh,user82@example.com,Keyboard,1,3653.82,INR,2026-02-17
+ORD-1083,Rohan Gupta,user83@example.com,Webcam,3,2130.52,INR,2026-02-18
+ORD-1084,Priya Patel,user84@example.com,Notebook A5,4,3390.66,INR,2026-02-22
+ORD-1085,Neha Reddy,user85@example.com,Laptop Stand,5,2930.71,INR,2026-02-18
+ORD-1086,Arjun Nair,user86@example.com,Wireless Mouse,3,1576.19,INR,2026-02-26
+ORD-1087,Vikram Singh,user87@example.com,Keyboard,4,2319.57,INR,2026-03-07
+ORD-1088,Vikram Singh,user88@example.com,Headphones,2,3361.48,INR,2026-02-17
+ORD-1089,Neha Reddy,user89@example.com,Keyboard,1,4127.43,INR,2026-01-22
+ORD-1090,Rohan Gupta,user90@example.com,Notebook A5,2,906.3,INR,2026-01-08
+ORD-1091,Ananya Iyer,user91@example.com,USB-C Cable,4,2188.32,INR,2026-03-19
+ORD-1092,Priya Patel,user92@example.com,Webcam,4,2117.33,INR,2026-01-21
+ORD-1093,Neha Reddy,user93@example.com,Wireless Mouse,1,3935.42,INR,2026-01-06
+ORD-1094,Arjun Nair,user94@example.com,Headphones,1,2874.55,INR,2026-01-15
+ORD-1095,Priya Patel,user95@example.com,Headphones,5,4940.88,INR,2026-03-11
+ORD-1096,Arjun Nair,user96@example.com,Headphones,5,4111.03,INR,2026-03-14
+ORD-1097,Arjun Nair,user97@example.com,Headphones,2,3768.55,INR,2026-02-15
+ORD-1098,Rohan Gupta,user98@example.com,Notebook A5,3,3874.91,INR,2026-03-16
+ORD-1099,Neha Reddy,user99@example.com,Notebook A5,3,2310.39,INR,2026-03-10
+ORD-1100,Priya Patel,user100@example.com,Desk Lamp,3,1733.61,INR,2026-03-03
+ORD-1101,Priya Patel,user101@example.com,Laptop Stand,2,2037.57,INR,2026-01-23
+ORD-1102,Priya Patel,user102@example.com,USB-C Cable,4,2155.48,INR,2026-03-15
+ORD-1103,Ananya Iyer,user103@example.com,Wireless Mouse,2,4196.88,INR,2026-02-25
+ORD-1104,Vikram Singh,user104@example.com,Wireless Mouse,5,2024.83,INR,2026-01-12
+ORD-1105,Rohan Gupta,user105@example.com,Webcam,4,2782.46,INR,2026-03-18
+ORD-1106,Arjun Nair,user106@example.com,Notebook A5,4,1252.22,INR,2026-02-16
+ORD-1107,Aarav Sharma,user107@example.com,Webcam,3,3409.59,INR,2026-02-24
+ORD-1108,Priya Patel,user108@example.com,Headphones,2,4906.47,INR,2026-03-01
+ORD-1109,Ananya Iyer,user109@example.com,Wireless Mouse,1,3284.2,INR,2026-01-28
+ORD-1110,Ananya Iyer,user110@example.com,Laptop Stand,1,1447.75,INR,2026-02-07
+ORD-1111,Ananya Iyer,user111@example.com,Keyboard,3,3852.9,INR,2026-02-09
+ORD-1112,Arjun Nair,user112@example.com,Webcam,3,4206.57,INR,2026-02-01
+ORD-1113,Neha Reddy,user113@example.com,Wireless Mouse,3,1275.27,INR,2026-01-25
+ORD-1114,Neha Reddy,user114@example.com,Wireless Mouse,1,4757.14,INR,2026-01-27
+ORD-1115,Aarav Sharma,user115@example.com,Laptop Stand,2,804.86,INR,2026-03-04
+ORD-1116,Vikram Singh,user116@example.com,Notebook A5,4,3556.43,INR,2026-02-06
+ORD-1117,Vikram Singh,user117@example.com,USB-C Cable,2,4829.66,INR,2026-01-19
+ORD-1118,Aarav Sharma,user118@example.com,Desk Lamp,5,3450.27,INR,2026-02-13
+ORD-1119,Neha Reddy,user119@example.com,Notebook A5,1,3041.07,INR,2026-03-08
+ORD-1120,Aarav Sharma,user120@example.com,Desk Lamp,5,4065.53,INR,2026-03-26
+ORD-1121,Aarav Sharma,user121@example.com,Keyboard,5,2255.21,INR,2026-02-03
+ORD-1122,Vikram Singh,user122@example.com,Keyboard,1,4276.96,INR,2026-02-04
+ORD-1123,Ananya Iyer,user123@example.com,Keyboard,4,3594.08,INR,2026-02-06
+ORD-1124,Neha Reddy,user124@example.com,Desk Lamp,5,4078.36,INR,2026-03-25
+ORD-1125,Ananya Iyer,user125@example.com,Headphones,4,4162.53,INR,2026-03-09
+ORD-1126,Rohan Gupta,user126@example.com,Notebook A5,1,1537.86,INR,2026-02-08
+ORD-1127,Arjun Nair,user127@example.com,Headphones,5,3128.59,INR,2026-02-11
+ORD-1128,Aarav Sharma,user128@example.com,Headphones,3,1071.83,INR,2026-01-12
+ORD-1129,Arjun Nair,user129@example.com,Desk Lamp,3,1541.36,INR,2026-03-23
+ORD-1130,Rohan Gupta,user130@example.com,Wireless Mouse,5,4749.7,INR,2026-01-08
+ORD-1131,Neha Reddy,user131@example.com,Webcam,4,2863.85,INR,2026-01-23
+ORD-1132,Ananya Iyer,user132@example.com,Headphones,4,4005.08,INR,2026-01-10
+ORD-1133,Priya Patel,user133@example.com,Webcam,2,1668.79,INR,2026-03-12
+ORD-1134,Ananya Iyer,user134@example.com,Keyboard,4,4982.83,INR,2026-03-11
+ORD-1135,Rohan Gupta,user135@example.com,Headphones,3,1670.79,INR,2026-01-04
+ORD-1136,Neha Reddy,user136@example.com,Notebook A5,3,772.86,INR,2026-03-25
+ORD-1137,Neha Reddy,user137@example.com,Laptop Stand,2,1237.65,INR,2026-02-09
+ORD-1138,Neha Reddy,user138@example.com,Desk Lamp,1,4195.62,INR,2026-02-08
+ORD-1139,Rohan Gupta,user139@example.com,Laptop Stand,3,266.91,INR,2026-03-05
+ORD-1140,Rohan Gupta,user140@example.com,Wireless Mouse,1,2855.12,INR,2026-03-05
+ORD-1141,Neha Reddy,user141@example.com,Headphones,1,4388.05,INR,2026-03-10
+ORD-1142,Ananya Iyer,user142@example.com,Headphones,4,1834.39,INR,2026-01-09
+ORD-1143,Arjun Nair,user143@example.com,Headphones,1,4145.16,INR,2026-02-16
+ORD-1144,Aarav Sharma,user144@example.com,Wireless Mouse,2,915.15,INR,2026-03-10
+ORD-1145,Aarav Sharma,user145@example.com,Notebook A5,1,2877.75,INR,2026-02-20
+ORD-1146,Vikram Singh,user146@example.com,Notebook A5,5,2024.81,INR,2026-02-10
+ORD-1147,Arjun Nair,user147@example.com,Webcam,3,2928.42,INR,2026-01-20
+ORD-1148,Neha Reddy,user148@example.com,USB-C Cable,2,3201.47,INR,2026-02-22
+ORD-1149,Aarav Sharma,user149@example.com,Laptop Stand,2,1033.31,INR,2026-01-06
+ORD-1150,Aarav Sharma,user150@example.com,Webcam,4,3507.98,INR,2026-02-10
+ORD-1151,Aarav Sharma,user151@example.com,Notebook A5,3,3592.39,INR,2026-03-28
+ORD-1152,Ananya Iyer,user152@example.com,USB-C Cable,2,4633.77,INR,2026-03-19
+ORD-1153,Neha Reddy,user153@example.com,Notebook A5,4,749.93,INR,2026-01-21
+ORD-1154,Priya Patel,user154@example.com,Desk Lamp,2,541.77,INR,2026-01-26
+ORD-1155,Rohan Gupta,user155@example.com,Desk Lamp,4,795.9,INR,2026-03-10
+ORD-1156,Neha Reddy,user156@example.com,Webcam,3,2601.27,INR,2026-02-15
+ORD-1157,Aarav Sharma,user157@example.com,Wireless Mouse,4,3724.76,INR,2026-03-09
+ORD-1158,Aarav Sharma,user158@example.com,USB-C Cable,2,4816.17,INR,2026-03-19
+ORD-1159,Aarav Sharma,user159@example.com,Desk Lamp,5,392.11,INR,2026-01-16
+ORD-1160,Vikram Singh,user160@example.com,Headphones,3,1070.15,INR,2026-03-14
+ORD-1161,Neha Reddy,user161@example.com,Headphones,1,2455.05,INR,2026-02-11
+ORD-1162,Rohan Gupta,user162@example.com,USB-C Cable,2,1782.06,INR,2026-03-16
+ORD-1163,Rohan Gupta,user163@example.com,Webcam,5,375.15,INR,2026-01-11
+ORD-1164,Rohan Gupta,user164@example.com,Keyboard,1,4855.89,INR,2026-02-28
+ORD-1165,Vikram Singh,user165@example.com,Wireless Mouse,5,2416.49,INR,2026-01-07
+ORD-1166,Vikram Singh,user166@example.com,Keyboard,5,3829.93,INR,2026-03-15
+ORD-1167,Arjun Nair,user167@example.com,Wireless Mouse,2,1480.87,INR,2026-01-10
+ORD-1168,Ananya Iyer,user168@example.com,Headphones,1,337.57,INR,2026-03-20
+ORD-1169,Arjun Nair,user169@example.com,Notebook A5,2,1690.6,INR,2026-01-18
+ORD-1170,Ananya Iyer,user170@example.com,USB-C Cable,2,4961.83,INR,2026-01-15
+ORD-1171,Aarav Sharma,user171@example.com,Laptop Stand,4,4675.73,INR,2026-02-17
+ORD-1172,Neha Reddy,user172@example.com,Desk Lamp,4,4205.67,INR,2026-02-08
+ORD-1173,Ananya Iyer,user173@example.com,Laptop Stand,4,1113.93,INR,2026-03-17
+ORD-1174,Neha Reddy,user174@example.com,Laptop Stand,1,1524.99,INR,2026-02-11
+ORD-1175,Arjun Nair,user175@example.com,Desk Lamp,1,1556.63,INR,2026-02-27
+ORD-1176,Vikram Singh,user176@example.com,Headphones,2,2342.43,INR,2026-02-12
+ORD-1177,Rohan Gupta,user177@example.com,Webcam,4,4676.69,INR,2026-01-23
+ORD-1178,Priya Patel,user178@example.com,Webcam,2,4307.86,INR,2026-02-02
+ORD-1179,Rohan Gupta,user179@example.com,Headphones,4,2052.18,INR,2026-03-26
+ORD-1180,Arjun Nair,user180@example.com,Laptop Stand,4,4830.16,INR,2026-01-17
+ORD-1181,Vikram Singh,user181@example.com,Keyboard,1,4395.11,INR,2026-02-04
+ORD-1182,Vikram Singh,user182@example.com,Headphones,1,3666.73,INR,2026-02-28
+ORD-1183,Neha Reddy,user183@example.com,Laptop Stand,1,2452.55,INR,2026-02-11
+ORD-1184,Vikram Singh,user184@example.com,Webcam,1,4287.47,INR,2026-03-28
+ORD-1185,Vikram Singh,user185@example.com,Webcam,3,3207.64,INR,2026-02-28
+ORD-1186,Vikram Singh,user186@example.com,Wireless Mouse,5,527.42,INR,2026-03-22
+ORD-1187,Rohan Gupta,user187@example.com,Notebook A5,1,2282.06,INR,2026-01-25
+ORD-1188,Neha Reddy,user188@example.com,USB-C Cable,4,997.55,INR,2026-02-01
+ORD-1189,Aarav Sharma,user189@example.com,Keyboard,1,1607.17,INR,2026-02-14
+ORD-1190,Priya Patel,user190@example.com,Notebook A5,5,2176.85,INR,2026-03-26
+ORD-1191,Priya Patel,user191@example.com,Laptop Stand,2,578.05,INR,2026-02-20
+ORD-1192,Neha Reddy,user192@example.com,Notebook A5,4,4580.58,INR,2026-01-08
+ORD-1193,Ananya Iyer,user193@example.com,Desk Lamp,4,1424.57,INR,2026-01-26
+ORD-1194,Ananya Iyer,user194@example.com,Desk Lamp,5,957.28,INR,2026-02-12
+ORD-1195,Vikram Singh,user195@example.com,Desk Lamp,4,3512.5,INR,2026-02-28
+ORD-1196,Rohan Gupta,user196@example.com,Notebook A5,4,4295.01,INR,2026-01-08
+ORD-1197,Ananya Iyer,user197@example.com,Keyboard,5,1619.19,INR,2026-03-10
+ORD-1198,Aarav Sharma,user198@example.com,Webcam,3,237.87,INR,2026-03-25
+ORD-1199,Neha Reddy,user199@example.com,Wireless Mouse,5,3775.83,INR,2026-02-25
+ORD-1200,Arjun Nair,user200@example.com,Notebook A5,5,4048.27,INR,2026-01-21
+ORD-1201,Priya Patel,user201@example.com,Desk Lamp,2,3214.59,INR,2026-03-21
+ORD-1202,Aarav Sharma,user202@example.com,Desk Lamp,4,359.15,INR,2026-02-24
+ORD-1203,Priya Patel,user203@example.com,USB-C Cable,3,1767.25,INR,2026-02-06
+ORD-1204,Priya Patel,user204@example.com,Laptop Stand,5,4406.01,INR,2026-02-17
+ORD-1205,Vikram Singh,user205@example.com,Desk Lamp,2,1432.46,INR,2026-02-26
+ORD-1206,Rohan Gupta,user206@example.com,Keyboard,1,2446.99,INR,2026-01-05
+ORD-1207,Arjun Nair,user207@example.com,Notebook A5,4,4841.89,INR,2026-03-12
+ORD-1208,Aarav Sharma,user208@example.com,Webcam,1,1468.4,INR,2026-01-15
+ORD-1209,Rohan Gupta,user209@example.com,Desk Lamp,5,2027.92,INR,2026-03-12
+ORD-1210,Aarav Sharma,user210@example.com,Notebook A5,4,319.12,INR,2026-03-11
+ORD-1211,Vikram Singh,user211@example.com,Notebook A5,1,3248.94,INR,2026-02-23
+ORD-1212,Rohan Gupta,user212@example.com,Webcam,1,869.93,INR,2026-01-10
+ORD-1213,Ananya Iyer,user213@example.com,USB-C Cable,1,1326.04,INR,2026-03-05
+ORD-1214,Ananya Iyer,user214@example.com,Headphones,3,3417.33,INR,2026-03-23
+ORD-1215,Vikram Singh,user215@example.com,Webcam,5,3761.89,INR,2026-01-14
+ORD-1216,Neha Reddy,user216@example.com,USB-C Cable,4,3154.13,INR,2026-02-02
+ORD-1217,Neha Reddy,user217@example.com,Keyboard,2,2327.24,INR,2026-01-28
+ORD-1218,Rohan Gupta,user218@example.com,USB-C Cable,3,2812.44,INR,2026-03-12
+ORD-1219,Aarav Sharma,user219@example.com,Webcam,3,1110.08,INR,2026-01-28
+ORD-1220,Arjun Nair,user220@example.com,Headphones,1,3380.29,INR,2026-03-21
+ORD-1221,Vikram Singh,user221@example.com,Wireless Mouse,1,3975.61,INR,2026-01-05
+ORD-1222,Arjun Nair,user222@example.com,Notebook A5,1,4182.13,INR,2026-03-07
+ORD-1223,Vikram Singh,user223@example.com,Notebook A5,2,1776.09,INR,2026-01-26
+ORD-1224,Vikram Singh,user224@example.com,Wireless Mouse,3,4319.35,INR,2026-01-05
+ORD-1225,Vikram Singh,user225@example.com,Desk Lamp,2,726.65,INR,2026-01-05
+ORD-1226,Aarav Sharma,user226@example.com,Keyboard,2,3025.49,INR,2026-01-06
+ORD-1227,Rohan Gupta,user227@example.com,Wireless Mouse,2,3759.25,INR,2026-03-04
+ORD-1228,Neha Reddy,user228@example.com,USB-C Cable,4,2350.72,INR,2026-02-17
+ORD-1229,Vikram Singh,user229@example.com,USB-C Cable,4,2617.43,INR,2026-03-02
+ORD-1230,Neha Reddy,user230@example.com,Desk Lamp,4,3287.04,INR,2026-01-02
+ORD-1231,Ananya Iyer,user231@example.com,Webcam,4,3492.27,INR,2026-02-23
+ORD-1232,Ananya Iyer,user232@example.com,USB-C Cable,1,1745.14,INR,2026-01-03
+ORD-1233,Priya Patel,user233@example.com,Desk Lamp,5,3237.77,INR,2026-03-23
+ORD-1234,Rohan Gupta,user234@example.com,Webcam,5,2745.67,INR,2026-02-17
+ORD-1235,Vikram Singh,user235@example.com,Webcam,1,4005.86,INR,2026-01-28
+ORD-1236,Neha Reddy,user236@example.com,Notebook A5,4,2366.46,INR,2026-01-14
+ORD-1237,Rohan Gupta,user237@example.com,Headphones,4,2195.75,INR,2026-01-11
+ORD-1238,Ananya Iyer,user238@example.com,Keyboard,3,1995.64,INR,2026-01-22
+ORD-1239,Ananya Iyer,user239@example.com,USB-C Cable,1,4191.51,INR,2026-01-14
+ORD-1240,Aarav Sharma,user240@example.com,Keyboard,2,2869.58,INR,2026-03-18
+ORD-1241,Vikram Singh,user241@example.com,Keyboard,1,2170.88,INR,2026-03-25
+ORD-1242,Ananya Iyer,user242@example.com,Wireless Mouse,3,3080.97,INR,2026-02-04
+ORD-1243,Vikram Singh,user243@example.com,Notebook A5,2,3351.33,INR,2026-01-28
+ORD-1244,Aarav Sharma,user244@example.com,Keyboard,5,1963.29,INR,2026-02-19
+ORD-1245,Priya Patel,user245@example.com,Webcam,5,4876.82,INR,2026-03-20
+ORD-1246,Neha Reddy,user246@example.com,Wireless Mouse,5,4658.6,INR,2026-03-09
+ORD-1247,Aarav Sharma,user247@example.com,Laptop Stand,3,3571.95,INR,2026-02-11
+ORD-1248,Rohan Gupta,user248@example.com,Wireless Mouse,2,4374.34,INR,2026-03-22
+ORD-1249,Ananya Iyer,user249@example.com,USB-C Cable,2,3755.65,INR,2026-01-03
+ORD-1250,Neha Reddy,user250@example.com,Notebook A5,4,2214.2,INR,2026-02-06
+ORD-1251,Rohan Gupta,user251@example.com,Desk Lamp,3,3927.81,INR,2026-03-20
+ORD-1252,Aarav Sharma,user252@example.com,Wireless Mouse,2,954.57,INR,2026-03-02
+ORD-1253,Neha Reddy,user253@example.com,USB-C Cable,3,2325.94,INR,2026-02-16
+ORD-1254,Vikram Singh,user254@example.com,Headphones,4,1510.2,INR,2026-03-04
+ORD-1255,Rohan Gupta,user255@example.com,Webcam,1,1558.58,INR,2026-03-19
+ORD-1256,Ananya Iyer,user256@example.com,Desk Lamp,1,1257.49,INR,2026-03-02
+ORD-1257,Aarav Sharma,user257@example.com,Notebook A5,3,4736.56,INR,2026-01-25
+ORD-1258,Rohan Gupta,user258@example.com,Desk Lamp,3,774.92,INR,2026-02-24
+ORD-1259,Ananya Iyer,user259@example.com,Laptop Stand,2,2024.0,INR,2026-03-08
+ORD-1260,Vikram Singh,user260@example.com,Keyboard,1,2104.94,INR,2026-03-02
+ORD-1261,Ananya Iyer,user261@example.com,Wireless Mouse,4,4620.58,INR,2026-02-19
+ORD-1262,Ananya Iyer,user262@example.com,Webcam,4,1588.67,INR,2026-02-01
+ORD-1263,Rohan Gupta,user263@example.com,Laptop Stand,5,2407.47,INR,2026-03-12
+ORD-1264,Aarav Sharma,user264@example.com,Webcam,1,1366.92,INR,2026-03-13
+ORD-1265,Vikram Singh,user265@example.com,USB-C Cable,4,4377.52,INR,2026-03-11
+ORD-1266,Priya Patel,user266@example.com,Keyboard,2,565.62,INR,2026-03-04
+ORD-1267,Vikram Singh,user267@example.com,Notebook A5,3,1884.28,INR,2026-03-27
+ORD-1268,Priya Patel,user268@example.com,Notebook A5,1,901.93,INR,2026-01-06
+ORD-1269,Vikram Singh,user269@example.com,Laptop Stand,1,1049.3,INR,2026-03-16
+ORD-1270,Ananya Iyer,user270@example.com,Headphones,5,3285.36,INR,2026-03-11
+ORD-1271,Arjun Nair,user271@example.com,Keyboard,2,2309.86,INR,2026-02-15
+ORD-1272,Neha Reddy,user272@example.com,Desk Lamp,3,3037.81,INR,2026-02-17
+ORD-1273,Aarav Sharma,user273@example.com,Desk Lamp,4,2368.19,INR,2026-01-12
+ORD-1274,Arjun Nair,user274@example.com,Desk Lamp,1,3293.4,INR,2026-01-20
+ORD-1275,Vikram Singh,user275@example.com,Webcam,4,2984.58,INR,2026-03-02
+ORD-1276,Ananya Iyer,user276@example.com,Notebook A5,3,3103.03,INR,2026-03-05
+ORD-1277,Aarav Sharma,user277@example.com,Headphones,1,4091.64,INR,2026-02-23
+ORD-1278,Aarav Sharma,user278@example.com,Laptop Stand,1,1388.17,INR,2026-02-15
+ORD-1279,Vikram Singh,user279@example.com,Laptop Stand,3,1988.69,INR,2026-02-13
+ORD-1280,Ananya Iyer,user280@example.com,Keyboard,5,450.35,INR,2026-03-21
+ORD-1281,Rohan Gupta,user281@example.com,USB-C Cable,3,652.63,INR,2026-03-13
+ORD-1282,Rohan Gupta,user282@example.com,Desk Lamp,5,4390.74,INR,2026-02-03
+ORD-1283,Vikram Singh,user283@example.com,Laptop Stand,3,1688.11,INR,2026-03-23
+ORD-1284,Neha Reddy,user284@example.com,Webcam,2,3055.2,INR,2026-01-10
+ORD-1285,Vikram Singh,user285@example.com,Webcam,3,4102.29,INR,2026-03-23
+ORD-1286,Arjun Nair,user286@example.com,USB-C Cable,4,2639.74,INR,2026-01-12
+ORD-1287,Rohan Gupta,user287@example.com,Laptop Stand,2,1839.32,INR,2026-02-07
+ORD-1288,Priya Patel,user288@example.com,Laptop Stand,2,569.39,INR,2026-01-17
+ORD-1289,Arjun Nair,user289@example.com,Wireless Mouse,3,4405.69,INR,2026-03-05
+ORD-1290,Vikram Singh,user290@example.com,Webcam,2,977.79,INR,2026-03-25
+ORD-1291,Vikram Singh,user291@example.com,Laptop Stand,4,408.72,INR,2026-02-22
+ORD-1292,Neha Reddy,user292@example.com,Notebook A5,4,3129.86,INR,2026-03-26
+ORD-1293,Ananya Iyer,user293@example.com,Notebook A5,5,1347.01,INR,2026-02-27
+ORD-1294,Priya Patel,user294@example.com,Keyboard,5,4924.31,INR,2026-02-25
+ORD-1295,Rohan Gupta,user295@example.com,Webcam,5,2730.81,INR,2026-01-27
+ORD-1296,Priya Patel,user296@example.com,Laptop Stand,3,449.46,INR,2026-02-28
+ORD-1297,Rohan Gupta,user297@example.com,USB-C Cable,5,4284.6,INR,2026-02-03
+ORD-1298,Arjun Nair,user298@example.com,Laptop Stand,3,2355.73,INR,2026-03-05
+ORD-1299,Arjun Nair,user299@example.com,Webcam,1,4741.78,INR,2026-01-27
+ORD-1300,Ananya Iyer,user300@example.com,Keyboard,1,2190.51,INR,2026-02-17
+ORD-1301,Rohan Gupta,user301@example.com,Notebook A5,4,4972.72,INR,2026-02-08
+ORD-1302,Aarav Sharma,user302@example.com,Keyboard,1,4227.05,INR,2026-03-11
+ORD-1303,Arjun Nair,user303@example.com,Laptop Stand,2,382.86,INR,2026-02-23
+ORD-1304,Arjun Nair,user304@example.com,Laptop Stand,4,2352.29,INR,2026-01-03
+ORD-1305,Aarav Sharma,user305@example.com,Desk Lamp,2,4206.82,INR,2026-03-24
+ORD-1306,Vikram Singh,user306@example.com,Webcam,1,3924.63,INR,2026-01-10
+ORD-1307,Aarav Sharma,user307@example.com,Wireless Mouse,2,2214.16,INR,2026-03-15
+ORD-1308,Aarav Sharma,user308@example.com,USB-C Cable,4,3063.35,INR,2026-01-21
+ORD-1309,Vikram Singh,user309@example.com,Notebook A5,2,1597.11,INR,2026-01-20
+ORD-1310,Rohan Gupta,user310@example.com,Notebook A5,5,2198.52,INR,2026-03-22
+ORD-1311,Aarav Sharma,user311@example.com,Keyboard,1,4775.34,INR,2026-03-17
+ORD-1312,Arjun Nair,user312@example.com,Wireless Mouse,4,4390.99,INR,2026-01-21
+ORD-1313,Ananya Iyer,user313@example.com,Keyboard,3,3786.12,INR,2026-02-26
+ORD-1314,Aarav Sharma,user314@example.com,Keyboard,2,3717.12,INR,2026-03-04
+ORD-1315,Arjun Nair,user315@example.com,Keyboard,2,411.81,INR,2026-03-11
+ORD-1316,Arjun Nair,user316@example.com,Laptop Stand,4,4906.93,INR,2026-02-21
+ORD-1317,Priya Patel,user317@example.com,Laptop Stand,1,3636.02,INR,2026-02-02
+ORD-1318,Rohan Gupta,user318@example.com,Notebook A5,1,3996.32,INR,2026-01-11
+ORD-1319,Rohan Gupta,user319@example.com,Webcam,5,2471.32,INR,2026-01-25
+ORD-1320,Neha Reddy,user320@example.com,Notebook A5,3,1912.48,INR,2026-01-28
+ORD-1321,Neha Reddy,user321@example.com,Keyboard,3,796.48,INR,2026-02-14
+ORD-1322,Ananya Iyer,user322@example.com,Headphones,4,1826.38,INR,2026-01-16
+ORD-1323,Neha Reddy,user323@example.com,Headphones,3,4635.69,INR,2026-03-09
+ORD-1324,Arjun Nair,user324@example.com,USB-C Cable,4,577.85,INR,2026-03-27
+ORD-1325,Priya Patel,user325@example.com,Desk Lamp,3,691.47,INR,2026-02-22
+ORD-1326,Rohan Gupta,user326@example.com,Desk Lamp,4,3091.58,INR,2026-02-06
+ORD-1327,Neha Reddy,user327@example.com,Headphones,3,2345.22,INR,2026-03-28
+ORD-1328,Rohan Gupta,user328@example.com,Webcam,3,3268.45,INR,2026-01-03
+ORD-1329,Neha Reddy,user329@example.com,Webcam,3,2661.81,INR,2026-03-22
+ORD-1330,Priya Patel,user330@example.com,Wireless Mouse,2,4272.61,INR,2026-03-26
+ORD-1331,Ananya Iyer,user331@example.com,Wireless Mouse,2,521.72,INR,2026-03-12
+ORD-1332,Rohan Gupta,user332@example.com,Webcam,5,354.45,INR,2026-01-22
+ORD-1333,Ananya Iyer,user333@example.com,Keyboard,3,2329.91,INR,2026-01-19
+ORD-1334,Priya Patel,user334@example.com,Keyboard,4,1708.05,INR,2026-02-08
+ORD-1335,Aarav Sharma,user335@example.com,Wireless Mouse,2,2594.41,INR,2026-02-18
+ORD-1336,Aarav Sharma,user336@example.com,Desk Lamp,3,3578.38,INR,2026-01-20
+ORD-1337,Rohan Gupta,user337@example.com,Headphones,2,787.66,INR,2026-01-15
+ORD-1338,Priya Patel,user338@example.com,Headphones,1,4089.46,INR,2026-02-22
+ORD-1339,Rohan Gupta,user339@example.com,USB-C Cable,5,2801.42,INR,2026-02-28
+ORD-1340,Priya Patel,user340@example.com,Laptop Stand,3,2641.03,INR,2026-01-07
+ORD-1341,Arjun Nair,user341@example.com,Laptop Stand,2,3992.79,INR,2026-01-12
+ORD-1342,Vikram Singh,user342@example.com,Keyboard,4,4056.58,INR,2026-03-05
+ORD-1343,Vikram Singh,user343@example.com,USB-C Cable,1,1683.6,INR,2026-03-24
+ORD-1344,Ananya Iyer,user344@example.com,Webcam,4,4151.03,INR,2026-01-05
+ORD-1345,Rohan Gupta,user345@example.com,USB-C Cable,4,2435.0,INR,2026-03-12
+ORD-1346,Priya Patel,user346@example.com,Laptop Stand,2,2275.57,INR,2026-01-27
+ORD-1347,Aarav Sharma,user347@example.com,Laptop Stand,3,989.35,INR,2026-02-23
+ORD-1348,Priya Patel,user348@example.com,Keyboard,5,4494.64,INR,2026-01-09
+ORD-1349,Priya Patel,user349@example.com,Desk Lamp,2,3199.11,INR,2026-03-18
+ORD-1350,Aarav Sharma,user350@example.com,Laptop Stand,5,4718.71,INR,2026-01-06
+ORD-1351,Neha Reddy,user351@example.com,Keyboard,5,396.73,INR,2026-01-03
+ORD-1352,Aarav Sharma,user352@example.com,Desk Lamp,2,3880.4,INR,2026-02-20
+ORD-1353,Neha Reddy,user353@example.com,Wireless Mouse,4,4466.19,INR,2026-03-10
+ORD-1354,Neha Reddy,user354@example.com,Desk Lamp,4,1374.41,INR,2026-03-13
+ORD-1355,Rohan Gupta,user355@example.com,Headphones,1,3504.35,INR,2026-01-15
+ORD-1356,Ananya Iyer,user356@example.com,Headphones,4,1178.31,INR,2026-03-05
+ORD-1357,Rohan Gupta,user357@example.com,Keyboard,3,4880.8,INR,2026-01-25
+ORD-1358,Rohan Gupta,user358@example.com,USB-C Cable,3,1359.34,INR,2026-01-09
+ORD-1359,Ananya Iyer,user359@example.com,Notebook A5,2,663.7,INR,2026-02-13
+ORD-1360,Arjun Nair,user360@example.com,Webcam,2,4819.89,INR,2026-01-27
+ORD-1361,Rohan Gupta,user361@example.com,Keyboard,2,3861.98,INR,2026-02-17
+ORD-1362,Ananya Iyer,user362@example.com,Headphones,3,2586.38,INR,2026-01-13
+ORD-1363,Vikram Singh,user363@example.com,Headphones,2,1231.69,INR,2026-02-02
+ORD-1364,Aarav Sharma,user364@example.com,Desk Lamp,4,3067.09,INR,2026-03-22
+ORD-1365,Ananya Iyer,user365@example.com,Desk Lamp,5,238.25,INR,2026-01-14
+ORD-1366,Priya Patel,user366@example.com,Desk Lamp,3,3865.51,INR,2026-02-02
+ORD-1367,Ananya Iyer,user367@example.com,Wireless Mouse,5,2895.72,INR,2026-02-18
+ORD-1368,Rohan Gupta,user368@example.com,USB-C Cable,4,2619.43,INR,2026-03-09
+ORD-1369,Arjun Nair,user369@example.com,USB-C Cable,2,4879.4,INR,2026-02-12
+ORD-1370,Arjun Nair,user370@example.com,Keyboard,5,4705.95,INR,2026-01-07
+ORD-1371,Vikram Singh,user371@example.com,Webcam,5,392.22,INR,2026-01-05
+ORD-1372,Neha Reddy,user372@example.com,Keyboard,4,2691.8,INR,2026-01-20
+ORD-1373,Vikram Singh,user373@example.com,Laptop Stand,3,4669.57,INR,2026-02-06
+ORD-1374,Ananya Iyer,user374@example.com,Desk Lamp,5,1813.59,INR,2026-03-18
+ORD-1375,Ananya Iyer,user375@example.com,Desk Lamp,4,4114.59,INR,2026-02-11
+ORD-1376,Neha Reddy,user376@example.com,USB-C Cable,4,3000.77,INR,2026-03-28
+ORD-1377,Neha Reddy,user377@example.com,Wireless Mouse,5,2477.03,INR,2026-03-26
+ORD-1378,Arjun Nair,user378@example.com,Notebook A5,1,2999.91,INR,2026-01-17
+ORD-1379,Neha Reddy,user379@example.com,Webcam,2,4142.97,INR,2026-01-02
+ORD-1380,Vikram Singh,user380@example.com,USB-C Cable,2,289.9,INR,2026-02-14
+ORD-1381,Priya Patel,user381@example.com,Webcam,2,2168.81,INR,2026-03-16
+ORD-1382,Arjun Nair,user382@example.com,Wireless Mouse,2,2688.68,INR,2026-03-11
+ORD-1383,Neha Reddy,user383@example.com,Headphones,5,2007.76,INR,2026-01-15
+ORD-1384,Vikram Singh,user384@example.com,Keyboard,5,1899.58,INR,2026-03-22
+ORD-1385,Neha Reddy,user385@example.com,Desk Lamp,5,2523.06,INR,2026-01-09
+ORD-1386,Vikram Singh,user386@example.com,Desk Lamp,2,4718.13,INR,2026-02-25
+ORD-1387,Rohan Gupta,user387@example.com,Notebook A5,4,1720.8,INR,2026-02-18
+ORD-1388,Arjun Nair,user388@example.com,Desk Lamp,3,784.0,INR,2026-03-18
+ORD-1389,Ananya Iyer,user389@example.com,Webcam,3,4781.12,INR,2026-01-10
+ORD-1390,Aarav Sharma,user390@example.com,Desk Lamp,1,1861.54,INR,2026-02-21
+ORD-1391,Rohan Gupta,user391@example.com,Headphones,2,1168.93,INR,2026-03-09
+ORD-1392,Vikram Singh,user392@example.com,Desk Lamp,2,723.29,INR,2026-03-19
+ORD-1393,Priya Patel,user393@example.com,Notebook A5,1,3414.2,INR,2026-03-08
+ORD-1394,Neha Reddy,user394@example.com,Notebook A5,1,679.95,INR,2026-02-23
+ORD-1395,Ananya Iyer,user395@example.com,USB-C Cable,2,223.87,INR,2026-03-06
+ORD-1396,Ananya Iyer,user396@example.com,Headphones,4,3321.59,INR,2026-02-11
+ORD-1397,Rohan Gupta,user397@example.com,Wireless Mouse,1,3330.03,INR,2026-01-18
+ORD-1398,Neha Reddy,user398@example.com,Wireless Mouse,2,2204.85,INR,2026-01-02
+ORD-1399,Arjun Nair,user399@example.com,Webcam,4,1093.3,INR,2026-03-28
+ORD-1400,Rohan Gupta,user400@example.com,Wireless Mouse,1,1631.28,INR,2026-03-04
+ORD-1401,Rohan Gupta,user401@example.com,Desk Lamp,4,4946.68,INR,2026-03-17
+ORD-1402,Ananya Iyer,user402@example.com,Laptop Stand,5,2445.5,INR,2026-01-26
+ORD-1403,Aarav Sharma,user403@example.com,Keyboard,2,3708.37,INR,2026-03-09
+ORD-1404,Neha Reddy,user404@example.com,Laptop Stand,1,3734.77,INR,2026-02-19
+ORD-1405,Neha Reddy,user405@example.com,Notebook A5,2,3131.58,INR,2026-03-13
+ORD-1406,Arjun Nair,user406@example.com,Webcam,5,1773.05,INR,2026-02-22
+ORD-1407,Aarav Sharma,user407@example.com,Laptop Stand,2,2490.78,INR,2026-01-01
+ORD-1408,Rohan Gupta,user408@example.com,Webcam,2,2343.33,INR,2026-02-11
+ORD-1409,Rohan Gupta,user409@example.com,Wireless Mouse,3,3336.68,INR,2026-03-08
+ORD-1410,Aarav Sharma,user410@example.com,USB-C Cable,4,1671.67,INR,2026-02-22
+ORD-1411,Vikram Singh,user411@example.com,Desk Lamp,1,3264.81,INR,2026-02-12
+ORD-1412,Vikram Singh,user412@example.com,Notebook A5,2,4794.33,INR,2026-02-05
+ORD-1413,Ananya Iyer,user413@example.com,Keyboard,4,3568.32,INR,2026-02-25
+ORD-1414,Vikram Singh,user414@example.com,Notebook A5,2,3464.64,INR,2026-03-28
+ORD-1415,Arjun Nair,user415@example.com,USB-C Cable,5,2343.39,INR,2026-03-12
+ORD-1416,Aarav Sharma,user416@example.com,USB-C Cable,1,4177.12,INR,2026-03-07
+ORD-1417,Vikram Singh,user417@example.com,Laptop Stand,2,1773.96,INR,2026-03-15
+ORD-1418,Aarav Sharma,user418@example.com,Notebook A5,5,2545.37,INR,2026-03-15
+ORD-1419,Arjun Nair,user419@example.com,Wireless Mouse,4,832.33,INR,2026-02-15
+ORD-1420,Vikram Singh,user420@example.com,Wireless Mouse,5,2418.42,INR,2026-02-24
+ORD-1421,Aarav Sharma,user421@example.com,Webcam,3,4117.98,INR,2026-03-07
+ORD-1422,Vikram Singh,user422@example.com,USB-C Cable,1,2232.75,INR,2026-03-03
+ORD-1423,Vikram Singh,user423@example.com,Wireless Mouse,1,4932.46,INR,2026-02-02
+ORD-1424,Rohan Gupta,user424@example.com,Webcam,2,3890.07,INR,2026-03-24
+ORD-1425,Neha Reddy,user425@example.com,Webcam,3,4964.71,INR,2026-02-15
+ORD-1426,Arjun Nair,user426@example.com,Webcam,4,584.2,INR,2026-03-28
+ORD-1427,Vikram Singh,user427@example.com,Laptop Stand,3,768.44,INR,2026-03-13
+ORD-1428,Vikram Singh,user428@example.com,Laptop Stand,2,4206.14,INR,2026-01-10
+ORD-1429,Ananya Iyer,user429@example.com,Webcam,5,2019.53,INR,2026-01-08
+ORD-1430,Ananya Iyer,user430@example.com,Keyboard,2,1522.12,INR,2026-03-25
+ORD-1431,Aarav Sharma,user431@example.com,Wireless Mouse,4,3150.63,INR,2026-01-08
+ORD-1432,Priya Patel,user432@example.com,USB-C Cable,1,3049.93,INR,2026-02-20
+ORD-1433,Neha Reddy,user433@example.com,Wireless Mouse,2,3753.6,INR,2026-02-15
+ORD-1434,Priya Patel,user434@example.com,Notebook A5,1,871.65,INR,2026-02-08
+ORD-1435,Arjun Nair,user435@example.com,Keyboard,5,3069.0,INR,2026-03-27
+ORD-1436,Rohan Gupta,user436@example.com,Notebook A5,3,4405.04,INR,2026-03-17
+ORD-1437,Priya Patel,user437@example.com,Webcam,3,1519.74,INR,2026-03-19
+ORD-1438,Neha Reddy,user438@example.com,Laptop Stand,4,2867.08,INR,2026-01-12
+ORD-1439,Neha Reddy,user439@example.com,Webcam,5,1728.93,INR,2026-02-14
+ORD-1440,Priya Patel,user440@example.com,Desk Lamp,4,1081.62,INR,2026-03-16
+ORD-1441,Priya Patel,user441@example.com,Notebook A5,3,4315.2,INR,2026-01-26
+ORD-1442,Ananya Iyer,user442@example.com,Wireless Mouse,5,2179.85,INR,2026-02-18
+ORD-1443,Vikram Singh,user443@example.com,Laptop Stand,4,1364.72,INR,2026-01-11
+ORD-1444,Neha Reddy,user444@example.com,USB-C Cable,4,4265.24,INR,2026-01-18
+ORD-1445,Neha Reddy,user445@example.com,Notebook A5,1,1487.62,INR,2026-03-20
+ORD-1446,Vikram Singh,user446@example.com,Wireless Mouse,1,1102.18,INR,2026-03-24
+ORD-1447,Neha Reddy,user447@example.com,Notebook A5,4,1201.67,INR,2026-02-10
+ORD-1448,Aarav Sharma,user448@example.com,Notebook A5,2,4816.97,INR,2026-01-24
+ORD-1449,Arjun Nair,user449@example.com,Headphones,2,3538.01,INR,2026-03-07
+ORD-1450,Ananya Iyer,user450@example.com,Notebook A5,5,1742.75,INR,2026-02-13
+ORD-1451,Ananya Iyer,user451@example.com,Keyboard,3,1454.5,INR,2026-03-16
+ORD-1452,Ananya Iyer,user452@example.com,USB-C Cable,4,3854.82,INR,2026-02-07
+ORD-1453,Rohan Gupta,user453@example.com,Keyboard,4,418.43,INR,2026-01-24
+ORD-1454,Priya Patel,user454@example.com,Wireless Mouse,3,2854.9,INR,2026-03-19
+ORD-1455,Neha Reddy,user455@example.com,Webcam,3,930.57,INR,2026-02-08
+ORD-1456,Ananya Iyer,user456@example.com,Notebook A5,4,2842.08,INR,2026-03-11
+ORD-1457,Rohan Gupta,user457@example.com,Headphones,4,2410.98,INR,2026-03-26
+ORD-1458,Rohan Gupta,user458@example.com,Laptop Stand,2,3656.5,INR,2026-02-06
+ORD-1459,Vikram Singh,user459@example.com,Wireless Mouse,5,361.35,INR,2026-01-27
+ORD-1460,Neha Reddy,user460@example.com,Wireless Mouse,1,2178.48,INR,2026-03-08
+ORD-1461,Aarav Sharma,user461@example.com,Laptop Stand,1,1248.85,INR,2026-02-12
+ORD-1462,Aarav Sharma,user462@example.com,Headphones,4,274.51,INR,2026-03-18
+ORD-1463,Ananya Iyer,user463@example.com,Wireless Mouse,1,2740.2,INR,2026-02-18
+ORD-1464,Rohan Gupta,user464@example.com,Wireless Mouse,5,4102.15,INR,2026-03-14
+ORD-1465,Arjun Nair,user465@example.com,Laptop Stand,1,4605.63,INR,2026-03-05
+ORD-1466,Priya Patel,user466@example.com,Notebook A5,5,2725.99,INR,2026-02-09
+ORD-1467,Arjun Nair,user467@example.com,Webcam,1,1989.65,INR,2026-02-15
+ORD-1468,Vikram Singh,user468@example.com,Notebook A5,2,1638.88,INR,2026-01-21
+ORD-1469,Arjun Nair,user469@example.com,Wireless Mouse,1,2144.34,INR,2026-02-18
+ORD-1470,Ananya Iyer,user470@example.com,Wireless Mouse,1,3572.66,INR,2026-01-16
+ORD-1471,Arjun Nair,user471@example.com,Webcam,3,2915.11,INR,2026-01-17
+ORD-1472,Aarav Sharma,user472@example.com,Notebook A5,2,4525.11,INR,2026-03-19
+ORD-1473,Ananya Iyer,user473@example.com,Desk Lamp,1,4634.96,INR,2026-03-09
+ORD-1474,Vikram Singh,user474@example.com,Wireless Mouse,2,4657.08,INR,2026-02-01
+ORD-1475,Priya Patel,user475@example.com,Laptop Stand,4,4657.6,INR,2026-02-06
+ORD-1476,Vikram Singh,user476@example.com,Notebook A5,5,4205.32,INR,2026-02-22
+ORD-1477,Vikram Singh,user477@example.com,Keyboard,4,3825.92,INR,2026-01-26
+ORD-1478,Neha Reddy,user478@example.com,USB-C Cable,5,3777.19,INR,2026-02-02
+ORD-1479,Aarav Sharma,user479@example.com,Webcam,2,4224.64,INR,2026-02-20
+ORD-1480,Arjun Nair,user480@example.com,Webcam,3,341.2,INR,2026-02-26
+ORD-1481,Ananya Iyer,user481@example.com,Headphones,2,1906.89,INR,2026-02-14
+ORD-1482,Priya Patel,user482@example.com,Webcam,1,3905.4,INR,2026-02-26
+ORD-1483,Priya Patel,user483@example.com,USB-C Cable,1,1485.27,INR,2026-02-23
+ORD-1484,Arjun Nair,user484@example.com,Laptop Stand,4,1719.06,INR,2026-01-03
+ORD-1485,Aarav Sharma,user485@example.com,Desk Lamp,4,1926.6,INR,2026-02-04
+ORD-1486,Priya Patel,user486@example.com,USB-C Cable,2,2267.7,INR,2026-03-18
+ORD-1487,Vikram Singh,user487@example.com,Webcam,1,325.06,INR,2026-02-18
+ORD-1488,Aarav Sharma,user488@example.com,Keyboard,4,258.23,INR,2026-02-13
+ORD-1489,Arjun Nair,user489@example.com,USB-C Cable,5,4544.0,INR,2026-01-19
+ORD-1490,Vikram Singh,user490@example.com,Laptop Stand,4,1012.61,INR,2026-02-10
+ORD-1491,Rohan Gupta,user491@example.com,Headphones,2,502.68,INR,2026-02-09
+ORD-1492,Ananya Iyer,user492@example.com,Desk Lamp,4,3955.8,INR,2026-02-09
+ORD-1493,Priya Patel,user493@example.com,Headphones,5,3159.01,INR,2026-02-04
+ORD-1494,Priya Patel,user494@example.com,Desk Lamp,1,4753.35,INR,2026-02-27
+ORD-1495,Vikram Singh,user495@example.com,Webcam,3,2312.07,INR,2026-02-27
+ORD-1496,Arjun Nair,user496@example.com,Laptop Stand,3,1738.19,INR,2026-03-07
+ORD-1497,Ananya Iyer,user497@example.com,Keyboard,2,4828.96,INR,2026-02-10
+ORD-1498,Neha Reddy,user498@example.com,Headphones,5,3952.48,INR,2026-02-13
+ORD-1499,Rohan Gupta,user499@example.com,Webcam,3,745.66,INR,2026-03-07
+ORD-1500,Vikram Singh,user500@example.com,Laptop Stand,5,328.2,INR,2026-03-15
