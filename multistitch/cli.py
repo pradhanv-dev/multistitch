@@ -85,6 +85,17 @@ def _build_parser() -> argparse.ArgumentParser:
         "--quiet", "-q", action="store_true",
         help="Suppress the summary line on stderr.",
     )
+    m.add_argument(
+        "--insights", metavar="PATH", default=None,
+        help=(
+            "If set, write the AI insights report to this Markdown file. "
+            "The same report is always printed to stderr unless --no-insights is set."
+        ),
+    )
+    m.add_argument(
+        "--no-insights", action="store_true",
+        help="Skip printing the insights report to stderr (still applies --insights if set).",
+    )
     return p
 
 
@@ -166,6 +177,19 @@ def _cmd_merge(args: argparse.Namespace) -> int:
             f"{len(result.file_errors)} file warning(s)."
         )
         print(summary, file=sys.stderr)
+
+    # AI insights: analyze the merged data and surface patterns/anomalies
+    try:
+        from .insights import analyze
+        report = analyze(result)
+        if not args.no_insights and not args.quiet:
+            print("\n" + report.narrative, file=sys.stderr)
+        if args.insights:
+            Path(args.insights).write_text(report.narrative, encoding="utf-8")
+            print(f"Insights report written to {args.insights}", file=sys.stderr)
+    except Exception as e:
+        # Insights are a "nice to have" — never block the merge itself
+        print(f"WARN: insights analysis failed: {e}", file=sys.stderr)
 
     return 0
 

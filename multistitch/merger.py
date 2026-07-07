@@ -42,11 +42,18 @@ class MergeResult:
                     the source path, 1-indexed line number, and raw data.
         file_errors: File-level warnings (missing path, empty file, no header,
                      openpyxl not installed for XLSX, etc.). Empty on success.
+        columns: List of canonical column names (source column first, then
+                 reconciled canonical names in first-file order). Populated
+                 after merge() completes; useful for downstream analysis.
+        rows: List of [source_file, *values] rows that were written to the output.
+              Populated after merge() completes; for downstream analysis.
     """
 
     rows_written: int = 0
     row_errors: List[RowError] = field(default_factory=list)
     file_errors: List[str] = field(default_factory=list)
+    columns: List[str] = field(default_factory=list)
+    rows: List[List[str]] = field(default_factory=list)
 
 
 def _is_xlsx(path: Path) -> bool:
@@ -179,9 +186,13 @@ def merge(
                     out_row.append(value)
                 writer.writerow(out_row)
                 result.rows_written += 1
+                result.rows.append(out_row)
                 if _callback is not None and result.rows_written >= _next_progress_at:
                     _callback(result.rows_written)
                     _next_progress_at = result.rows_written + 1000
+
+    # Expose the canonical column order for downstream consumers (insights, etc.)
+    result.columns = list(columns)
 
     if _callback is not None:
         _callback(result.rows_written)  # final call so callers see the total

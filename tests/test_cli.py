@@ -136,3 +136,36 @@ def test_cli_version_flag_works():
     # Version is x.y.z
     import re
     assert re.search(r"\d+\.\d+\.\d+", r.stdout)
+
+
+# ---------- insights flag ----------
+
+
+def test_cli_merge_no_insights_flag_suppresses_narrative(tmp_path):
+    a = tmp_path / "a.csv"; a.write_text("x\n1\n2\n", encoding="utf-8")
+    out = tmp_path / "out.csv"
+    r = run_cli("merge", str(a), "-o", str(out), "--no-insights")
+    assert r.returncode == 0, r.stderr
+    # The summary line is still there (--quiet was not set)
+    assert "Merged" in r.stderr
+    # But the insights narrative is suppressed
+    assert "MultiStitch Insights" not in r.stderr
+    assert "## Column Summary" not in r.stderr
+
+
+def test_cli_merge_insights_flag_writes_markdown_file(tmp_path):
+    a = tmp_path / "a.csv"; a.write_text("name,amount\nAlice,100\nBob,200\n", encoding="utf-8")
+    out = tmp_path / "out.csv"
+    insights_path = tmp_path / "insights.md"
+    r = run_cli(
+        "merge", str(a), "-o", str(out),
+        "--insights", str(insights_path),
+        "--no-insights",  # suppress stderr output
+    )
+    assert r.returncode == 0, r.stderr
+    assert insights_path.exists()
+    content = insights_path.read_text(encoding="utf-8")
+    # Verify it has the expected structure
+    assert "# MultiStitch Insights" in content
+    assert "## Column Summary" in content
+    assert "Insights report written to" in r.stderr
