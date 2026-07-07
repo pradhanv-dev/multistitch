@@ -364,7 +364,13 @@
     });
     return {
       file,
-      info: { delimiter: '', encoding: 'utf-8', hasBom: false, lineEnding: '\n' },
+      info: {
+        delimiter: '',
+        encoding: 'utf-8',
+        hasBom: false,
+        lineEnding: '\n',
+        sheetName: firstSheetName,
+      },
       headers,
       rows,
     };
@@ -380,7 +386,12 @@
     for (let i = 0; i < stagedFiles.length; i++) {
       const f = stagedFiles[i];
       const li = document.createElement('li');
-      li.textContent = `${f.file.name} (${f.headers.length} cols, ${f.rows.length} rows)`;
+      // For XLSX, also surface the sheet name (only first sheet is read by default).
+      const sheetTag = (f.info && f.info.sheetName)
+        ? ` · sheet: <code>${escapeHtml(f.info.sheetName)}</code>`
+        : '';
+      li.innerHTML = `<span class="file-name">${escapeHtml(f.file.name)}</span>` +
+                     `<span class="file-meta">${f.headers.length} cols · ${f.rows.length} rows${sheetTag}</span>`;
       const btn = document.createElement('button');
       btn.className = 'remove';
       btn.textContent = '×';
@@ -544,9 +555,19 @@
   }
 
   async function addFiles(fileList) {
-    for (const file of fileList) {
-      const parsed = await readFile(file);
-      if (parsed) stagedFiles.push(parsed);
+    // Show a loading spinner so users know parsing is happening
+    // (especially for large XLSX workbooks where SheetJS can take a moment).
+    const dz = document.getElementById('dropzone');
+    const dzInstructions = dz ? dz.querySelector('.dz-instructions') : null;
+    const originalText = dzInstructions ? dzInstructions.textContent : '';
+    if (dzInstructions) dzInstructions.textContent = `Parsing ${fileList.length} file(s)...`;
+    try {
+      for (const file of fileList) {
+        const parsed = await readFile(file);
+        if (parsed) stagedFiles.push(parsed);
+      }
+    } finally {
+      if (dzInstructions) dzInstructions.textContent = originalText || 'Drop CSV/XLSX files here, or browse';
     }
     renderFileList();
     updateMergeButton();

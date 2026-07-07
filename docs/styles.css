@@ -154,6 +154,20 @@ main {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.file-list li .file-name {
+  font-weight: 500;
+}
+
+.file-list li .file-meta {
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+
+.file-list li .file-meta code {
+  font-size: 0.75rem;
 }
 
 .file-list li .remove {
