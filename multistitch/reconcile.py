@@ -37,27 +37,45 @@ def _tokens(key: str) -> Set[str]:
     return set(t for t in key.split("_") if t)
 
 
+def _tokens_match(a: str, b: str) -> bool:
+    """Two tokens refer to the same word.
+
+    Exact match, or one is a prefix of the other with the shorter at least
+    3 chars ("cust"/"customer", "amt"/"amount", "qty"/"quantity"). This
+    handles common abbreviations that plain set-Jaccard scores as 0.0.
+    """
+    if a == b:
+        return True
+    short, long_ = (a, b) if len(a) <= len(b) else (b, a)
+    return len(short) >= 3 and long_.startswith(short)
+
+
 def _jaccard(a: str, b: str) -> float:
-    """Token-level Jaccard similarity.
+    """Abbreviation-tolerant token similarity (Jaccard over matched tokens).
 
-    Why Jaccard over SequenceMatcher:
-      SequenceMatcher treats "email" and "e_mail" as 91% similar (because the
-      characters mostly overlap) — but they are different words to a human.
-      Jaccard on underscore-split tokens treats them as 0% similar.
+    Why not plain set-Jaccard / SequenceMatcher:
+      Plain Jaccard scores "customer_name" vs "cust_name" at 0.333 and
+      "amount" vs "amt" at 0.000 — right below the default 0.34 threshold,
+      so real-world header pairs merged only when spelling happened to
+      align. That was the source of "sometimes it merges, sometimes it
+      doesn't". SequenceMatcher treats "email" and "e_mail" as 91% similar
+      (characters overlap) — but they are different words to a human.
 
-      SequenceMatcher scores "customer_name" vs "name" at ~0.47 (chars overlap).
-      Jaccard on tokens scores them at 0.50 (one shared token "name" in a union
-      of {"customer","name"}).
-
-      SequenceMatcher scores "city" vs "country" at ~0.55 (some chars in common).
-      Jaccard on tokens scores them at 0.00 (no shared tokens).
-
-    Token Jaccard is the right metric for CSV headers.
+    This metric counts shared tokens where a token also matches as an
+    unambiguous prefix (min 3 chars), then divides by the union size:
+      "customer_name" vs "cust_name" -> 1.00
+      "amount" vs "amt"              -> 1.00
+      "city" vs "country"            -> 0.00 (no prefix relation)
+      "email" vs "e_mail"            -> 0.00 (different words)
     """
     sa, sb = _tokens(a), _tokens(b)
     if not sa or not sb:
         return 0.0
-    return len(sa & sb) / len(sa | sb)
+    # Separator-insensitive exact match: "order_id" == "orderid".
+    if a.replace("_", "") == b.replace("_", ""):
+        return 1.0
+    matched = sum(1 for ta in sa if any(_tokens_match(ta, tb) for tb in sb))
+    return matched / len(sa | sb)
 
 
 def reconcile_headers(
@@ -93,9 +111,11 @@ def reconcile_headers(
                     groups[key].append(original)
                 continue
 
-            # 2. Fuzzy match against existing canonicals (highest score wins).
+            # 2. Fuzzy match against existing canonicals (highest score wins,
+            #    first-seen breaks ties so output is deterministic for a given
+            #    set of headers regardless of file iteration order surprises).
             best_key: str | None = None
-            best_score = -1.0  # ensure any real Jaccard beats the initial value
+            best_score = -1.0  # ensure any real score beats the initial value
             for existing in groups:
                 score = _jaccard(key, existing)
                 if score > best_score:

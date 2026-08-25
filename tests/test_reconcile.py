@@ -131,3 +131,35 @@ def test_normalize_handles_non_ascii():
     assert normalize("café") == "café"
     # Punctuation still collapses
     assert normalize("año!") == "año"
+
+
+# --- Regression: flaky merges (threshold hairline + order dependence) ---
+
+def test_abbreviated_header_variants_merge():
+    """customer_name vs cust_name scored 0.333 vs 0.34 threshold -> dropped."""
+    co, groups = reconcile_headers(
+        [["Customer Name", "amount"], ["cust_name", "amount"]]
+    )
+    assert len(co) == 2
+    assert sorted(groups["customer_name"]) == ["Customer Name", "cust_name"]
+
+
+def test_reconciliation_is_order_independent():
+    """Same header set in different file order must give same grouping."""
+    a = [["customer_name", "amount"], ["cust_name", "amount"]]
+    b = [["cust_name", "amount"], ["customer_name", "amount"]]
+    co1, g1 = reconcile_headers(a)
+    co2, g2 = reconcile_headers(b)
+    assert len(co1) == len(co2) == 2
+    # Canonical key spelling differs (first file's spelling wins by design);
+    # the PARTITION of original headers into columns must be identical.
+    parts1 = sorted(sorted(members) for members in g1.values())
+    parts2 = sorted(sorted(members) for members in g2.values())
+    assert parts1 == parts2
+    assert parts1 == [["amount"], ["cust_name", "customer_name"]]
+
+
+def test_prefix_match_does_not_overreach():
+    """Distinct words sharing a prefix must stay separate columns."""
+    co, _ = reconcile_headers([["name"], ["username"]])
+    assert co == ["name", "username"]

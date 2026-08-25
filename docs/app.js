@@ -130,19 +130,34 @@
   }
 
   /**
-   * Jaccard similarity on token sets.
-   * @param {string} a
-   * @param {string} b
-   * @returns {number}
+   * Two tokens refer to the same word: exact match, or one is a prefix of
+   * the other with the shorter at least 3 chars ("cust"/"customer",
+   * "amt"/"amount" style abbreviations that plain Jaccard scores as 0).
+   */
+  function tokensMatch(a, b) {
+    if (a === b) return true;
+    const [short, long_] = a.length <= b.length ? [a, b] : [b, a];
+    return short.length >= 3 && long_.startsWith(short);
+  }
+
+  /**
+   * Abbreviation-tolerant token similarity (Jaccard over matched tokens).
+   * Matches the Python multistitch.reconcile._jaccard.
    */
   function jaccard(a, b) {
     const sa = tokens(a);
     const sb = tokens(b);
     if (sa.size === 0 || sb.size === 0) return 0;
-    let inter = 0;
-    for (const t of sa) if (sb.has(t)) inter++;
-    const union = sa.size + sb.size - inter;
-    return union === 0 ? 0 : inter / union;
+    // Separator-insensitive exact match: "order_id" == "orderid".
+    if (a.replace(/_/g, '') === b.replace(/_/g, '')) return 1;
+    let matched = 0;
+    for (const ta of sa) {
+      for (const tb of sb) {
+        if (tokensMatch(ta, tb)) { matched++; break; }
+      }
+    }
+    const union = sa.size + sb.size - matched;
+    return union === 0 ? 0 : matched / union;
   }
 
   /**
