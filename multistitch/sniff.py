@@ -62,6 +62,11 @@ def sniff(path: Path) -> SniffInfo:
 
     encoding = _detect_encoding(body)
 
+    # Use utf-8-sig if BOM is present: Python's utf-8-sig codec
+    # automatically strips the BOM when reading the file.
+    if has_bom and encoding == "utf-8":
+        encoding = "utf-8-sig"
+
     # Delimiter detection operates on decoded text
     text = body.decode(encoding, errors="replace")
     sample = text[:8192]
@@ -76,7 +81,11 @@ def sniff(path: Path) -> SniffInfo:
 
 
 def _detect_encoding(body: bytes) -> str:
-    """Try utf-8 first, then cp1252, then latin-1. utf-8-sig if BOM present."""
+    """Try utf-8 first, then cp1252, then latin-1.
+    
+    Note: This function is called on the body AFTER the BOM has been stripped
+    by sniff(). The sniff() function handles converting to utf-8-sig.
+    """
     for enc in _ENCODINGS:
         try:
             body.decode(enc)
